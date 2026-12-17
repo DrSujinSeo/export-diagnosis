@@ -188,9 +188,6 @@
             .text-navy { color: var(--esg-navy) !important; }
             .border-navy { border-color: var(--esg-navy) !important; }
             table thead, .report-section-title { background: var(--esg-navy) !important; }
-            #infra-body .brand-material { background: #eef8fc !important; }
-            #infra-body .brand-material td:first-child { box-shadow: inset 5px 0 0 var(--esg-green); }
-            #infra-body .brand-material td:nth-child(2) input { font-weight: 700; }
             @media (max-width: 640px) {
                 header.no-print { padding: .9rem 1rem !important; }
                 header .text-2xl { font-size: 1.15rem !important; }
@@ -317,12 +314,9 @@
         </div>
 
         <!-- 고객 자가진단 안내 (client 모드 전용) -->
-        <div id="client-intro" class="hidden bg-blue-50 border border-blue-200 rounded-2xl p-6 text-center">
-            <p class="text-navy font-bold text-base">📩 ESG수출경영연구원에서 보내드린 <span class="font-black">수출 기초 준비도 사전진단</span>입니다.</p>
-            <p class="text-sm text-gray-600 mt-2">아래 기업 정보와 연락처를 입력하신 뒤 진단 문항에 응답해 주세요. 응답 결과는 담당 컨설턴트에게 자동으로 전달되며, 맞춤 컨설팅에 활용됩니다.</p>
-        </div>
+        <div id="client-intro" class="hidden bg-blue-50 border border-blue-200 rounded-2xl p-6 text-center"><p class="text-navy font-bold text-base">ESG수출경영연구원 수출 기초 준비도 진단</p><p class="text-sm text-gray-600 mt-2">기업 정보를 입력하고 현재 상태에 맞는 답변을 선택해 주세요. 결과보고서에서 기업의 준비도와 개선 방향을 확인할 수 있습니다. 응답 정보는 연구원의 진단·분석에 활용됩니다.</p></div>
 
-<div class="purpose-card"><strong>대면 상담을 준비하는 첫 단계</strong><p>기업의 현재 준비상태와 상담할 부분을 함께 정리합니다. 제조·농산물·유통·서비스 기업이 공통으로 응답할 수 있으며, 업종별 세부사항은 대면 미팅에서 확인합니다.</p><div class="purpose-steps"><span>01 기업 현황</span><span>02 준비상태 응답</span><span>03 상담 과제 확인</span></div><p class="note-small">총 60문항 · 준비도 44문항 + 상담용 현황 16문항. 현재 상태를 기준으로 답하고, 모르는 항목은 ‘확인 필요’를 선택해 주세요. 제품·국가가 여러 개이면 우선 품목과 목표국을 기준으로 응답합니다.</p></div><div id="config-notice" class="hidden" role="status"></div>
+<div id="config-notice" class="hidden" role="status"></div>
         <!-- 기본정보 -->
         <div class="bg-white p-8 rounded-3xl shadow-xl border-t-4 border-navy">
             <h3 class="text-lg font-black text-navy mb-6 flex items-center gap-2">📋 기업 기본정보</h3>
@@ -372,7 +366,7 @@
             </div>
         </div>
 
-<div class="bg-white p-8 rounded-3xl shadow-xl border"><h3 class="text-lg font-black text-navy mb-6">진단 기준과 상담 참고정보</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="space-y-1"><label for="target_country" class="text-xs font-bold text-gray-500">우선 목표국 (미정이면 비워두세요)</label><input id="target_country" placeholder="예: 일본" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="target_customer" class="text-xs font-bold text-gray-500">목표 고객·판매방식</label><input id="target_customer" placeholder="예: 현지 유통사, 기업 납품, 온라인 소비자" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="business_model" class="text-xs font-bold text-gray-500">주된 사업모델</label><select id="business_model" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>제조</option><option>농산물 생산·가공</option><option>유통·무역</option><option>서비스</option><option>복합·기타</option></select></div></div><details class="reference-fields"><summary>상담 참고정보 입력 (선택)</summary><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="space-y-1"><label for="consulting_history" class="text-xs font-bold text-gray-500">수출컨설팅 이용</label><select id="consulting_history" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>이용 경험 없음</option><option>상담·컨설팅 진행 중</option><option>수출컨설팅 받음</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="voucher_history" class="text-xs font-bold text-gray-500">수출바우처 등 지원사업</label><select id="voucher_history" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>활용 경험 없음</option><option>신청·선정 준비 중</option><option>선정되어 활용 중</option><option>활용 완료</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="export_role" class="text-xs font-bold text-gray-500">수출업무 담당 형태</label><select id="export_role" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>미지정</option><option>직원 겸직</option><option>대표자 전담</option><option>전담인력 1~2명</option><option>전담인력 3명 이상</option><option>전담팀 + 대표자 직접 관여</option></select></div><div class="space-y-1"><label for="quality_role" class="text-xs font-bold text-gray-500">품질관리 담당 형태</label><select id="quality_role" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>전담부서</option><option>직원 겸직</option><option>대표자 직접 수행</option><option>외부 전문기관·공급처 협력</option><option>미지정</option></select></div><div class="space-y-1"><label for="domestic_brand" class="text-xs font-bold text-gray-500">국내 브랜드 인지도</label><select id="domestic_brand" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>국내에서는 인지도 있음</option><option>국내 인지도 낮음</option><option>자사 브랜드 노출이 주된 사업방식이 아님</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="revenue_year" class="text-xs font-bold text-gray-500">매출·수출 비중 기준 연도</label><input id="revenue_year" placeholder="예: 2025" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="export_scope" class="text-xs font-bold text-gray-500">수출 매출 산정 범위</label><select id="export_scope" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>직접수출만</option><option>간접수출만</option><option>직접·간접수출 합산</option><option>수출 매출 없음</option><option>확인 필요</option></select></div></div><p class="note-small">컨설팅·지원사업 이용, 인원수와 조직 형태는 상담 참고정보이며 그 자체로 가점하지 않습니다.</p></details></div>
+<div class="bg-white p-8 rounded-3xl shadow-xl border"><h3 class="text-lg font-black text-navy mb-6">진단 기준과 기업 현황</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="space-y-1"><label for="target_country" class="text-xs font-bold text-gray-500">우선 목표국 (미정이면 비워두세요)</label><input id="target_country" placeholder="예: 일본" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="target_customer" class="text-xs font-bold text-gray-500">목표 고객·판매방식</label><input id="target_customer" placeholder="예: 현지 유통사, 기업 납품, 온라인 소비자" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="business_model" class="text-xs font-bold text-gray-500">주된 사업모델</label><select id="business_model" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>제조</option><option>농산물 생산·가공</option><option>유통·무역</option><option>서비스</option><option>복합·기타</option></select></div></div><details class="reference-fields"><summary>추가 기업정보 입력 (선택)</summary><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="space-y-1"><label for="consulting_history" class="text-xs font-bold text-gray-500">수출컨설팅 이용</label><select id="consulting_history" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>이용 경험 없음</option><option>상담·컨설팅 진행 중</option><option>수출컨설팅 받음</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="voucher_history" class="text-xs font-bold text-gray-500">수출바우처 등 지원사업</label><select id="voucher_history" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>활용 경험 없음</option><option>신청·선정 준비 중</option><option>선정되어 활용 중</option><option>활용 완료</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="export_role" class="text-xs font-bold text-gray-500">수출업무 담당 형태</label><select id="export_role" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>미지정</option><option>직원 겸직</option><option>대표자 전담</option><option>전담인력 1~2명</option><option>전담인력 3명 이상</option><option>전담팀 + 대표자 직접 관여</option></select></div><div class="space-y-1"><label for="quality_role" class="text-xs font-bold text-gray-500">품질관리 담당 형태</label><select id="quality_role" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>전담부서</option><option>직원 겸직</option><option>대표자 직접 수행</option><option>외부 전문기관·공급처 협력</option><option>미지정</option></select></div><div class="space-y-1"><label for="domestic_brand" class="text-xs font-bold text-gray-500">국내 브랜드 인지도</label><select id="domestic_brand" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>국내에서는 인지도 있음</option><option>국내 인지도 낮음</option><option>자사 브랜드 노출이 주된 사업방식이 아님</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="revenue_year" class="text-xs font-bold text-gray-500">매출·수출 비중 기준 연도</label><input id="revenue_year" placeholder="예: 2025" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="export_scope" class="text-xs font-bold text-gray-500">수출 매출 산정 범위</label><select id="export_scope" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>직접수출만</option><option>간접수출만</option><option>직접·간접수출 합산</option><option>수출 매출 없음</option><option>확인 필요</option></select></div></div><p class="note-small">현재 기업 상황에 맞는 항목을 선택해 주세요.</p></details></div>
         <!-- 인적자원 현황 -->
         <div class="bg-white p-8 rounded-3xl shadow-xl border-t-4 border-blue-600">
             <h3 class="text-lg font-black text-navy mb-6 flex items-center gap-2">👥 인적자원 현황 (부서별 인원수)</h3>
@@ -440,7 +434,7 @@
         </div>
         <div class="bg-white p-10 rounded-[32px] shadow-xl border">
             <span id="q-kind"></span><p id="q-text" class="text-xl font-bold mb-8 text-gray-800 leading-relaxed"></p>
-<p id="q-guide"></p><div class="grid grid-cols-1 gap-3" id="options-container"></div><div class="answer-extras"><div class="answer-statuses"><button type="button" id="answer-unknown" class="status-option" onclick="selectAnswer(-1)">확인 필요</button><button type="button" id="answer-na" class="status-option" onclick="selectAnswer(-2)">해당 없음 검토</button></div><label id="note-label" for="answer-note">메모 · 대면 상담에서 확인할 사항 (선택)</label><textarea id="answer-note" rows="2" oninput="updateAnswerNote(this.value)"></textarea><p class="note-small">확인 필요·해당 없음 검토는 점수에 포함하지 않고 상담 확인사항으로 남깁니다. 해당 없음은 사유를 작성해 주세요.</p></div>
+<p id="q-guide"></p><div class="grid grid-cols-1 gap-3" id="options-container"></div><div class="answer-extras"><div class="answer-statuses"><button type="button" id="answer-unknown" class="status-option" onclick="selectAnswer(-1)">확인 필요</button><button type="button" id="answer-na" class="status-option" onclick="selectAnswer(-2)">해당 없음 검토</button></div><label id="note-label" for="answer-note">추가 설명 (선택)</label><textarea id="answer-note" rows="2" oninput="updateAnswerNote(this.value)"></textarea><p class="note-small">상태를 모르거나 적용 여부가 불분명하면 아래 항목을 선택해 주세요. 해당하지 않는다고 판단한 경우에는 이유를 작성해 주세요.</p></div>
         </div>
         <div class="flex gap-3">
             <button id="prev-q-btn" onclick="prevQuestion()" class="w-1/4 py-4 bg-gray-200 text-gray-600 rounded-2xl font-bold text-lg hover:bg-gray-300">◀ 이전</button>
@@ -565,7 +559,7 @@
         </table>
     </div>
 
-<section class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><h2>1.1 진단 기준과 상담 참고정보</h2><div id="print-basic-profile"></div><p class="print-note">담당 형태와 서비스 이용 이력은 상담 참고용이며 점수에 포함하지 않습니다.</p></section>
+<section class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><h2>1.1 진단 기준과 기업 현황</h2><div id="print-basic-profile"></div><p class="print-note">담당 형태와 서비스 이용 이력은 상담 참고용이며 점수에 포함하지 않습니다.</p></section>
     <!-- PAGE 2.5: 수출 인프라 체크리스트 -->
     <div class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div>
         <h2 class="text-2xl font-black border-b-4 border-navy pb-3 mb-8">2. 수출 인프라 현황 체크리스트</h2>
@@ -1672,7 +1666,7 @@ function saveInfraItems() {
 
 function renderInfraTable() {
     const statuses=['','없음','있음','진행중','확인 필요','해당 없음 검토'];
-    document.getElementById('infra-body').innerHTML=infraItems.map((item,i)=>`<tr class="border-b ${['영문회사소개서','영문 카다로그(제품소개)'].includes(item.name)?'brand-material':''}">
+    document.getElementById('infra-body').innerHTML=infraItems.map((item,i)=>`<tr class="border-b ">
         <td class="p-2 text-center text-xs text-gray-500">${i+1}</td>
         <td class="p-2"><input aria-label="${i+1}번 인프라 항목" value="${escapeAttr(item.name)}" ${IS_CLIENT_MODE?'readonly':''} onchange="updateInfra(${i},'name',this.value)" class="w-full p-2 bg-transparent border rounded text-sm"></td>
         <td class="p-2"><select aria-label="${escapeAttr(item.name)} 상태" onchange="updateInfra(${i},'status',this.value)" class="w-full p-2 border rounded text-xs">${statuses.map(s=>`<option value="${s}" ${s===item.status?'selected':''}>${s||'미입력'}</option>`).join('')}</select></td>
@@ -1712,7 +1706,7 @@ let questions = [];
 
 // ═══════════ 모드 감지 (컨설턴트 / 고객 응답) ═══════════
 // ?mode=client 로 접속하면 고객 자가진단 모드로 동작합니다.
-const IS_CLIENT_MODE = new URLSearchParams(location.search).get('mode') === 'client';
+const IS_CLIENT_MODE = new URLSearchParams(location.search).get('mode') !== 'consultant';
 let autoSubmitted = false;
 
 // 공유 링크(#cfg=...)에 담긴 문항/인프라 설정을 복원
@@ -1891,8 +1885,8 @@ function showQuestion() {
     document.getElementById('q-text').textContent=q.q;
     document.getElementById('q-progress').textContent=`${currentQ+1} / ${questions.length}`;
     document.getElementById('progress-fill').style.width=`${(currentQ+1)/questions.length*100}%`;
-    document.getElementById('q-kind').textContent=isContext(q)?'상담 참고용 현황 · 점수에 미포함':'기초 준비도 확인';
-    document.getElementById('q-guide').textContent=q.note || '진단일 현재 상태를 기준으로, 해당하는 가장 높은 단계를 선택해 주세요.';
+    document.getElementById('q-kind').textContent=isContext(q)?'기업 현황':'준비상태 확인';
+    document.getElementById('q-guide').textContent=IS_CLIENT_MODE ? getClientQuestionGuide(q) : (q.note || '진단일 현재 상태를 기준으로, 해당하는 가장 높은 단계를 선택해 주세요.');
     const container=document.getElementById('options-container'); container.innerHTML='';
     q.opt.forEach((text, i) => {
         const button=document.createElement('button'); button.type='button';
@@ -1907,7 +1901,7 @@ function showQuestion() {
         button.setAttribute('aria-pressed',String(scores[currentQ]===value));
     }
     document.getElementById('answer-note').value=answerNotes[currentQ]||'';
-    document.getElementById('note-label').textContent=scores[currentQ]===-2?'해당하지 않는다고 판단한 이유 (필수)':'메모 · 대면 상담에서 확인할 사항 (선택)';
+    document.getElementById('note-label').textContent=scores[currentQ]===-2?'해당하지 않는다고 판단한 이유 (필수)':'추가 설명 (선택)';
     document.getElementById('prev-q-btn').style.visibility=currentQ>0?'visible':'hidden';
     updateAnswerNavigation();
 }
@@ -2068,7 +2062,7 @@ function showResults() {
         return `<div class="result-area"><div><b>${escapeReportText(category.name)}</b><small>점수 응답 ${c.answered}/${c.total}${c.unknown+c.pendingNA?' · 확인 대기 '+(c.unknown+c.pendingNA):''}</small></div><div class="result-track"><div style="width:${score??0}%;background:${category.color}"></div></div><strong>${scoreText(score)}</strong></div>`;
     }).join('');
     const follow=getFollowUps();
-    document.getElementById('stat-tiles').innerHTML=[['준비도 문항',coverage.total],['점수 응답',coverage.answered],['확인·적용 검토',coverage.unknown+coverage.pendingNA],['상담 확인 항목',follow.length]]
+    document.getElementById('stat-tiles').innerHTML=[['준비도 문항',coverage.total],['점수 응답',coverage.answered],['확인·적용 검토',coverage.unknown+coverage.pendingNA],['보완·확인 항목',follow.length]]
         .map(([label,count])=>`<div class="summary-tile"><small>${label}</small><strong>${count}<span>개</span></strong></div>`).join('');
     renderFollowUps();
     renderInternalResponses();
@@ -2381,6 +2375,47 @@ function supportProgramsHTML() {
 
 function renderInternalResponses() {
     document.getElementById('internal-response-body').innerHTML='<table class="internal-response-table"><thead><tr><th>번호</th><th>질문</th><th>응답</th><th>메모</th></tr></thead><tbody>'+collectResponses().map((r,i)=>`<tr><td>${i+1}</td><td>${escapeReportText(r.question)}</td><td>${escapeReportText(r.answer)}</td><td>${escapeReportText(r.note)}</td></tr>`).join('')+'</tbody></table>';
+}
+
+function getClientQuestionGuide(q) {
+    const guides={
+        '01':'대표자 개인의 수출 분야 경력을 기준으로 선택해 주세요. 경력이 없으면 1번, 경력이 있으나 1년이 되지 않았으면 2번입니다.',
+        '02':'대표자가 직접 담당하는 경우도 포함합니다. 별도 TFT 유무보다 현재 실행·지원하는 수준으로 선택해 주세요.',
+        '03':'외부 도움으로 세운 계획도 실제 기업에서 이해하고 활용할 수 있으면 동일하게 답해 주세요.',
+        '04':'실제 사용할 수 있는 예산을 기준으로 선택해 주세요. 신청 중이거나 선정되지 않은 지원금은 확보 예산과 구분합니다.',
+        '09':'대표자를 포함한 현재 임직원 중 수출업무 경력이 있는 인원수입니다.',
+        '10':'통역·번역 지원 없이 직접 외국어 상담이 가능한 현재 임직원 수입니다. 지원을 활용한 상담 가능 수준은 별도 상담 문항에서 답해 주세요.',
+        '11':'대표자 직접 수행, 직원 겸직과 외부 협력을 모두 포함하여 역할·책임이 정해진 수준으로 선택해 주세요.',
+        '12':'자체 수행과 외부 대행을 모두 포함합니다. 기업에서 주요 조건과 진행상황을 이해하고 처리할 수 있는 수준을 선택해 주세요.',
+        '13':'R&D 부서가 없어도 대표자, 상품기획·유통·서비스 담당자와 공급처 협력 담당자를 포함하여 답해 주세요.',
+        '16':'최근 2년간 대표자·임직원이 참여한 수출·무역 교육 횟수입니다. 같은 교육에 여러 명이 참석한 경우 1회로 계산해 주세요.',
+        '18':'같은 용도·사양·판매조건의 국내 비교제품을 기준으로 가격 대비 가치를 판단해 주세요. 비교 근거가 없으면 확인 필요를 선택합니다.',
+        '19':'같은 용도·사양의 국내 비교제품을 기준으로 판단해 주세요. 비교 근거가 없으면 확인 필요를 선택합니다.',
+        '20':'국내 비교제품과 외관·사용 편의·포장 표현 등을 비교해 주세요. 수출국 맞춤 제작 가능 여부는 별도 질문에서 답합니다.',
+        '22':'자체 제작과 외부 디자이너·제작업체 활용을 모두 포함합니다. 서비스업은 소개자료 등 적용 가능한 대상을 기준으로 답해 주세요.',
+        '24':'주문생산, 공급처 조달, 창고 재고, 농산물 출하계획, 서비스 인력 확보 등 자사 공급방식으로 판단해 주세요.',
+        '27':'현재 유효한 출원·등록 건수입니다. 동일 권리가 출원 후 등록된 경우 중복 계산하지 않습니다.',
+        '29':'최근 2개 완료 회계연도의 기술개발 투자액 합계 ÷ 같은 기간 매출액 합계 × 100입니다. 매출이 0이거나 계산자료가 없으면 확인 필요를 선택합니다.',
+        '30':'예시 기술을 모두 도입할 필요는 없습니다. 자사에 필요한 기술·도구의 검토·활용 수준으로 답해 주세요.',
+        '추가-02':'품질검사, 시연, 납품·운영사례와 고객 사용사례 등 업종에 맞는 자료를 포함합니다.',
+        '31':'목표국·제품에 적용되는 기술요건을 기준으로 답해 주세요. 외부 전문기관 활용도 포함합니다.',
+        '33':'목표국·제품에 실제 적용되는 요건을 기준으로 답해 주세요. 목록의 인증이 모두 필수라는 뜻은 아닙니다. 적용 여부를 모르면 확인 필요를 선택합니다.',
+        '36':'자사 거래에 적용 가능한 FTA와 원산지 증빙을 기준으로 답해 주세요. 적용 여부가 불분명하면 확인 필요를 선택합니다.',
+        '37':'자사 거래에 필요한 서류만 기준으로 답합니다. 실제 거래 전에는 준비한 서류 예시와 협력체계를 기준으로 선택할 수 있습니다.',
+        '38':'자사 거래조건에 필요한 결제·대금 회수·환율 위험 대응을 기준으로 답해 주세요. 모든 보험·금융수단을 이용해야 하는 것은 아닙니다.',
+        '40':'자체 계산 또는 관세사·물류업체 등의 도움을 포함합니다. 거래조건별 비용·수익을 이해하고 설명 가능한 수준으로 답해 주세요.',
+        '41':'자사 판매방식에 맞는 플랫폼을 기준으로 답해 주세요. 활용하지 않는 경우에는 해당 없음 검토와 이유를 선택할 수 있습니다.',
+        '42':'기업명·취급품목·연락수단을 확인한 중복 없는 해외 바이어 수입니다.',
+        '43':'자사 홈페이지 외에 직접 관리하는 플랫폼 기업 페이지 등 소개·문의 채널도 포함합니다.',
+        '44':'직접 참가와 수출대행업체 활용을 모두 포함합니다. 참가 횟수보다 상담 준비와 후속 대응 수준으로 답해 주세요.',
+        '47':'엑셀·공유문서·CRM 등 도구 종류보다 정보 공유와 후속 연락의 실제 관리 수준으로 답해 주세요.',
+        '50':'최근 1년간 확인·기록한 시장동향 점검 횟수입니다. 같은 자료의 단순 재열람은 제외합니다.',
+        '51':'여러 형태를 병행한다면 주된 운영 형태 1개를 선택하고 추가 설명을 남겨 주세요.',
+        '52':'최근 1년간 실제 수출거래가 발생한 국가 수입니다. 연락처만 확보한 국가는 제외하며 간접수출의 도착국을 모르면 확인 필요를 선택합니다.',
+        '54':'통역·번역 지원은 어느 단계에서도 활용할 수 있습니다. 거래 내용을 이해하고 조율할 수 있는 수준으로 답해 주세요.',
+        '55':'기준 연도와 직접·간접수출 포함 범위를 함께 기록해 주세요. 전체 매출이 0이거나 구분자료가 없으면 확인 필요를 선택합니다.'
+    };
+    return guides[q.id] || '진단일 현재 상태를 기준으로 해당하는 답변을 선택해 주세요. 직접 수행 또는 외부 협력을 통해 실제로 가능한 수준을 포함합니다.';
 }
 
 // 초기 날짜 세팅
