@@ -30,6 +30,178 @@
         body.client-mode .consultant-only { display: none !important; }
         .fade-in { animation: fadeIn 0.4s ease-in; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    
+        /* ESG EXPORT brand theme — based on company PPT template */
+        @media screen {
+            :root {
+                --esg-navy: #17324f;
+                --esg-deep-blue: #245b9f;
+                --esg-blue: #338fbd;
+                --esg-sky: #5bb3de;
+                --esg-green: #8fbd45;
+                --esg-ink: #17324f;
+                --esg-muted: #617080;
+                --esg-line: #dbe7ef;
+                --esg-pale: #f3f8fb;
+            }
+            html { background: #f3f8fb; }
+            body {
+                color: var(--esg-ink);
+                background:
+                    radial-gradient(circle at 92% 7%, rgba(91,179,222,.12), transparent 24rem),
+                    linear-gradient(180deg, #f8fbfd 0, #f3f8fb 42rem, #eef5f8 100%) !important;
+                min-height: 100vh;
+            }
+            body::before {
+                content: "";
+                position: fixed;
+                inset: 0 0 auto 0;
+                height: 5px;
+                background: linear-gradient(90deg, var(--esg-green) 0 24%, var(--esg-sky) 24% 49%, var(--esg-blue) 49% 74%, var(--esg-deep-blue) 74% 100%);
+                z-index: 100;
+            }
+            header.no-print {
+                background: rgba(255,255,255,.96) !important;
+                border: 0 !important;
+                border-bottom: 1px solid var(--esg-line) !important;
+                padding: 1.1rem max(2rem, calc((100vw - 1120px)/2)) !important;
+                box-shadow: 0 6px 24px rgba(23,50,79,.06);
+                backdrop-filter: blur(12px);
+            }
+            header .text-2xl { color: var(--esg-navy) !important; letter-spacing: -.04em !important; }
+            header .text-2xl::after {
+                content: "";
+                display: inline-block;
+                width: 34px;
+                height: 5px;
+                margin-left: 10px;
+                vertical-align: middle;
+                background: linear-gradient(90deg, var(--esg-green) 0 33%, var(--esg-sky) 33% 66%, var(--esg-deep-blue) 66%);
+            }
+            header [class~="text-[9px]"] { color: var(--esg-blue) !important; letter-spacing: .14em !important; }
+            header button, header .client-badge { border-radius: 8px !important; }
+            header .client-badge { background: #eef8fc !important; border-color: #b9ddeb !important; color: var(--esg-deep-blue) !important; }
+            main.no-print { max-width: 1120px !important; padding-top: 3.25rem !important; padding-bottom: 5rem !important; }
+            #step-1 > .text-center:first-child {
+                position: relative;
+                overflow: hidden;
+                text-align: left !important;
+                padding: 2.6rem 3rem 2.5rem;
+                border: 1px solid rgba(36,91,159,.10);
+                border-radius: 18px;
+                background: rgba(255,255,255,.94);
+                box-shadow: 0 22px 60px rgba(23,50,79,.10);
+            }
+            #step-1 > .text-center:first-child::before {
+                content: "EXPORT DIAGNOSIS";
+                display: block;
+                margin-bottom: 1rem;
+                color: var(--esg-blue);
+                font-size: .78rem;
+                font-weight: 800;
+                letter-spacing: .24em;
+            }
+            #step-1 > .text-center:first-child::after {
+                content: "";
+                position: absolute;
+                left: 3rem;
+                bottom: 0;
+                width: 250px;
+                height: 7px;
+                background: linear-gradient(90deg, var(--esg-deep-blue) 0 32%, var(--esg-blue) 32% 61%, var(--esg-sky) 61% 82%, var(--esg-green) 82% 100%);
+            }
+            #main-title { color: var(--esg-navy) !important; font-size: clamp(2rem, 5vw, 3.25rem) !important; letter-spacing: -.055em; line-height: 1.18; }
+            #main-title + p { color: #6f7d89 !important; font-style: normal !important; letter-spacing: .08em; text-transform: uppercase; }
+            #client-intro {
+                position: relative;
+                text-align: left !important;
+                background: linear-gradient(90deg, #eef8fc, #f7fbfd) !important;
+                border: 1px solid #c6e3ef !important;
+                border-left: 7px solid var(--esg-blue) !important;
+                border-radius: 12px !important;
+                padding: 1.5rem 1.75rem !important;
+                box-shadow: 0 10px 30px rgba(51,143,189,.08);
+            }
+            #client-intro p:first-child { color: var(--esg-navy) !important; }
+            #step-1 > .bg-white, #step-2 > .bg-white, #step-3 > .bg-white, #step-4 > .bg-white {
+                border: 1px solid var(--esg-line) !important;
+                border-top: 1px solid var(--esg-line) !important;
+                border-radius: 16px !important;
+                box-shadow: 0 18px 50px rgba(23,50,79,.08) !important;
+            }
+            #step-1 > .bg-white { position: relative; overflow: hidden; }
+            #step-1 > .bg-white::before {
+                content: "";
+                position: absolute;
+                inset: 0 auto 0 0;
+                width: 6px;
+                background: linear-gradient(180deg, var(--esg-deep-blue), var(--esg-blue), var(--esg-green));
+            }
+            #step-1 h3, #step-3 h3, #step-4 h3 { color: var(--esg-navy) !important; }
+            #step-1 .bg-white h3 {
+                padding-bottom: 1rem;
+                border-bottom: 1px solid var(--esg-line);
+                letter-spacing: -.02em;
+            }
+            #step-1 label, #step-3 label { color: #5d6d7c !important; letter-spacing: .03em; }
+            #step-1 input, #step-1 select, #step-1 textarea, #step-3 input, #step-3 select, #step-3 textarea {
+                background: #f8fbfd !important;
+                border-color: #cfdee8 !important;
+                border-radius: 9px !important;
+                transition: border-color .2s, box-shadow .2s, background .2s;
+            }
+            #step-1 input:focus, #step-1 select:focus, #step-1 textarea:focus, #step-3 input:focus, #step-3 select:focus, #step-3 textarea:focus {
+                background: white !important;
+                border-color: var(--esg-blue) !important;
+                box-shadow: 0 0 0 4px rgba(91,179,222,.17) !important;
+            }
+            #step-1 > button[onclick="startDiag()"] {
+                position: relative;
+                overflow: hidden;
+                background: linear-gradient(100deg, var(--esg-deep-blue), var(--esg-blue)) !important;
+                border-radius: 11px !important;
+                box-shadow: 0 18px 35px rgba(36,91,159,.23) !important;
+                letter-spacing: -.01em;
+            }
+            #step-1 > button[onclick="startDiag()"]::before {
+                content: "";
+                position: absolute;
+                inset: 0 auto 0 0;
+                width: 10px;
+                background: var(--esg-green);
+            }
+            #step-1 > button[onclick="startDiag()"]:hover { transform: translateY(-2px); filter: brightness(.98); }
+            #step-2 > div:first-child { border-top: 5px solid var(--esg-blue) !important; }
+            #q-category { color: var(--esg-navy) !important; letter-spacing: -.02em; }
+            #q-progress { background: var(--esg-deep-blue) !important; border-radius: 7px !important; }
+            #progress-fill { background: linear-gradient(90deg, var(--esg-deep-blue), var(--esg-blue), var(--esg-green)) !important; }
+            #q-text { color: var(--esg-navy) !important; }
+            .option-btn {
+                background: #f8fbfd !important;
+                border: 1px solid #d7e4ec !important;
+                border-radius: 10px !important;
+            }
+            .option-btn:hover { border-color: var(--esg-sky) !important; background: #eef8fc !important; transform: translateX(3px); }
+            .option-btn.selected { border-color: var(--esg-blue) !important; background: #eef8fc !important; box-shadow: inset 5px 0 0 var(--esg-green), 0 8px 22px rgba(51,143,189,.10) !important; }
+            #next-q-btn:not(:disabled), #step-3 button.bg-navy, #step-4 button.bg-navy { background: var(--esg-deep-blue) !important; }
+            .bg-navy { background-color: var(--esg-navy) !important; }
+            .text-navy { color: var(--esg-navy) !important; }
+            .border-navy { border-color: var(--esg-navy) !important; }
+            table thead, .report-section-title { background: var(--esg-navy) !important; }
+            #infra-body .brand-material { background: #eef8fc !important; }
+            #infra-body .brand-material td:first-child { box-shadow: inset 5px 0 0 var(--esg-green); }
+            #infra-body .brand-material td:nth-child(2) input { font-weight: 700; }
+            @media (max-width: 640px) {
+                header.no-print { padding: .9rem 1rem !important; }
+                header .text-2xl { font-size: 1.15rem !important; }
+                header .text-2xl::after { width: 24px; height: 4px; margin-left: 6px; }
+                main.no-print { padding: 1.5rem 1rem 3.5rem !important; }
+                #step-1 > .text-center:first-child { padding: 2rem 1.4rem 1.8rem; }
+                #step-1 > .text-center:first-child::after { left: 1.4rem; width: 180px; }
+                #step-1 > .bg-white { padding: 1.5rem !important; }
+                #client-intro { padding: 1.2rem 1.25rem !important; }
+            }
+        }
     </style>
 </head>
 <body>
@@ -467,7 +639,8 @@ const DEFAULT_QUESTIONS = [
 // ═══════════ 수출 인프라 체크리스트 기본 데이터 ═══════════
 const DEFAULT_INFRA_ITEMS = [
     { name: "영문 홈페이지", status: "", note: "" },
-    { name: "영문(현지어) 카탈로그", status: "", note: "" },
+    { name: "영문회사소개서", status: "", note: "" },
+    { name: "영문 카다로그(제품소개)", status: "", note: "" },
     { name: "수출국 현지어 라벨", status: "", note: "" },
     { name: "ISO22000 / FSSC22000", status: "", note: "" },
     { name: "유기농인증", status: "", note: "" },
@@ -492,7 +665,7 @@ const DEFAULT_INFRA_ITEMS = [
 // ═══════════ 업종(제품군)별 인증 프리셋 ═══════════
 // 모든 업종 공통 인프라 항목
 const COMMON_INFRA = [
-    '영문 홈페이지', '영문(현지어) 카탈로그', '수출국 현지어 라벨/포장',
+    '영문 홈페이지', '영문회사소개서', '영문 카다로그(제품소개)', '수출국 현지어 라벨/포장',
     '영문 가격표 (Price List)', '무역서식 (P/L, C/I, B/L)', '원산지증명서(C/O)·FTA 원산지인증수출자',
     'TradeKorea 등록', 'BuyKorea 등록', 'B2B 링크드인 계정', '구글 검색엔진최적화 (SEO)'
 ];
@@ -618,6 +791,20 @@ function loadInfraItems() {
     const saved = localStorage.getItem('esg_infra_items_v4');
     if (saved) {
         infraItems = JSON.parse(saved);
+
+        // 기존 저장 데이터에도 새 영문 홍보자료 항목을 자동 반영
+        const homeIndex = infraItems.findIndex(it => it.name === '영문 홈페이지');
+        if (!infraItems.some(it => it.name === '영문회사소개서')) {
+            infraItems.splice(homeIndex >= 0 ? homeIndex + 1 : 1, 0, { name: '영문회사소개서', status: '', note: '' });
+        }
+        const legacyCatalog = infraItems.find(it => it.name === '영문(현지어) 카탈로그');
+        if (legacyCatalog) {
+            legacyCatalog.name = '영문 카다로그(제품소개)';
+        } else if (!infraItems.some(it => it.name === '영문 카다로그(제품소개)')) {
+            const companyProfileIndex = infraItems.findIndex(it => it.name === '영문회사소개서');
+            infraItems.splice(companyProfileIndex >= 0 ? companyProfileIndex + 1 : 2, 0, { name: '영문 카다로그(제품소개)', status: '', note: '' });
+        }
+        saveInfraItems();
     } else {
         infraItems = JSON.parse(JSON.stringify(DEFAULT_INFRA_ITEMS));
     }
@@ -632,7 +819,7 @@ function renderInfraTable() {
     const tbody = document.getElementById('infra-body');
     if (!tbody) return;
     tbody.innerHTML = infraItems.map((item, i) => `
-        <tr class="border-b hover:bg-gray-50 transition ${i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}">
+        <tr class="border-b hover:bg-gray-50 transition ${['영문회사소개서','영문 카다로그(제품소개)'].includes(item.name) ? 'brand-material' : ''} ${i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}">
             <td class="p-2 text-center text-xs text-gray-400 font-bold">${i + 1}</td>
             <td class="p-2">
                 <input type="text" value="${item.name}" onchange="updateInfra(${i},'name',this.value)"
