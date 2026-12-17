@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ESG EXPORT - 수출 기초 준비도 사전진단</title>
+    <title>ESG EXPORT - 수출 준비도 사전 진단</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lz-string@1.5.0/libs/lz-string.min.js"></script>
@@ -309,12 +309,12 @@
 
     <div id="step-1" class="step-content active space-y-8 fade-in">
         <div class="text-center space-y-2">
-            <h2 class="text-4xl font-black text-navy" id="main-title">수출 기초 준비도 사전진단</h2>
+            <h2 class="text-4xl font-black text-navy" id="main-title">수출 준비도 사전 진단</h2>
             <p class="text-gray-400 font-medium italic text-sm">Your Global Business Partner, ESG EXPORT CONSULTING</p>
         </div>
 
         <!-- 고객 자가진단 안내 (client 모드 전용) -->
-        <div id="client-intro" class="hidden bg-blue-50 border border-blue-200 rounded-2xl p-6 text-center"><p class="text-navy font-bold text-base">ESG수출경영연구원 수출 기초 준비도 진단</p><p class="text-sm text-gray-600 mt-2">기업 정보를 입력하고 현재 상태에 맞는 답변을 선택해 주세요. 결과보고서에서 기업의 준비도와 개선 방향을 확인할 수 있습니다. 응답 정보는 연구원의 진단·분석에 활용됩니다.</p></div>
+        <div id="client-intro" class="hidden bg-blue-50 border border-blue-200 rounded-2xl p-6 text-center"><p class="text-navy font-bold text-base">ESG수출경영연구원 수출 준비도 사전 진단</p><p class="text-sm text-gray-600 mt-2">기업 정보를 입력하고 현재 상태에 맞는 답변을 선택해 주세요. 결과보고서에서 기업의 준비도와 개선 방향을 확인할 수 있습니다. 응답 정보는 연구원의 진단·분석에 활용됩니다.</p></div>
 
 <div id="config-notice" class="hidden" role="status"></div>
         <!-- 기본정보 -->
@@ -417,7 +417,7 @@
         </div>
 
         <button onclick="startDiag()" class="w-full py-5 bg-navy text-white rounded-2xl font-black text-xl hover:bg-black transition-all shadow-xl">
-            수출 기초 준비도 진단 시작 · 7개 영역 · 60문항
+            수출 준비도 사전 진단 시작 · 7개 영역 · 60문항
         </button>
     </div>
 
@@ -531,7 +531,7 @@
 
 <!-- ═══════════ 인쇄용 보고서 ═══════════ -->
 <div id="report-template" class="print-only">
-<div class="print-page report-cover"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><div><p class="report-cover-kicker">EXPORT READINESS DIAGNOSIS</p><h1><span class="print-year"></span><br>수출 기초 준비도<br>사전진단 보고서</h1><p class="report-cover-en">Your Global Business Partner, ESG EXPORT CONSULTING</p><div class="report-cover-rule"></div><div class="report-cover-meta"><p>진단기업</p><p class="cover-company print-company"></p><p>업종: <span class="print-industry"></span></p><p>주요제품: <span class="print-product"></span></p><p>매출규모: <span class="print-revenue"></span> | 수출경험: <span class="print-export-exp"></span></p><p>우선 목표국: <span class="print-target"></span></p><p>진단일자: <span class="print-date"></span></p></div></div><div class="report-cover-issuer"><p>진단위원: <b class="print-consultant-name"></b> <span class="print-consultant-position"></span></p><p class="print-consultant-organization"></p><p>www.esgexport.kr</p></div></div>
+<div class="print-page report-cover"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><div><p class="report-cover-kicker">EXPORT READINESS DIAGNOSIS</p><h1><span class="print-year"></span><br>수출 준비도<br>사전 진단 보고서</h1><p class="report-cover-en">Your Global Business Partner, ESG EXPORT CONSULTING</p><div class="report-cover-rule"></div><div class="report-cover-meta"><p>진단기업</p><p class="cover-company print-company"></p><p>업종: <span class="print-industry"></span></p><p>주요제품: <span class="print-product"></span></p><p>매출규모: <span class="print-revenue"></span> | 수출경험: <span class="print-export-exp"></span></p><p>우선 목표국: <span class="print-target"></span></p><p>진단일자: <span class="print-date"></span></p></div></div><div class="report-cover-issuer"><p>진단위원: <b class="print-consultant-name"></b> <span class="print-consultant-position"></span></p><p class="print-consultant-organization"></p><p>www.esgexport.kr</p></div></div>
 
     <!-- PAGE 2: 기업개요 + 인적자원 -->
     <div class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div>
@@ -1773,7 +1773,7 @@ function applyClientMode() {
     const intro = document.getElementById('client-intro');
     if (intro) intro.classList.remove('hidden');
     // 문구 고객 친화적으로 변경
-    const t = document.getElementById('main-title'); if (t) t.innerText = '수출 기초 준비도 사전진단';
+    const t = document.getElementById('main-title'); if (t) t.innerText = '수출 준비도 사전 진단';
     const mt = document.getElementById('manager-section-title'); if (mt) mt.innerText = '📇 응답자(고객) 정보 — 진단 결과 안내를 위해 정확히 입력해 주세요';
     const ln = document.getElementById('lbl-manager-name'); if (ln) ln.innerHTML = '응답자 성함 <span class="text-red-500">*</span>';
     // 연락처 필수 표시
@@ -2301,7 +2301,7 @@ function localDate() {
 }
 
 // Update counts for custom versioned question banks and explain legacy links without overwriting them.
-document.querySelector('button[onclick="startDiag()"]').textContent = '수출 기초 준비도 진단 시작 · 7개 영역 · '+questions.length+'문항';
+document.querySelector('button[onclick="startDiag()"]').textContent = '수출 준비도 사전 진단 시작 · 7개 영역 · '+questions.length+'문항';
 if (SHARED_CFG && SHARED_CFG.v !== 7) {
  const notice=document.getElementById('config-notice'); notice.textContent='문항이 개정되어 최신 기초 준비도 문항을 적용했습니다. 링크의 제품·체크리스트 정보는 유지합니다.'; notice.classList.remove('hidden');
 }
