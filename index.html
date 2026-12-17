@@ -285,6 +285,8 @@
   #report-template .report-cover{page-break-after:always!important}
 }
 
+@media screen{.customer-proposal{border:1px solid #dbe7ef;border-left:4px solid #8fbd45;border-radius:8px;background:#f8fbfd;padding:16px;margin:10px 0}.customer-proposal small{display:block;color:#338fbd;font-weight:700;font-size:11px}.customer-proposal b{display:block;color:#17324f;font-size:14px;margin:6px 0}.customer-proposal p{font-size:13px;line-height:1.8;color:#617080}.support-card small{display:block;color:#617080;font-size:11px;margin-top:6px}.support-card a{display:inline-block;color:#245b9f;font-size:12px;margin-top:10px;text-decoration:underline}.support-grid{grid-template-columns:repeat(2,1fr)}.internal-review{text-align:left;border:1px dashed #c9dce7;border-radius:8px;padding:14px;margin:16px 0}.internal-review summary{cursor:pointer;font-size:13px;color:#617080;font-weight:700}.internal-response-table{width:100%;font-size:12px;margin-top:15px}.internal-response-table th,.internal-response-table td{border-bottom:1px solid #dbe7ef;padding:8px;text-align:left;vertical-align:top}.internal-response-table td:first-child{white-space:nowrap}@media(max-width:640px){.support-grid{grid-template-columns:1fr}.internal-review{overflow-x:auto}}}
+@media print{.customer-proposal{padding:3mm 4mm;border:1px solid #dbe7ef;border-left:1.5mm solid #8fbd45;background:#f3f8fb;margin:3mm 0;break-inside:avoid}.customer-proposal small{display:block;color:#338fbd;font-size:7pt;font-weight:700}.customer-proposal b{display:block;color:#17324f;font-size:9pt;margin:1mm 0}.customer-proposal p{font-size:8.5pt;color:#617080;line-height:1.75;margin:1mm 0}#print-gov-reco .support-card{padding:4mm!important;break-inside:avoid}#print-gov-reco .support-card small{display:block;font-size:8pt;color:#617080;margin:1mm 0}#print-gov-reco .support-card p{font-size:8.5pt;line-height:1.75;margin:1.5mm 0}#print-gov-reco a{font-size:8pt;color:#245b9f;text-decoration:underline}}
 </style>
 </head>
 <body>
@@ -480,7 +482,7 @@
             <!-- 영역별 점수 바 -->
             <div id="section-bars" class="text-left space-y-3 my-8"></div>
 
-<div id="followup-summary"></div>
+<section id="customer-recommendations" class="text-left"><h3 class="text-xl font-black text-navy mb-3">기업별 개선제안</h3><div id="customer-proposals"></div></section><details class="consultant-only internal-review"><summary>내부 확인용 · 응답 검토사항</summary><div id="followup-summary"></div></details><details class="consultant-only internal-review"><summary>내부 확인용 · 전체 문항 응답</summary><div id="internal-response-body"></div></details>
             <!-- 상담 연계 -->
             <div id="gov-reco" class="text-left my-8"></div>
 
@@ -582,37 +584,11 @@
         </div>
         <p id="print-coverage"></p><h3 class="text-lg font-black text-navy mb-4">영역별 기초 준비도</h3>
         <div id="print-section-summary" class="space-y-2"></div>
-        <div class="report-score-method"><b>자가응답 준비도 참고지수 안내</b><p>준비도 문항만 0·25·50·75·100으로 환산합니다. 현황 문항과 확인 필요·해당 없음 검토·미응답은 점수에서 제외하며, 응답한 영역에 기존 가중치를 적용합니다. 제외·확인 대기 항목은 상단에 함께 표시합니다.</p><p>참고 구간: 90 이상 준비·관리 항목 다수 확인 / 80~89 실행 준비 항목 다수 확인 / 65~79 구체적 준비 진행 / 50~64 기본 준비 보완 필요 / 50 미만 기초 항목부터 확인 필요. 구간과 가중치는 상담용 운영 기준이며 검증된 기업 등급이 아닙니다.</p><p>자금·필수요건·납기·대금 회수의 부족 또는 미확인 사항은 총점과 별도로 상담에서 확인합니다.</p></div>
+        <div class="report-score-method"><b>결과 해석 안내</b><p>현재 응답한 준비도 항목을 바탕으로 산출한 참고지수입니다. 상담용 현황과 확인 필요·해당 없음 검토 항목은 점수에 포함하지 않았습니다. 확인 대기 응답이 있으면 잠정 결과로 활용하십시오.</p><p>각 영역의 준비상태와 아래 컨설턴트 의견·개선제안을 함께 살펴보십시오. 기업 간 순위나 수출 성공 가능성을 판정하는 등급은 아닙니다.</p></div>
     </div>
 
-    <div id="print-details"></div>
-
-<section class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><h2>4.8 대면 상담 확인사항</h2><p class="print-note">자금·필수요건·납기·대금 회수, 확인 필요 및 해당 없음 검토를 우선 확인합니다. 상담 후 담당자·완료예정일·후속 확인일을 정합니다.</p><div id="print-followups"></div></section>
-    <!-- PAGE: 상담 연계 -->
-    <div class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div>
-        <h2 class="text-2xl font-black border-b-4 border-navy pb-3 mb-8">5. 상담·지원 연계 분야</h2>
-        <p class="text-sm text-gray-500 mb-6">응답 결과를 바탕으로 상담할 분야를 정리했습니다. 구체적인 지원사업과 신청 가능 여부는 대면 상담에서 확인합니다.</p>
-        <div id="print-gov-reco" class="space-y-3"></div>
-    </div>
-
-    <!-- PAGE: 컨설턴트 의견 -->
-    <div class="print-page report-opinion-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div>
-        <div>
-            <h2 class="text-2xl font-black border-b-4 border-navy pb-3 mb-8">6. 사전진단 요약 · 상담 의견</h2>
-            <div id="print-opinion" class="text-base leading-relaxed text-gray-700 whitespace-pre-wrap p-8 bg-gray-50 rounded-2xl border"></div>
-        </div>
-        <div class="report-signature">
-            <div>
-                <p class="signature-kicker">Issued by ESG EXPORT</p>
-                <p class="text-xl font-black text-navy mt-1">국제통상학 박사 / 경영지도사</p>
-                <p class="signature-name"><span class="print-consultant-name"></span> <span class="print-consultant-position"></span></p>
-            </div>
-            <div class="text-right">
-                <p class="signature-org print-consultant-organization"></p>
-                <p class="text-sm text-gray-400">www.esgexport.kr</p>
-            </div>
-        </div>
-    </div>
+<section class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><h2>4. 컨설턴트 종합 의견과 개선제안</h2><div id="print-opinion" class="whitespace-pre-wrap"></div><h3>기업별 우선 개선제안</h3><div id="print-proposals"></div></section>
+<section class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><h2>5. 정부지원사업 연계 추천</h2><p class="print-note">현재 진단에서 나타난 준비과제와 업종을 기준으로 연계할 사업을 제안합니다.</p><div id="print-gov-reco"></div><p class="print-note">연계 검토용 추천입니다. 신청 가능 여부·모집기간·지원범위·자부담·중복지원 조건은 신청 시 최신 공고로 확인하십시오. 공식 안내 확인: 2026-12-17.</p><div class="report-signature"><div><p class="signature-kicker">ESG EXPORT CONSULTING</p><p>발행·상담 담당</p><p class="signature-name"><span class="print-consultant-name"></span> <span class="print-consultant-position"></span></p></div><div><p class="signature-org print-consultant-organization"></p><p>www.esgexport.kr</p></div></div></section>
 </div>
 
 <script>
@@ -1984,39 +1960,50 @@ function getGrade(score) {
 // ※ 사업명·주관기관은 대표적인 상시 사업 기준이며, 매년 공고/조건이 바뀌므로 실제 신청 전 확인 필요.
 // 진단 결과로 맞춤 정부지원사업 추천 (취약영역 + 수출경험 기반)
 function recommendGovPrograms() {
-    const areas=[
-        ['수출계획·예산 상담','목표시장, 추진일정, 준비비용과 대금 수령 전 자금을 정리합니다.'],
-        ['무역실무·담당자 교육','담당자의 역할과 필요한 교육·외부 협력업무를 확인합니다.'],
-        ['제품·서비스 준비 상담','비교제품, 디자인·현지화, 공급·납기와 클레임 대응을 확인합니다.'],
-        ['기술·노하우·권리 보호 상담','고객가치를 설명할 근거, 기술자료와 필요한 보호조치를 확인합니다.'],
-        ['인증·물류·결제 상담','대상국의 실제 적용 요건과 물류·서류·결제 준비를 확인합니다.'],
-        ['홍보자료·바이어 발굴 상담','자사에 맞는 판매채널, 소개자료와 문의 대응을 정리합니다.'],
-        ['해외영업 후속관리 상담','시장정보 활용, 바이어 연락과 파트너 관리방법을 확인합니다.']
-    ];
-    const ranked=CATEGORIES.map((c,i)=>({i,score:getCategoryScore(i),pending:getCoverage(i).unknown+getCoverage(i).pendingNA}));
-    ranked.sort((a,b)=>b.pending-a.pending || (a.score??-1)-(b.score??-1));
-    return ranked.slice(0,3).map(x=>({name:areas[x.i][0],org:'이에스지수출경영연구원 · 필요 시 수출유관기관 연계',desc:areas[x.i][1],reason:CATEGORIES[x.i].name}));
+    const low=(ids)=>questions.some((q,i)=>ids.includes(q.id)&&(!scores[i]||scores[i]<0||scores[i]<=3));
+    const categoryLow=(cat)=>getCategoryScore(cat)===null||getCategoryScore(cat)<80;
+    const agriculture=fieldValue('company_category')==='food'||/농|식품|축산|수산/.test(fieldValue('company_industry')+' '+fieldValue('business_model'));
+    const programs=[];
+    if(low(['23','31','33'])) programs.push({
+        name:'해외규격인증획득지원사업',org:'중소벤처기업부 · 중소기업 수출규제대응지원센터',
+        desc:'필요한 해외규격인증의 시험·인증·상담 비용 지원을 검토할 수 있습니다.',
+        reason:'목표국의 인증·규격 대응 준비를 보완하는 데 연결할 수 있습니다. 적용 인증을 먼저 특정한 뒤 지원대상을 확인하십시오.',
+        url:'https://www.smes.go.kr/globalcerti/'
+    });
+    if(agriculture) programs.push({
+        name:'aT 농식품 수출지원사업',org:'한국농수산식품유통공사(aT)',
+        desc:'농식품 현지화·해외인증 등 필요한 지원 분야의 사업을 검토할 수 있습니다.',
+        reason:'농식품 기업의 제품·표시·인증 준비와 현지화에 연계할 수 있습니다. 품목과 목표국에 맞는 세부사업을 선택하십시오.',
+        url:'https://www.nongupez.go.kr/nsm/bizAply/wholeBiz/wholeBizDtls?afbzCd=AB000406&bizYr=2026'
+    });
+    if([0,1,2,3,4,5].some(categoryLow)) programs.push({
+        name:'수출바우처 사업',org:'중소벤처기업진흥공단 · KOTRA 등 사업별 운영기관',
+        desc:'시장조사·교육·통번역·디자인·홍보·해외규격인증 등 필요한 수출서비스 활용을 검토할 수 있습니다.',
+        reason:'진단에서 확인된 보완과제에 맞춰 필요한 서비스를 묶어 준비하는 데 활용할 수 있습니다.',
+        url:'https://www.exportvoucher.com/portal/bizinfo/voucher_01?active_menu_cd=EZ001001001'
+    });
+    if(categoryLow(5)||categoryLow(6)) programs.push({
+        name:'해외지사화사업',org:'KOTRA · 중소벤처기업진흥공단 · 세계한인무역협회',
+        desc:'현지 네트워크를 활용한 시장조사·바이어 발굴·마케팅 등의 지원을 검토할 수 있습니다.',
+        reason:'현지 영업·바이어 관리 자원이 필요한 경우 목표지역과 서비스 단계에 맞춰 연계할 수 있습니다.',
+        url:'https://www.kotra.or.kr/upload/2026/03/30/BM202603300000091471_0.pdf'
+    });
+    return programs.slice(0,4);
 }
 
 // ═══════════ 동적 컨설턴트 의견 생성 ═══════════
 function generateDynamicComment() {
-    const coverage=getCoverage(); const value=calculateScore(); const follow=getFollowUps();
-    const lines=[
-        '[수출 기초 준비도 사전진단 · 대면 상담용 응답 요약]',
-        `기업: ${fieldValue('company_name')}`,
-        `기준: ${fieldValue('company_product')||'제품·서비스 미기재'} / ${fieldValue('target_country')||'목표국 미정'}`,
-        `자가응답 준비도 참고지수: ${scoreText(value)} / 100`,
-        `준비도 ${coverage.total}문항 중 점수 응답 ${coverage.answered}, 확인 필요 ${coverage.unknown}, 해당 없음 검토 ${coverage.pendingNA}, 미응답 ${coverage.missing}`,
-        '', '1. 상담에서 우선 확인할 사항'
-    ];
-    if(!follow.length) lines.push('자가응답에서 낮은 단계·확인 대기 항목은 없습니다. 대면 미팅에서 주요 응답의 근거를 확인합니다.');
-    follow.slice(0,10).forEach(x=>lines.push(`- ${x.q.q}\n  현재 응답: ${x.answer}${x.note?' / 메모: '+x.note:''}`));
-    if(follow.length>10) lines.push(`그 외 ${follow.length-10}개 항목은 보고서의 전체 응답 내역을 확인합니다.`);
-    lines.push('', '2. 대면 미팅에서 확인할 내용',
-        '제품·서비스와 우선 목표국을 기준으로 적용 요건, 주문 이행·납기, 대금 수령 전 자금과 회수조건을 확인합니다.',
-        '확인 필요·해당 없음의 사유와 높은 단계로 응답한 항목의 근거를 확인합니다.',
-        '', '3. 상담 후 실행과제', '보완할 업무별 담당자·완료예정일·후속 확인일을 정합니다.',
-        '', '※ 자가응답을 바탕으로 자동 정리한 사전진단 요약입니다. 업종별 세부 적합성과 실무 검증은 대면 상담에서 확인합니다.');
+    const value=calculateScore(),c=getCoverage();
+    const ranked=CATEGORIES.map((cat,i)=>({name:cat.name,score:getCategoryScore(i)})).filter(x=>x.score!==null).sort((a,b)=>b.score-a.score);
+    const lines=['[컨설턴트 종합 의견 · 사전진단 응답 기반]',`진단기업: ${fieldValue('company_name')}`,`주요 제품·서비스: ${fieldValue('company_product')||'미기재'} / 우선 목표국: ${fieldValue('target_country')||'미정'}`,''];
+    if(value===null) lines.push('현재 응답만으로 종합 준비도 지수를 산출하기 어렵습니다. 우선 제품·목표시장과 기본 준비현황을 정리하는 것이 필요합니다.');
+    else lines.push(`귀사의 자가응답 준비도 참고지수는 ${value}점입니다. 응답한 항목을 기준으로 ‘${getGrade(value).label}’에 해당하며, 현재 준비된 부분과 보완할 부분을 영역별로 살펴볼 수 있습니다.`);
+    if(c.answered<c.total) lines.push(`준비도 ${c.total}문항 중 ${c.answered}문항의 점수 응답을 반영했습니다. 확인 필요 ${c.unknown}건과 해당 없음 검토 ${c.pendingNA}건${c.missing?' 및 미응답 '+c.missing+'건':''}이 있어 결과는 잠정적인 참고자료로 활용하십시오.`);
+    if(ranked.length){
+        lines.push('','현재 준비가 상대적으로 진행된 영역',...ranked.slice(0,2).map(x=>`- ${x.name}: ${x.score}점`));
+        lines.push('','우선 보완 방향',...getCustomerProposals().slice(0,3).map((x,i)=>`${i+1}. ${x.action}`));
+    }
+    lines.push('','제품·목표시장과 현재 자원에 맞춰 우선순위를 정하고, 아래 개선제안과 지원사업을 연결하여 단계적으로 준비하는 것을 제안합니다.');
     document.getElementById('consultant_opinion').value=lines.join('\n');
 }
 
@@ -2084,7 +2071,9 @@ function showResults() {
     document.getElementById('stat-tiles').innerHTML=[['준비도 문항',coverage.total],['점수 응답',coverage.answered],['확인·적용 검토',coverage.unknown+coverage.pendingNA],['상담 확인 항목',follow.length]]
         .map(([label,count])=>`<div class="summary-tile"><small>${label}</small><strong>${count}<span>개</span></strong></div>`).join('');
     renderFollowUps();
-    document.getElementById('gov-reco').innerHTML=`<h3 class="text-xl font-black text-navy mb-3">상담·지원 연계 분야</h3><div class="support-grid">${recommendGovPrograms().map(p=>`<div class="support-card"><b>${escapeReportText(p.name)}</b><p>${escapeReportText(p.desc)}</p></div>`).join('')}</div><p class="text-xs text-gray-500 mt-3">구체적인 지원사업과 신청 가능 여부는 대면 상담에서 확인합니다.</p>`;
+    renderInternalResponses();
+    document.getElementById('customer-proposals').innerHTML=customerProposalsHTML();
+    document.getElementById('gov-reco').innerHTML='<h3 class="text-xl font-black text-navy mb-3">정부지원사업 연계 추천</h3><div class="support-grid">'+supportProgramsHTML()+'</div><p class="note-small">연계 검토용 추천입니다. 신청 시 최신 공고의 대상·일정·지원조건을 확인하십시오.</p>';
     // Country/product-specific regulations are verified during the meeting.
     document.getElementById('import-reg').innerHTML='';
     drawRadarChart(); preparePrint(value,grade);
@@ -2145,14 +2134,10 @@ function preparePrint(score, gradeInfo) {
     const profile=basicProfile();
     const profileRows=[['우선 목표국',profile.targetCountry||'미정'],['목표 고객·판매방식',profile.targetCustomer],['사업모델',profile.businessModel],['수출업무 담당 형태',profile.exportRole],['품질관리 담당 형태',profile.qualityRole],['컨설팅 이용',profile.consulting],['바우처 활용',profile.voucher],['국내 브랜드 인지도',profile.domesticBrand],['매출 기준 연도 / 수출 범위',[profile.revenueYear,profile.exportScope].filter(Boolean).join(' / ')]];
     document.getElementById('print-basic-profile').innerHTML='<table><tbody>'+profileRows.map(([label,value])=>`<tr><td>${escapeReportText(label)}</td><td>${escapeReportText(value||'미기재')}</td></tr>`).join('')+'</tbody></table>';
-    document.getElementById('print-details').innerHTML=CATEGORIES.map((cat,ci)=>{
-        const c=getCoverage(ci); const rows=questions.map((q,i)=>q.cat!==ci?'':`<tr><td class="question-number">${i+1}</td><td><small class="question-kind">${isContext(q)?'현황 확인':'기초 준비도'}</small>${escapeReportText(q.q)}</td><td class="question-answer">${escapeReportText(getAnswer(i))}${answerNotes[i]?'<small class="answer-memo">메모: '+escapeReportText(answerNotes[i])+'</small>':''}</td><td class="question-score">${isContext(q)?'현황':getItemPoints(i)===null?'검토':getItemPoints(i)+'점'}</td></tr>`).join('');
-        return `<section class="print-page report-detail-page">${REPORT_BRAND_HEADER}<h2>4.${ci+1} ${escapeReportText(cat.name)}</h2><div class="report-score-card"><div><b>기초 준비도 · 응답 내역</b><br><small>점수 응답 ${c.answered}/${c.total} · 확인 대기 ${c.unknown+c.pendingNA} · 영역 가중치 ${cat.weight}%</small></div><strong>${scoreText(getCategoryScore(ci))}<small> / 100</small></strong></div><table class="report-question-table"><colgroup><col style="width:12mm"><col><col style="width:51mm"><col style="width:17mm"></colgroup><thead><tr><th>번호</th><th>질문</th><th>응답</th><th>구분</th></tr></thead><tbody>${rows}</tbody></table></section>`;
-    }).join('');
     const counts=['있음','없음','진행중','확인 필요','해당 없음 검토'].map(status=>`${status} ${infraItems.filter(x=>x.status===status).length}`).join(' · ');
-    document.getElementById('print-infra-checklist').innerHTML=`<div class="infra-print-count">총 ${infraItems.length}개 · ${counts}</div><p class="print-note">인증 목록은 현황 확인용입니다. 실제 필요 여부는 제품·목표국·판매방식에 따라 대면 상담에서 확인합니다.</p><table class="infra-print-table"><colgroup><col style="width:11mm"><col><col style="width:27mm"><col style="width:57mm"></colgroup><thead><tr><th>번호</th><th>항목</th><th>상태</th><th>비고</th></tr></thead><tbody>${infraItems.map((item,i)=>`<tr><td>${i+1}</td><td>${escapeReportText(item.name)}</td><td>${escapeReportText(item.status||'미입력')}</td><td>${escapeReportText(item.note||'')}</td></tr>`).join('')}</tbody></table>`;
-    document.getElementById('print-followups').innerHTML=followUpHTML();
-    document.getElementById('print-gov-reco').innerHTML=recommendGovPrograms().map(p=>`<div><b>${escapeReportText(p.name)}</b><p>${escapeReportText(p.desc)}</p></div>`).join('');
+    document.getElementById('print-infra-checklist').innerHTML=`<div class="infra-print-count">총 ${infraItems.length}개 · ${counts}</div><p class="print-note">인증·등록의 보유 현황입니다. 필요한 항목은 제품·목표국·판매방식에 따라 다릅니다.</p><table class="infra-print-table"><colgroup><col style="width:11mm"><col><col style="width:27mm"><col style="width:57mm"></colgroup><thead><tr><th>번호</th><th>항목</th><th>상태</th><th>비고</th></tr></thead><tbody>${infraItems.map((item,i)=>`<tr><td>${i+1}</td><td>${escapeReportText(item.name)}</td><td>${escapeReportText(item.status||'미입력')}</td><td>${escapeReportText(item.note||'')}</td></tr>`).join('')}</tbody></table>`;
+    document.getElementById('print-proposals').innerHTML=customerProposalsHTML();
+    document.getElementById('print-gov-reco').innerHTML=supportProgramsHTML();
 }
 
 // ═══════════ 데이터 저장/초기화 ═══════════
@@ -2328,6 +2313,76 @@ if (SHARED_CFG && SHARED_CFG.v !== 7) {
 }
 // Associate existing form labels with their controls.
 document.querySelectorAll('#step-1 input[id],#step-1 select[id]').forEach(input=>{const label=input.parentElement.querySelector('label');if(label&&!label.htmlFor)label.htmlFor=input.id;});
+
+function getCustomerProposals() {
+    const actions={
+        '02':'대표자와 담당자가 수출 추진목표를 공유하고, 필요한 시간·인력·예산의 배정 계획을 정리하는 것이 좋습니다.',
+        '03':'대표 품목·서비스와 우선 목표국을 정한 뒤 고객·판매방법·담당자·일정·예산이 연결된 실행계획을 작성하십시오.',
+        '04':'시장조사·홍보자료·인증·출장 등 필요한 비용을 항목별로 나누고, 확보 자금에 맞춰 추진 순서를 정하십시오.',
+        '추가-03':'생산·조달·물류비의 지급시기와 수출대금 수령시기를 비교하여 자금 공백을 파악하고 조달계획을 마련하십시오.',
+        '05':'매출목표와 시장 진출 전략을 단계별 할 일·일정으로 구체화하고 진행상황을 주기적으로 확인하십시오.',
+        '06':'수출업무의 결정권자, 보고 시점과 후속 조치 확인방법을 간단한 업무표로 정리하십시오.',
+        '11':'대표자 직접 수행·직원 겸직·외부 협력 중 자사 방식에 맞춰 견적·서류·고객응대의 담당과 책임을 정하십시오.',
+        '12':'담당자에게 필요한 무역실무 교육과 관세사·물류업체 등 외부 협력 범위를 정리하십시오.',
+        '14':'제품·서비스의 점검기준과 기록 양식을 마련하고 문제가 발생했을 때 수정할 절차를 정리하십시오.',
+        '15':'담당업무에 필요한 수출교육을 선정하고 교육시간·예산을 확보하여 실제 업무에 적용하십시오.',
+        '18':'동일 용도·사양의 비교제품을 선정하여 가격과 제공가치를 함께 비교하고 수출가격 제안 근거를 정리하십시오.',
+        '19':'비교제품 대비 품질의 강점과 보완점을 시험자료·고객 사례 등으로 정리하십시오.',
+        '20':'국내 비교제품의 외관·사용 편의·포장을 검토하여 자사 디자인의 강점과 개선 우선순위를 정리하십시오.',
+        '22':'맞춤 제작이 가능한 디자인·포장의 범위와 필요한 비용·기간을 정리하여 바이어에게 안내할 수 있도록 준비하십시오.',
+        '23':'우선 목표국의 라벨·성분·규격 요구를 확인하고 필요한 수정사항을 자체 담당자 또는 전문업체와 정리하십시오.',
+        '24':'예상 주문에 필요한 생산·조달·서비스 자원을 점검하고, 약속할 수 있는 납기와 지연 시 조정방법을 마련하십시오.',
+        '25':'품질점검과 클레임 처리 절차를 정리하고 제기 시기·입증방법·처리방식 등 거래상 합의사항을 문서화하십시오.',
+        '28':'자사 브랜드·기술·콘텐츠의 권리와 사용 범위를 정리하고, 목표국에서 필요한 보호조치를 검토하십시오.',
+        '31':'목표국·제품에 적용되는 기술규정·시험·평가 요건을 파악한 뒤 필요한 자료와 진행 순서를 정리하십시오.',
+        '33':'우선 목표국과 제품에 실제 적용되는 품질·안전·인증·인허가 요건을 먼저 파악하고, 필요한 항목의 준비 순서를 정하십시오.',
+        '34':'외국어 회사소개서·제품 카다로그·소개 페이지의 누락 정보를 보완하고 제품정보·연락처를 최신 상태로 유지하십시오.',
+        '35':'운송·통관 협력업체와 예상 일정·비용·연락체계를 확보하여 주문 시 처리할 수 있도록 준비하십시오.',
+        '36':'적용 가능한 FTA와 원산지 증빙 필요성을 확인하고, 필요한 자료의 확보·관리방법을 정리하십시오.',
+        '37':'거래에 필요한 무역서류의 항목을 이해하고, 자체 작성 또는 대행 결과의 내용·기한을 확인할 방법을 마련하십시오.',
+        '38':'바이어 신용과 결제조건을 점검하고, 대금 회수 일정·미회수·환율변동에 대한 자사 대응방법을 정리하십시오.',
+        '40':'거래조건에 따라 제품·서비스 원가와 물류·부대비용을 반영한 견적표를 만들고 예상 이익을 확인하십시오.',
+        '43':'해외 고객이 기업·제품 정보와 문의방법을 쉽게 확인할 수 있도록 외국어 소개 페이지를 보완하십시오.',
+        '46':'외국어 소개자료에 고객이 궁금해할 사양·강점·활용사례·문의방법을 구체적으로 제시하십시오.',
+        '47':'바이어의 관심품목·상담이력·담당자·다음 연락일을 공유문서나 CRM으로 관리하여 후속 연락 누락을 줄이십시오.',
+        '49':'문의·상담·견적의 진행상황과 다음 할 일을 정리하고 지연된 업무를 주기적으로 조정하십시오.',
+        '53':'자사에 현지 파트너가 필요한지 판단한 뒤 후보의 취급품목·판매지역·거래조건을 비교하고 역할을 협의하십시오.',
+        '54':'필요한 통역·번역 지원과 제품·거래조건 답변자료를 준비하고, 합의 내용을 기록하여 후속 업무로 연결하십시오.'
+    };
+    const general=[
+        '목표시장에 맞는 수출계획과 자원 배분을 구체화하고 진행상황을 정기적으로 점검하십시오.',
+        '수출업무 담당자의 역할과 필요한 교육·외부 협력체계를 정리하십시오.',
+        '제품·서비스의 강점과 현지화·공급·납기 준비를 구체적인 자료로 정리하십시오.',
+        '고객에게 설명할 기술·노하우의 이점과 이를 뒷받침할 자료를 보완하십시오.',
+        '목표국의 적용 요건과 물류·서류·결제·견적 준비를 거래 흐름에 맞춰 정리하십시오.',
+        '목표 고객이 활용하는 홍보·판매채널을 선정하고 소개자료와 문의 대응방법을 보완하십시오.',
+        '시장·경쟁사 정보를 영업활동에 반영하고 바이어·파트너의 후속관리를 체계화하십시오.'
+    ];
+    const candidates=getFollowUps().filter(x=>!isContext(x.q));
+    const proposals=candidates.slice(0,5).map(x=>({id:x.q.id,cat:x.q.cat,title:x.q.q.replace(/은\?$|는\?$|\?$/,''),reason:scores[x.i]>0?'현재 응답에서 기초 준비의 보완 필요성이 나타났습니다.':'현재 자료만으로 준비 수준이나 적용 여부를 확정하기 어려운 항목입니다.',action:actions[x.q.id]||general[x.q.cat]}));
+    if(!proposals.length){
+        const ranked=CATEGORIES.map((c,i)=>({i,score:getCategoryScore(i)})).filter(x=>x.score!==null).sort((a,b)=>a.score-b.score);
+        ranked.slice(0,3).forEach(x=>proposals.push({id:'area-'+x.i,cat:x.i,title:CATEGORIES[x.i].name+' 보완·유지',reason:x.score>=90?'준비된 체계를 유지하고 실제 거래에 맞게 보완할 수 있습니다.':'영역별 응답을 기준으로 다음 단계의 준비를 구체화할 수 있습니다.',action:general[x.i]}));
+    }
+    return proposals;
+}
+
+function customerProposalsHTML() {
+    const proposals=getCustomerProposals();
+    if(!proposals.length) return '<p>점수 응답이 확보되면 기업 상황에 맞춘 개선제안을 구체화할 수 있습니다.</p>';
+    return proposals.map((p,i)=>`<div class="customer-proposal"><small>제안 ${i+1} · ${escapeReportText(CATEGORIES[p.cat].name)}</small><b>${escapeReportText(p.title)}</b><p>${escapeReportText(p.reason)}</p><p>${escapeReportText(p.action)}</p></div>`).join('');
+}
+
+function supportProgramsHTML() {
+    const programs=recommendGovPrograms();
+    if(!programs.length) return '<p>현재 응답에서 우선 연계할 사업을 특정하지 않았습니다. 향후 추진과제에 맞춰 지원사업을 검토할 수 있습니다.</p>';
+    return programs.map((p,i)=>`<div class="support-card"><b>${i+1}. ${escapeReportText(p.name)}</b><small>${escapeReportText(p.org)}</small><p>${escapeReportText(p.desc)}</p><p><strong>연계 이유</strong> ${escapeReportText(p.reason)}</p><a href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">공식 사업 안내</a></div>`).join('');
+}
+
+function renderInternalResponses() {
+    document.getElementById('internal-response-body').innerHTML='<table class="internal-response-table"><thead><tr><th>번호</th><th>질문</th><th>응답</th><th>메모</th></tr></thead><tbody>'+collectResponses().map((r,i)=>`<tr><td>${i+1}</td><td>${escapeReportText(r.question)}</td><td>${escapeReportText(r.answer)}</td><td>${escapeReportText(r.note)}</td></tr>`).join('')+'</tbody></table>';
+}
+
 // 초기 날짜 세팅
 document.getElementById('diag_date').value = localDate();
 </script>
