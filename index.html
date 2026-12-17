@@ -324,7 +324,7 @@
                 <div class="space-y-1"><label class="text-xs font-bold text-gray-500 uppercase">대상 기업명 *</label><input type="text" id="company_name" class="w-full p-3.5 bg-gray-50 border rounded-xl focus:ring-2 focus:ring-blue-200 outline-none" placeholder="예: 주식회사 에이블랩스"></div>
                 <div class="space-y-1"><label class="text-xs font-bold text-gray-500 uppercase">업종 / 산업분야</label><input type="text" id="company_industry" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none" placeholder="예: 화장품 제조업"></div>
                 <div class="space-y-1"><label class="text-xs font-bold text-gray-500 uppercase">주요 제품/서비스</label><input type="text" id="company_product" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none" placeholder="예: 기능성 스킨케어, 마스크팩"></div>
-                <div class="space-y-1"><label class="text-xs font-bold text-gray-500 uppercase">HS코드 (모르면 비워두세요)</label><input type="text" id="company_hscode" onblur="autoDetectIndustry()" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none" placeholder="예: 3304 (앞 2~4자리)"></div>
+                <div class="space-y-1"><label class="text-xs font-bold text-gray-500 uppercase">HS코드 (모르면 비워두세요)</label><input type="text" id="company_hscode" oninput="autoDetectIndustry()" onchange="autoDetectIndustry()" onblur="autoDetectIndustry()" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none" placeholder="예: 3304 (앞 2~4자리)"></div>
                 <div class="space-y-1 md:col-span-2">
                     <label class="text-xs font-bold text-gray-500 uppercase">제품군(업종) — 선택 시 업종별 참고 체크리스트가 적용됩니다</label>
                     <select id="company_category" onchange="onCategoryChange()" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none font-bold text-navy">
@@ -366,7 +366,7 @@
             </div>
         </div>
 
-<div class="bg-white p-8 rounded-3xl shadow-xl border"><h3 class="text-lg font-black text-navy mb-6">진단 기준과 기업 현황</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="space-y-1"><label for="target_country" class="text-xs font-bold text-gray-500">우선 목표국 (미정이면 비워두세요)</label><input id="target_country" placeholder="예: 일본" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="target_customer" class="text-xs font-bold text-gray-500">목표 고객·판매방식</label><input id="target_customer" placeholder="예: 현지 유통사, 기업 납품, 온라인 소비자" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="business_model" class="text-xs font-bold text-gray-500">주된 사업모델</label><select id="business_model" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>제조</option><option>농산물 생산·가공</option><option>유통·무역</option><option>서비스</option><option>복합·기타</option></select></div></div><details class="reference-fields"><summary>추가 기업정보 입력 (선택)</summary><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="space-y-1"><label for="consulting_history" class="text-xs font-bold text-gray-500">수출컨설팅 이용</label><select id="consulting_history" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>이용 경험 없음</option><option>상담·컨설팅 진행 중</option><option>수출컨설팅 받음</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="voucher_history" class="text-xs font-bold text-gray-500">수출바우처 등 지원사업</label><select id="voucher_history" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>활용 경험 없음</option><option>신청·선정 준비 중</option><option>선정되어 활용 중</option><option>활용 완료</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="export_role" class="text-xs font-bold text-gray-500">수출업무 담당 형태</label><select id="export_role" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>미지정</option><option>직원 겸직</option><option>대표자 전담</option><option>전담인력 1~2명</option><option>전담인력 3명 이상</option><option>전담팀 + 대표자 직접 관여</option></select></div><div class="space-y-1"><label for="quality_role" class="text-xs font-bold text-gray-500">품질관리 담당 형태</label><select id="quality_role" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>전담부서</option><option>직원 겸직</option><option>대표자 직접 수행</option><option>외부 전문기관·공급처 협력</option><option>미지정</option></select></div><div class="space-y-1"><label for="domestic_brand" class="text-xs font-bold text-gray-500">국내 브랜드 인지도</label><select id="domestic_brand" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>국내에서는 인지도 있음</option><option>국내 인지도 낮음</option><option>자사 브랜드 노출이 주된 사업방식이 아님</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="revenue_year" class="text-xs font-bold text-gray-500">매출·수출 비중 기준 연도</label><input id="revenue_year" placeholder="예: 2025" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="export_scope" class="text-xs font-bold text-gray-500">수출 매출 산정 범위</label><select id="export_scope" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>직접수출만</option><option>간접수출만</option><option>직접·간접수출 합산</option><option>수출 매출 없음</option><option>확인 필요</option></select></div></div><p class="note-small">현재 기업 상황에 맞는 항목을 선택해 주세요.</p></details></div>
+<div class="bg-white p-8 rounded-3xl shadow-xl border"><h3 class="text-lg font-black text-navy mb-6">진단 기준과 기업 현황</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="space-y-1"><label for="target_country" class="text-xs font-bold text-gray-500">우선 목표국 (미정이면 비워두세요)</label><input id="target_country" oninput="refreshInfraMarket()" onchange="refreshInfraMarket()" placeholder="예: 일본" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="target_customer" class="text-xs font-bold text-gray-500">목표 고객·판매방식</label><input id="target_customer" placeholder="예: 현지 유통사, 기업 납품, 온라인 소비자" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="business_model" class="text-xs font-bold text-gray-500">주된 사업모델</label><select id="business_model" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>제조</option><option>농산물 생산·가공</option><option>유통·무역</option><option>서비스</option><option>복합·기타</option></select></div></div><details class="reference-fields"><summary>추가 기업정보 입력 (선택)</summary><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="space-y-1"><label for="consulting_history" class="text-xs font-bold text-gray-500">수출컨설팅 이용</label><select id="consulting_history" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>이용 경험 없음</option><option>상담·컨설팅 진행 중</option><option>수출컨설팅 받음</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="voucher_history" class="text-xs font-bold text-gray-500">수출바우처 등 지원사업</label><select id="voucher_history" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>활용 경험 없음</option><option>신청·선정 준비 중</option><option>선정되어 활용 중</option><option>활용 완료</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="export_role" class="text-xs font-bold text-gray-500">수출업무 담당 형태</label><select id="export_role" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>미지정</option><option>직원 겸직</option><option>대표자 전담</option><option>전담인력 1~2명</option><option>전담인력 3명 이상</option><option>전담팀 + 대표자 직접 관여</option></select></div><div class="space-y-1"><label for="quality_role" class="text-xs font-bold text-gray-500">품질관리 담당 형태</label><select id="quality_role" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>전담부서</option><option>직원 겸직</option><option>대표자 직접 수행</option><option>외부 전문기관·공급처 협력</option><option>미지정</option></select></div><div class="space-y-1"><label for="domestic_brand" class="text-xs font-bold text-gray-500">국내 브랜드 인지도</label><select id="domestic_brand" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>국내에서는 인지도 있음</option><option>국내 인지도 낮음</option><option>자사 브랜드 노출이 주된 사업방식이 아님</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="revenue_year" class="text-xs font-bold text-gray-500">매출·수출 비중 기준 연도</label><input id="revenue_year" placeholder="예: 2025" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="export_scope" class="text-xs font-bold text-gray-500">수출 매출 산정 범위</label><select id="export_scope" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>직접수출만</option><option>간접수출만</option><option>직접·간접수출 합산</option><option>수출 매출 없음</option><option>확인 필요</option></select></div></div><p class="note-small">현재 기업 상황에 맞는 항목을 선택해 주세요.</p></details></div>
         <!-- 인적자원 현황 -->
         <div class="bg-white p-8 rounded-3xl shadow-xl border-t-4 border-blue-600">
             <h3 class="text-lg font-black text-navy mb-6 flex items-center gap-2">👥 인적자원 현황 (부서별 인원수)</h3>
@@ -1516,7 +1516,7 @@ const COMMON_INFRA = [
     'TradeKorea 등록', 'BuyKorea 등록', 'B2B 링크드인 계정', '구글 검색엔진최적화 (SEO)'
 ];
 
-// 업종별 정의: name, hs(챕터 2자리 목록), certs(해당 업종 필수 인증), links(참고 사이트)
+// 업종별 정의: name, hs(챕터 2자리 후보), certs(인증·요건 참고 목록), links(참고 사이트)
 const INDUSTRY_PRESETS = {
     service: {name:'서비스·지식서비스',hs:[],certs:['외국어 서비스 제안서·수행계획','서비스 제공범위·일정·검수 기준','해외 고객 문의·지원 채널','고객정보·데이터 취급 기준 확인'],links:[['KOTRA 수출지원 안내','https://www.kotra.or.kr']]},
     cosmetic: {
@@ -1585,117 +1585,199 @@ function populateCategorySelect() {
     if (cur) sel.value = cur;
 }
 
-// HS코드(앞 2자리)로 업종 자동 판별
+// 인증·신고·등록은 제품 사양과 시장에 따라 적용 여부를 확인합니다.
+const REQUIREMENT_SOURCES = {
+    eu:'https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/ce-marking/',
+    cpnp:'https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-product-notification-portal_en',
+    mocra:'https://www.fda.gov/cosmetics/cosmetics-laws-regulations/modernization-cosmetics-regulation-act-2022-mocra',
+    reach:'https://echa.europa.eu/regulations/reach/registration',
+    rohs:'https://environment.ec.europa.eu/topics/waste-and-recycling/rohs-directive_en',
+    tsca:'https://www.epa.gov/tsca-import-export-requirements/tsca-requirements-importing-chemicals',
+    fcc:'https://www.fcc.gov/oet/ea',
+    pse:'https://www.meti.go.jp/english/policy/economy/consumer/product_safety/pse_procedure/index.html',
+    kotra:'https://dream.kotra.or.kr/dream/cms/com/index.do?MENU_ID=5210'
+};
+function requirement(name,markets,kind,condition,source='kotra') {
+    return {name,markets,kind,condition,source:REQUIREMENT_SOURCES[source]||REQUIREMENT_SOURCES.kotra};
+}
+const INDUSTRY_REQUIREMENTS = {
+    cosmetic:[
+        requirement('CPNP (EU 화장품 신고)',['EU'],'법정요건 확인','EU에 출시하는 화장품 해당 시, 책임자를 통한 출시 전 제품 신고','cpnp'),
+        requirement('EU 책임자(RP)·CPSR·PIF',['EU'],'법정요건 확인','EU 화장품의 책임자 지정, 안전성평가 및 제품정보파일 준비','cpnp'),
+        requirement('FDA MoCRA 시설등록·제품 리스팅',['US'],'조건부 요건','미국 화장품 해당 시. 소기업 등 면제와 제품별 예외를 확인','mocra'),
+        requirement('NMPA 등록·비안 (중국)',['CN'],'법정요건 확인','중국 화장품 분류와 수입 방식에 따른 등록·비안 및 책임자 확인'),
+        requirement('ISO 22716 (화장품 GMP)',[],'거래·자율인증','품질관리 체계 및 바이어 요구에 따라 인증 필요성 확인'),
+        requirement('Vegan·Cruelty-Free·HALAL 인증',[],'거래·자율인증','표방 내용, 바이어 및 판매국 요구에 따라 개별 확인')
+    ],
+    electronics:[
+        requirement('CE (EMC·LVD·RED 적용 검토)',['EU'],'조건부 요건','전압·전자파·무선 기능과 법령 적용 범위에 따라 평가·DoC·CE 표시','eu'),
+        requirement('RoHS 유해물질 제한',['EU'],'조건부 요건','적용 대상 전기·전자기기인지와 예외·제한물질 시험자료 확인','rohs'),
+        requirement('REACH 제한물질·SVHC 정보 전달',['EU'],'조건부 요건','성형품 내 제한물질·SVHC 및 공급망 정보 의무 확인','reach'),
+        requirement('WEEE 생산자 등록·회수 의무',['EU'],'조건부 요건','판매 회원국, 제품 분류 및 생산자·수입자 역할 확인'),
+        requirement('FCC 기기인증·SDoC (미국)',['US'],'조건부 요건','무선·전자파 방출 기기 해당 시, 기기 유형별 승인 절차 확인','fcc'),
+        requirement('UL·ETL·CSA 안전인증',['US','CA'],'거래·현장요건 확인','바이어·유통채널·설치 현장 및 관할 기준에 따른 요구 확인'),
+        requirement('PSE (일본 전기용품)',['JP'],'조건부 요건','전기용품안전법 대상 품목인지, 특정/비특정 구분 및 수입자 의무 확인','pse'),
+        requirement('CCC (중국 강제인증)',['CN'],'조건부 요건','중국 강제인증 목록에 포함된 전기·전자제품인지 확인'),
+        requirement('KC (국내 판매 시)',['KR'],'조건부 요건','한국 내 판매 대상 제품에 한해 안전·전자파·무선 요건 확인'),
+        requirement('배터리·위험물 운송 요건',[],'조건부 요건','리튬배터리 등 포함 시 UN 38.3 시험자료·운송서류·포장 확인')
+    ],
+    machinery:[
+        requirement('CE 기계 안전 적합성 (MD·기계규정)',['EU'],'조건부 요건','기계 정의·용도·출시일에 따른 적용 법령, 위험성평가·적합성평가 확인','eu'),
+        requirement('기술문서(TCF)·적합성선언(DoC)',['EU'],'조건부 요건','해당 EU 제품 법령에 따른 기술문서·선언서·사용설명서 준비','eu'),
+        requirement('ATEX 방폭 적합성',['EU'],'조건부 요건','폭발성 분위기에서 사용하는 장비·보호시스템 해당 시 검토','eu'),
+        requirement('전장 EMC·전기안전·RoHS',['EU'],'조건부 요건','전장 구성, 제품 분류와 적용 제외에 따라 관련 요건 확인','rohs'),
+        requirement('UL·CSA 등 북미 안전·설치 요건',['US','CA'],'거래·현장요건 확인','장비 용도·설치 지역·현장 승인 및 바이어 요구 확인'),
+        requirement('EAC 적합성 (EAEU)',['EAEU'],'조건부 요건','유라시아경제연합 적용 기술규정과 인증·신고 구분 확인'),
+        requirement('ISO 9001',[],'거래·자율인증','품질관리 체계 및 바이어 요구에 따라 인증 필요성 확인'),
+        requirement('현지어 안전표시·설치·사용설명서',[],'법정요건 확인','판매국 기계안전·산업안전 및 사용 언어 요건 확인')
+    ],
+    chemical:[
+        requirement('REACH 등록·제한·허가 검토 (EU)',['EU'],'조건부 요건','물질별 연간 1톤 이상 등 등록 기준·면제, 수입자/유일대리인 역할 확인','reach'),
+        requirement('CLP 분류·표시·포장 (EU)',['EU'],'조건부 요건','물질·혼합물의 유해성 및 분류·라벨·포장 의무 확인','reach'),
+        requirement('TSCA 목록·신규물질·수입 확인 (미국)',['US'],'조건부 요건','TSCA 적용 물질·혼합물의 목록 등재, 신고 및 수입 인증·면제 확인','tsca'),
+        requirement('SDS/MSDS·GHS 유해성 정보',[],'조건부 요건','위험성 분류 및 목표국 언어·양식·공급 의무 확인'),
+        requirement('위험물 운송 (UN번호·포장·서류)',[],'조건부 요건','위험물 해당 시 운송수단별 분류·UN 포장·표시·서류 확인'),
+        requirement('중국 화학물질·위험화학품 등록',['CN'],'조건부 요건','신규화학물질·위험화학품 해당 여부와 현지 수입자 의무 확인'),
+        requirement('K-REACH·국내 화학물질 의무',['KR'],'조건부 요건','국내 제조·수입 단계의 등록·신고 등 의무를 별도 확인'),
+        requirement('용도별 제한물질·원료 규격',[],'조건부 요건','전기전자·식품접촉·화장품 등 최종 사용 용도와 바이어 규격 확인')
+    ]
+};
+const MARKET_NAMES={EU:'EU',US:'미국',JP:'일본',CN:'중국',KR:'한국',CA:'캐나다',EAEU:'EAEU'};
+function selectedMarkets() {
+    const value=fieldValue('target_country').toLowerCase();
+    const patterns={
+        EU:/유럽|독일|프랑스|이탈리아|스페인|네덜란드|폴란드|스웨덴|오스트리아|벨기에|덴마크|핀란드|포르투갈|체코|아일랜드|루마니아|그리스|헝가리|불가리아|크로아티아|슬로바키아|슬로베니아|리투아니아|라트비아|에스토니아|몰타|키프로스|룩셈부르크|\beu\b|europe|germany|france|italy|spain|netherlands|poland|sweden|austria|belgium|denmark|finland|portugal|czech|ireland|romania|greece|hungary|bulgaria|croatia|slovakia|slovenia|lithuania|latvia|estonia|malta|cyprus|luxembourg/,
+        US:/미국|\busa?\b|united states/,JP:/일본|japan|\bjp\b/,CN:/중국|china|\bcn\b/,
+        KR:/한국|대한민국|south korea|\bkr\b/,CA:/캐나다|canada|\bca\b/,
+        EAEU:/러시아|카자흐스탄|벨라루스|아르메니아|키르기스스탄|russia|kazakhstan|belarus|armenia|kyrgyzstan|eaeu/
+    };
+    return Object.keys(patterns).filter(k=>patterns[k].test(value));
+}
+function legacyRequirement(name,key) {
+    let markets=[];
+    if(/EU|유럽|REACH|EN71/.test(name))markets.push('EU');
+    if(/미국|USDA|CPSIA|FDA|California/.test(name))markets.push('US');
+    if(/중국|GACC|NMPA/.test(name))markets.push('CN');
+    if(/국내|MFDS/.test(name))markets.push('KR');
+    const voluntary=/GLOBALG|저탄소|FSSC|ISO|HALAL|유기농|Non-GMO|Vegan|IATF|EPD|PPAP|DUNS|OEKO|GOTS|Higg|BSCI|MDSAP|온라인몰/.test(name);
+    let condition=voluntary?'바이어·판매채널·표방 내용에 따라 필요성 및 인정 범위 확인':'품목·용도·목표국의 적용 범위와 현지 수입자 역할 확인';
+    if(/GLOBALG/.test(name))condition='농산물 생산·취급 단계 및 바이어 요구에 따라 인증 범위 확인';
+    if(/저탄소/.test(name))condition='국내 대상 농축산물·인증 범위 및 해외 바이어 인정 여부 확인';
+    if(/검역/.test(name))condition='생물·원물·가공 상태 및 목적국 수입 허용 여부·검역 조건 확인';
+    if(key==='medical')condition='의료기기에 해당하는 품목의 용도·위험등급에 따라 '+condition;
+    return requirement(name,markets,voluntary?'거래·자율인증':'조건부 요건',condition);
+}
+function industryRequirements(key) {
+    if(INDUSTRY_REQUIREMENTS[key])return INDUSTRY_REQUIREMENTS[key];
+    return (INDUSTRY_PRESETS[key]?.certs||[]).map(name=>legacyRequirement(name,key));
+}
+
+// 응답은 현재 진단 안에서만 보관합니다. 이전 고객의 저장 답변은 재사용하지 않습니다.
+let infraItems=[];
+let infraDrafts=new Map();
+let commonInfraDraft=[];
+let activeInfraCategory='';
+function blankInfra(item) {return {...item,status:'',note:''};}
+function loadInfraItems() {
+    infraDrafts=new Map();commonInfraDraft=COMMON_INFRA.map(name=>blankInfra({name}));
+    activeInfraCategory='';applyIndustryPreset('');
+}
+function saveInfraItems() { /* 진단 간 고객 답변 혼입 방지: 전역 localStorage에 저장하지 않음 */ }
 function detectIndustryFromHS(hs) {
-    const ch = (hs || '').replace(/[^0-9]/g, '').slice(0, 2);
-    if (!ch) return '';
-    for (const k of Object.keys(INDUSTRY_PRESETS)) {
-        if (INDUSTRY_PRESETS[k].hs.includes(ch)) return k;
-    }
+    const digits=(hs||'').replace(/[^0-9]/g,'');
+    if(digits.length<2)return '';
+    // 90류의 광학·측정기기 전체를 의료기기로 분류하지 않습니다.
+    if(digits.slice(0,2)==='90')return /^90(18|19|20|21|22)/.test(digits)?'medical':'';
+    for(const key of Object.keys(INDUSTRY_PRESETS))if(INDUSTRY_PRESETS[key].hs.includes(digits.slice(0,2)))return key;
     return '';
 }
-
 function autoDetectIndustry() {
-    const hs = document.getElementById('company_hscode').value;
-    const key = detectIndustryFromHS(hs);
-    if (key) {
-        document.getElementById('company_category').value = key;
-        applyIndustryPreset(key, true);
+    const key=detectIndustryFromHS(fieldValue('company_hscode'));
+    document.getElementById('company_category').value=key;
+    applyIndustryPreset(key);
+}
+function onCategoryChange() {applyIndustryPreset(fieldValue('company_category'));}
+function refreshInfraMarket() {applyIndustryPreset(fieldValue('company_category'));}
+function applyIndustryPreset(key) {
+    if(!INDUSTRY_PRESETS[key])key='';
+    activeInfraCategory=key;
+    if(!infraDrafts.has(key)) {
+        const specific=industryRequirements(key).map(blankInfra);
+        const destination=blankInfra(requirement('목표국 수입·등록·표시 요건 확인',[],'법정요건 확인','제품 세부 사양·용도·성분과 목표국을 기준으로 현지 수입자·공식 기관에서 확인'));
+        infraDrafts.set(key,[...commonInfraDraft,...specific,...(key?[destination]:[])]);
     }
+    const markets=selectedMarkets();
+    const country=fieldValue('target_country');
+    infraItems=infraDrafts.get(key).filter(x=>!x.markets?.length||(!country)||x.markets.some(m=>markets.includes(m)));
+    renderInfraTable();renderIndustryInfo(key,markets,country);
 }
-
-function onCategoryChange() {
-    const key = document.getElementById('company_category').value;
-    if (key) applyIndustryPreset(key, false);
-    else { document.getElementById('industry-links').classList.add('hidden'); }
+function renderIndustryInfo(key,markets,country) {
+    const preset=INDUSTRY_PRESETS[key];
+    const box=document.getElementById('industry-links');
+    const detected=detectIndustryFromHS(fieldValue('company_hscode'));
+    const mismatch=key&&detected&&key!==detected;
+    const scope=country?(markets.length?markets.map(m=>MARKET_NAMES[m]).join('·')+' 관련 요건':'목표국 개별 요건 확인'):'목표국 미정 · 국가별 후보 요건';
+    box.innerHTML=`<b class="text-navy">${preset?'['+escapeReportText(preset.name)+'] '+escapeReportText(scope):'HS코드 또는 제품군을 선택하면 인증·요건이 자동으로 표시됩니다.'}</b>`
+        +`<p class="mt-1">${preset?'HS 앞자리의 예상 분류입니다. 실제 제품과 다르면 제품군을 직접 선택해 주세요. 법정·조건부 요건과 거래·자율인증을 구분해 확인하세요.':'자동 분류가 되지 않는 HS코드는 실제 제품에 맞는 제품군을 직접 선택해 주세요.'}</p>`
+        +(mismatch?'<p class="mt-1 font-bold">HS코드 예상 분류와 달라 직접 선택한 제품군을 적용했습니다. HS코드·제품군을 확인해 주세요.</p>':'')
+        +(country&&!markets.length?'<p class="mt-1">이 목표국은 국가별 세부 목록이 준비되지 않았습니다. 공통 요건과 자율인증을 표시하며, 현지 필수요건은 별도 확인해 주세요.</p>':'')
+        +(preset?'<p class="mt-1">'+preset.links.map(l=>`<a href="${escapeAttr(l[1])}" target="_blank" rel="noopener noreferrer" class="text-blue-700 underline">${escapeReportText(l[0])}</a>`).join(' · ')+'</p>':'');
+    box.classList.remove('hidden');
 }
-
-// 선택 업종의 인증 체크리스트를 인프라 항목으로 적용
-function applyIndustryPreset(key, silent) {
-    const preset = INDUSTRY_PRESETS[key];
-    if (!preset) return;
-    const hasData = infraItems.some(it => it.status);
-    if (!silent && hasData && !confirm(`인프라 체크리스트를 "${preset.name}" 업종 인증 항목으로 교체할까요?\n(이미 체크한 내용은 초기화됩니다)`)) {
-        return;
-    }
-    const list = COMMON_INFRA.concat(preset.certs);
-    infraItems = list.map(name => ({ name, status: '', note: '' }));
-    saveInfraItems();
-    renderInfraTable();
-    // KOTRA 등 참고 링크 표시
-    const box = document.getElementById('industry-links');
-    if (box) {
-        box.innerHTML = `<b class="text-navy">✅ [${preset.name}] 업종별 참고 체크리스트가 적용되었습니다.</b><br>`
-            + `업종별 참고정보는 아래에서 확인하세요:<br>`
-            + preset.links.map(l => `· <a href="${l[1]}" target="_blank" class="text-blue-700 underline font-bold">${l[0]}</a>`).join('<br>');
-        box.classList.remove('hidden');
-    }
+function infraRequirementText(item) {
+    return [item.kind,item.markets?.length?item.markets.map(m=>MARKET_NAMES[m]||m).join('·'):'',item.condition].filter(Boolean).join(' · ');
 }
-
-let infraItems = [];
-
-function loadInfraItems() {
-    let saved=null;
-    try {const parsed=JSON.parse(localStorage.getItem('esg_infra_items_v4')||'null'); if(Array.isArray(parsed)&&parsed.every(x=>x&&typeof x.name==='string'))saved=parsed;}catch(e){console.warn('기존 체크리스트를 읽지 못했습니다.',e);}
-    if (saved) {
-        infraItems = saved.map(x=>({name:x.name,status:typeof x.status==='string'?x.status:'',note:typeof x.note==='string'?x.note:''}));
-
-        // 기존 저장 데이터에도 새 영문 홍보자료 항목을 자동 반영
-        const homeIndex = infraItems.findIndex(it => it.name === '영문 홈페이지');
-        if (!infraItems.some(it => it.name === '영문회사소개서')) {
-            infraItems.splice(homeIndex >= 0 ? homeIndex + 1 : 1, 0, { name: '영문회사소개서', status: '', note: '' });
-        }
-        const legacyCatalog = infraItems.find(it => it.name === '영문(현지어) 카탈로그');
-        if (legacyCatalog) {
-            legacyCatalog.name = '영문 카다로그(제품소개)';
-        } else if (!infraItems.some(it => it.name === '영문 카다로그(제품소개)')) {
-            const companyProfileIndex = infraItems.findIndex(it => it.name === '영문회사소개서');
-            infraItems.splice(companyProfileIndex >= 0 ? companyProfileIndex + 1 : 2, 0, { name: '영문 카다로그(제품소개)', status: '', note: '' });
-        }
-        saveInfraItems();
-    } else {
-        infraItems = JSON.parse(JSON.stringify(DEFAULT_INFRA_ITEMS));
-    }
-    renderInfraTable();
-}
-
-function saveInfraItems() {
-    try {localStorage.setItem('esg_infra_items_v4',JSON.stringify(infraItems));}
-    catch(e){console.warn('이 브라우저에 체크리스트를 저장할 수 없습니다.',e);}
-}
-
 function renderInfraTable() {
     const statuses=['','없음','있음','진행중','확인 필요','해당 없음 검토'];
     document.getElementById('infra-body').innerHTML=infraItems.map((item,i)=>`<tr class="border-b ">
         <td class="p-2 text-center text-xs text-gray-500">${i+1}</td>
-        <td class="p-2"><input aria-label="${i+1}번 인프라 항목" value="${escapeAttr(item.name)}" ${IS_CLIENT_MODE?'readonly':''} onchange="updateInfra(${i},'name',this.value)" class="w-full p-2 bg-transparent border rounded text-sm"></td>
+        <td class="p-2"><input aria-label="${i+1}번 인프라 항목" value="${escapeAttr(item.name)}" ${IS_CLIENT_MODE?'readonly':''} onchange="updateInfra(${i},'name',this.value)" class="w-full p-2 bg-transparent border rounded text-sm">${item.condition?`<p class="text-xs text-gray-500 mt-1 leading-relaxed">${escapeReportText(infraRequirementText(item))} <a href="${escapeAttr(item.source)}" target="_blank" rel="noopener noreferrer" class="underline text-blue-700">요건 확인</a></p>`:''}</td>
         <td class="p-2"><select aria-label="${escapeAttr(item.name)} 상태" onchange="updateInfra(${i},'status',this.value)" class="w-full p-2 border rounded text-xs">${statuses.map(s=>`<option value="${s}" ${s===item.status?'selected':''}>${s||'미입력'}</option>`).join('')}</select></td>
         <td class="p-2"><input aria-label="${escapeAttr(item.name)} 비고" value="${escapeAttr(item.note)}" onchange="updateInfra(${i},'note',this.value)" placeholder="해당 없음 사유·진행상황 등" class="w-full p-2 border rounded text-xs"></td>
         <td class="p-2 text-center consultant-only"><button type="button" onclick="removeInfra(${i})" aria-label="${escapeAttr(item.name)} 삭제" class="text-red-500">×</button></td>
     </tr>`).join('');
 }
-
-function updateInfra(i, field, value) {
-    infraItems[i][field] = value;
-    saveInfraItems();
-}
-
+function updateInfra(i,field,value) {infraItems[i][field]=value;saveInfraItems();}
 function addInfraItem() {
-    const name = prompt('추가할 항목명을 입력하세요:');
-    if (name && name.trim()) {
-        infraItems.push({ name: name.trim(), status: '', note: '' });
-        saveInfraItems();
-        renderInfraTable();
+    const name=prompt('추가할 항목명을 입력하세요:');
+    if(name&&name.trim()){infraDrafts.get(activeInfraCategory).push(blankInfra({name:name.trim()}));refreshInfraMarket();}
+}
+function removeInfra(i) {
+    const item=infraItems[i];
+    if(confirm(`"${item.name}" 항목을 삭제하시겠습니까?`)) {
+        if(commonInfraDraft.includes(item)) {
+            commonInfraDraft=commonInfraDraft.filter(x=>x!==item);
+            for(const [key,list] of infraDrafts)infraDrafts.set(key,list.filter(x=>x!==item));
+        } else infraDrafts.set(activeInfraCategory,infraDrafts.get(activeInfraCategory).filter(x=>x!==item));
+        refreshInfraMarket();
+    }
+}
+function restoreInfraConfig(cfg) {
+    populateCategorySelect();
+    if(cfg?.meta) {
+        document.getElementById('company_product').value=cfg.meta.product||'';
+        document.getElementById('company_hscode').value=cfg.meta.hs||'';
+        document.getElementById('company_category').value=detectIndustryFromHS(cfg.meta.hs)||(INDUSTRY_PRESETS[cfg.meta.category]?cfg.meta.category:'');
+        document.getElementById('target_country').value=cfg.meta.country||'';
+    }
+    loadInfraItems();
+    const key=fieldValue('company_category');
+    applyIndustryPreset(key);
+    const shared=Array.isArray(cfg?.infra)?cfg.infra.filter(x=>x&&typeof x.name==='string'):[];
+    // 공유된 목록의 답변을 고객에게 전달하지 않습니다. 충돌하는 과거 업종 항목도 가져오지 않습니다.
+    const matching=(!key&&!cfg?.meta?.hs)||key===cfg?.meta?.category;
+    if(matching&&shared.length) {
+        const all=infraDrafts.get(key);
+        const known=new Set([...COMMON_INFRA,...Object.values(INDUSTRY_PRESETS).flatMap(p=>p.certs),...Object.values(INDUSTRY_REQUIREMENTS).flatMap(a=>a.map(x=>x.name))]);
+        for(const item of shared) {
+            const existing=all.find(x=>x.name===item.name);
+            if(existing) {if(!IS_CLIENT_MODE){existing.status=item.status||'';existing.note=item.note||'';}}
+            else if(!known.has(item.name)) all.push({name:item.name,status:IS_CLIENT_MODE?'':item.status||'',note:IS_CLIENT_MODE?'':item.note||''});
+        }
+        refreshInfraMarket();
     }
 }
 
-function removeInfra(i) {
-    if (confirm(`"${infraItems[i].name}" 항목을 삭제하시겠습니까?`)) {
-        infraItems.splice(i, 1);
-        saveInfraItems();
-        renderInfraTable();
-    }
-}
 
 // ═══════════ 상태 변수 ═══════════
 let currentQ = 0;
@@ -1738,31 +1820,7 @@ if (SHARED_CFG?.v === 7 && validQuestionBank(SHARED_CFG.q)) {
 } else {
     loadQuestions();
 }
-if (SHARED_CFG && Array.isArray(SHARED_CFG.infra) && SHARED_CFG.infra.length && SHARED_CFG.infra.every(x=>x&&typeof x.name==='string'&&typeof x.status==='string'&&typeof x.note==='string')) {
-    infraItems = JSON.parse(JSON.stringify(SHARED_CFG.infra));
-    renderInfraTable();
-} else {
-    loadInfraItems();
-}
-
-// 제품군 드롭다운 구성 + 공유링크의 제품정보 복원
-populateCategorySelect();
-if (SHARED_CFG && SHARED_CFG.meta) {
-    const meta = SHARED_CFG.meta;
-    if (meta.product) document.getElementById('company_product').value = meta.product;
-    if (meta.hs) document.getElementById('company_hscode').value = meta.hs;
-    if (meta.category) {
-        const sel = document.getElementById('company_category');
-        sel.value = meta.category;
-        const preset = INDUSTRY_PRESETS[meta.category];
-        if (preset) {
-            const box = document.getElementById('industry-links');
-            box.innerHTML = `<b class="text-navy">✅ [${preset.name}] 업종별 참고 체크리스트 적용됨</b><br>`
-                + preset.links.map(l => `· <a href="${l[1]}" target="_blank" class="text-blue-700 underline font-bold">${l[0]}</a>`).join('<br>');
-            box.classList.remove('hidden');
-        }
-    }
-}
+restoreInfraConfig(SHARED_CFG);
 
 // ═══════════ 고객 응답 모드 UI 적용 ═══════════
 function applyClientMode() {
@@ -1783,7 +1841,7 @@ applyClientMode();
 
 // ═══════════ 진단 링크 생성/공유 ═══════════
 function buildShareLink() {
-    const cfg = {v:7, q:questions, infra:infraItems, meta:{product:fieldValue('company_product'),hs:fieldValue('company_hscode'),category:fieldValue('company_category')}};
+    const cfg = {v:7, q:questions, infra:infraDrafts.get(activeInfraCategory).map(x=>({name:x.name,status:'',note:''})), meta:{country:fieldValue('target_country'),product:fieldValue('company_product'),hs:fieldValue('company_hscode'),category:fieldValue('company_category')}};
     return `${location.origin}${location.pathname}?mode=client#cfg=${LZString.compressToEncodedURIComponent(JSON.stringify(cfg))}`;
 }
 
@@ -2129,7 +2187,7 @@ function preparePrint(score, gradeInfo) {
     const profileRows=[['우선 목표국',profile.targetCountry||'미정'],['목표 고객·판매방식',profile.targetCustomer],['사업모델',profile.businessModel],['수출업무 담당 형태',profile.exportRole],['품질관리 담당 형태',profile.qualityRole],['컨설팅 이용',profile.consulting],['바우처 활용',profile.voucher],['국내 브랜드 인지도',profile.domesticBrand],['매출 기준 연도 / 수출 범위',[profile.revenueYear,profile.exportScope].filter(Boolean).join(' / ')]];
     document.getElementById('print-basic-profile').innerHTML='<table><tbody>'+profileRows.map(([label,value])=>`<tr><td>${escapeReportText(label)}</td><td>${escapeReportText(value||'미기재')}</td></tr>`).join('')+'</tbody></table>';
     const counts=['있음','없음','진행중','확인 필요','해당 없음 검토'].map(status=>`${status} ${infraItems.filter(x=>x.status===status).length}`).join(' · ');
-    document.getElementById('print-infra-checklist').innerHTML=`<div class="infra-print-count">총 ${infraItems.length}개 · ${counts}</div><p class="print-note">인증·등록의 보유 현황입니다. 필요한 항목은 제품·목표국·판매방식에 따라 다릅니다.</p><table class="infra-print-table"><colgroup><col style="width:11mm"><col><col style="width:27mm"><col style="width:57mm"></colgroup><thead><tr><th>번호</th><th>항목</th><th>상태</th><th>비고</th></tr></thead><tbody>${infraItems.map((item,i)=>`<tr><td>${i+1}</td><td>${escapeReportText(item.name)}</td><td>${escapeReportText(item.status||'미입력')}</td><td>${escapeReportText(item.note||'')}</td></tr>`).join('')}</tbody></table>`;
+    document.getElementById('print-infra-checklist').innerHTML=`<div class="infra-print-count">총 ${infraItems.length}개 · ${counts}</div><p class="print-note">선택한 제품군·목표국의 인증·요건 및 준비 현황입니다. 법정·조건부 요건과 거래·자율인증을 구분하며, 제품 사양·용도에 따른 적용 여부를 확인해야 합니다.</p><table class="infra-print-table"><colgroup><col style="width:11mm"><col><col style="width:27mm"><col style="width:57mm"></colgroup><thead><tr><th>번호</th><th>항목</th><th>상태</th><th>비고</th></tr></thead><tbody>${infraItems.map((item,i)=>`<tr><td>${i+1}</td><td>${escapeReportText(item.name)}${item.condition?`<div class="print-note">${escapeReportText(infraRequirementText(item))}</div>`:''}</td><td>${escapeReportText(item.status||'미입력')}</td><td>${escapeReportText(item.note||'')}</td></tr>`).join('')}</tbody></table>`;
     document.getElementById('print-proposals').innerHTML=customerProposalsHTML();
     document.getElementById('print-gov-reco').innerHTML=supportProgramsHTML();
 }
@@ -2146,9 +2204,7 @@ function resetAll() {
         scores = new Array(questions.length).fill(0);
         document.querySelectorAll('input, textarea, select').forEach(el => { if (el.type === 'number') el.value = ''; else if (el.tagName === 'SELECT') el.selectedIndex = 0; else el.value = ''; });
         // 인프라 체크리스트 초기화
-        infraItems = JSON.parse(JSON.stringify(DEFAULT_INFRA_ITEMS));
-        saveInfraItems();
-        renderInfraTable();
+        loadInfraItems();
         const box = document.getElementById('industry-links'); if (box) box.classList.add('hidden');
         // localStorage 진단 데이터 초기화
         localStorage.removeItem('esg_diag_scores_v4');
@@ -2303,7 +2359,7 @@ function localDate() {
 // Update counts for custom versioned question banks and explain legacy links without overwriting them.
 document.querySelector('button[onclick="startDiag()"]').textContent = '수출 준비도 사전 진단 시작 · 7개 영역 · '+questions.length+'문항';
 if (SHARED_CFG && SHARED_CFG.v !== 7) {
- const notice=document.getElementById('config-notice'); notice.textContent='문항이 개정되어 최신 기초 준비도 문항을 적용했습니다. 링크의 제품·체크리스트 정보는 유지합니다.'; notice.classList.remove('hidden');
+ const notice=document.getElementById('config-notice'); notice.textContent='문항이 개정되어 최신 기초 준비도 문항을 적용했습니다. 제품정보를 반영하고 체크리스트는 현재 제품군·목표국에 맞게 적용합니다.'; notice.classList.remove('hidden');
 }
 // Associate existing form labels with their controls.
 document.querySelectorAll('#step-1 input[id],#step-1 select[id]').forEach(input=>{const label=input.parentElement.querySelector('label');if(label&&!label.htmlFor)label.htmlFor=input.id;});
