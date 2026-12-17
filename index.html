@@ -266,7 +266,7 @@
                 <div class="space-y-1"><label class="text-xs font-bold text-gray-500 uppercase">수출 경험</label>
                     <select id="company_export_exp" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none">
                         <option value="">선택해주세요</option>
-                        <option value="수출 경험 없음">수출 경험 없음 (초보기업)</option>
+                        <option value="수출 경험 없음(내수기업)">수출경험없음(내수기업)</option>
                         <option value="간접수출">간접수출</option>
                         <option value="간접수출에서 직접수출희망">간접수출에서 직접수출희망</option>
                         <option value="1~2년 미만">1~2년 미만 (초기 수출기업)</option>
@@ -1198,7 +1198,7 @@ function recommendGovPrograms() {
 
     // 수출경험 기반 보정
     const exp = document.getElementById('company_export_exp').value || '';
-    if (exp.includes('경험 없음')) { keys.unshift({ k: 'firststep', reason: '수출 초보기업' }); keys.push({ k: 'voucher', reason: '수출 초보기업' }); }
+    if (exp.includes('경험 없음')) { keys.unshift({ k: 'firststep', reason: '내수기업' }); keys.push({ k: 'voucher', reason: '내수기업' }); }
     if (exp.includes('5년 이상')) { keys.push({ k: 'global1000', reason: '성숙기 수출기업' }); }
 
     // 중복 제거 + 최대 6개
