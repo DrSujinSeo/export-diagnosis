@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ESG EXPORT - 수출 역량진단 시스템 v4.0</title>
+    <title>ESG EXPORT - 수출 기초 준비도 사전진단</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lz-string@1.5.0/libs/lz-string.min.js"></script>
@@ -232,6 +232,59 @@
  #report-template .report-opinion-page{display:block!important}#print-opinion{background:#f3f8fb!important;border:1px solid #dbe7ef;border-left:1.5mm solid #338fbd;border-radius:2mm;padding:6mm!important;font-size:10pt;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;orphans:3;widows:3}
  .report-signature{display:flex;justify-content:space-between;gap:6mm;align-items:flex-end;border-top:1px solid #5bb3de;margin-top:10mm;padding-top:6mm;break-inside:avoid}.report-signature .signature-kicker{font-size:7pt;color:#338fbd;letter-spacing:.8pt}.report-signature .signature-name{font-size:15pt;color:#17324f;font-weight:800;margin-top:2mm}.report-signature .signature-role{font-size:9pt;color:#617080}.report-signature .signature-org{text-align:right;font-size:12pt;color:#245b9f;font-weight:800}
 }
+/* Shared company identity for the diagnostic flow and the A4 report. */
+@media screen {
+  header.no-print{flex-wrap:wrap;gap:12px}header .consultant-only{flex-wrap:wrap;justify-content:flex-end}
+  .purpose-card{padding:22px 26px;background:#edf6fb;border:1px solid #d2e4ee;border-left:5px solid #8fbd45;border-radius:12px;color:#17324f;text-align:left}
+  .purpose-card p{font-size:14px;line-height:1.8}.purpose-card strong{display:block;font-size:17px;margin-bottom:6px}
+  .purpose-steps{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}.purpose-steps span{font-size:12px;background:white;border:1px solid #dbe7ef;padding:6px 12px;border-radius:20px}
+  #q-kind{display:inline-block;padding:5px 11px;background:#eef6e4;color:#486b1d;border:1px solid #d8e7be;border-radius:5px;font-size:12px;font-weight:700;margin-bottom:16px}
+  #q-guide{font-size:13px;color:#617080;line-height:1.8;background:#f3f8fb;border-left:3px solid #5bb3de;padding:12px 15px;margin:-12px 0 22px}
+  .choice-number{display:grid;place-items:center;min-width:32px;height:32px;border:1px solid #c9dce7;border-radius:50%;color:#245b9f;font-size:13px;font-weight:900}
+  .answer-extras{border-top:1px solid #dbe7ef;margin-top:22px;padding-top:18px}.answer-statuses{display:flex;gap:10px;flex-wrap:wrap}
+  .status-option{padding:10px 16px;border:1px solid #c9dce7;border-radius:8px;font-weight:700;font-size:13px;color:#617080;background:white}
+  .status-option.selected{background:#edf6fb;border-color:#338fbd;color:#17324f;box-shadow:inset 0 -3px #8fbd45}
+  .answer-extras label{display:block;color:#617080;font-size:12px;font-weight:700;margin-top:16px}
+  #answer-note{display:block;resize:vertical;margin-top:7px;border:1px solid #cfdee8;border-radius:8px;background:#f8fbfd;padding:12px;font-size:14px;width:100%}
+  .note-small{font-size:12px;line-height:1.7;color:#617080;margin-top:10px}
+  #step-2>div:nth-child(2){padding:30px}#next-q-btn,#prev-q-btn{font-size:15px;padding:15px 10px}
+  #q-text{margin-bottom:24px}#final-grade-display{font-size:20px}#step-4>.bg-white{padding:32px}
+  #coverage-summary{font-size:13px;line-height:1.8;background:#f3f8fb;padding:13px 16px;border-radius:8px;color:#617080}
+  .summary-tile{text-align:left;border:1px solid #dbe7ef;border-top:3px solid #338fbd;border-radius:8px;padding:16px;background:#f8fbfd}.summary-tile small{font-size:12px;color:#617080;display:block}.summary-tile strong{font-size:28px;color:#245b9f;display:block;margin-top:5px}.summary-tile strong span{font-size:12px;margin-left:5px}
+  .result-area{display:grid;grid-template-columns:190px 1fr 35px;gap:12px;align-items:center}.result-area b{font-size:14px}.result-area small{display:block;font-size:11px;color:#617080;margin-top:3px}.result-area strong{font-size:14px;color:#245b9f;text-align:right}
+  .result-track{height:12px;border-radius:8px;background:#e6eff4;overflow:hidden}.result-track>div{height:100%;border-radius:8px}
+  #followup-summary{text-align:left;background:#f3f8fb;border:1px solid #dbe7ef;border-top:4px solid #8fbd45;padding:22px;border-radius:10px}
+  .followup-list{list-style:none;margin:0;padding:0}.followup-list li{padding:12px 0;border-bottom:1px solid #dbe7ef;break-inside:avoid}.followup-list b{font-size:13px;display:block;line-height:1.7}.followup-list p{font-size:12px;color:#617080;line-height:1.7;margin-top:3px}.followup-tag{display:inline-block;font-size:10px;color:#245b9f;background:white;border:1px solid #c9dce7;padding:2px 6px;border-radius:4px;margin-bottom:4px}
+  .support-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.support-card{padding:18px;border:1px solid #dbe7ef;border-left:4px solid #338fbd;border-radius:8px;background:#f8fbfd}.support-card b{font-size:14px;color:#17324f}.support-card p{font-size:12px;line-height:1.8;color:#617080;margin-top:8px}
+  #infra-table{min-width:650px}#infra-table th:nth-child(3){width:150px}#infra-table th:nth-child(4){width:230px}
+  .reference-fields{margin:18px 0 0;padding-top:18px;border-top:1px solid #dbe7ef}.reference-fields summary{font-size:14px;font-weight:700;color:#245b9f;cursor:pointer}.reference-fields .grid{margin-top:18px}
+  #config-notice{padding:12px 16px;border:1px solid #cfdee8;border-radius:8px;background:#fff;font-size:12px;color:#617080}
+  .option-btn:focus-visible,.status-option:focus-visible,button:focus-visible{outline:3px solid #5bb3de;outline-offset:3px}
+  @media(max-width:640px){#step-2>div:nth-child(2),#step-4>.bg-white{padding:22px 18px}.purpose-card{padding:18px}.result-area{grid-template-columns:130px 1fr 30px;gap:8px}.result-area b{font-size:12px}.support-grid{grid-template-columns:1fr}.option-btn{font-size:14px;padding:13px}#final-score-display{font-size:64px}#final-grade-display{font-size:17px}#step-4 .grid.grid-cols-3{grid-template-columns:1fr}}
+}
+@media print {
+  body>:not(#report-template){display:none!important}
+  #report-template{display:block!important}
+  #report-template .report-cover h1{font-size:36pt}
+  #report-template .report-question-table{table-layout:fixed;font-size:8.5pt!important;line-height:1.6}
+  #report-template .report-question-table td,#report-template .report-question-table th{padding:2.2mm 2mm!important}
+  #report-template .question-number{width:12mm;white-space:nowrap;overflow-wrap:normal;text-align:center}
+  #report-template .question-score{width:17mm;white-space:nowrap;overflow-wrap:normal;font-size:8pt}
+  .question-kind{display:block;color:#338fbd;font-size:7pt;margin-bottom:1mm}
+  .answer-memo{display:block;color:#617080;font-size:7.5pt;margin-top:1.5mm;border-top:1px solid #dbe7ef;padding-top:1mm}
+  #report-template .report-brand-head{margin-bottom:6mm}
+  #report-template .infra-print-table td,#report-template .infra-print-table th{padding:1.8mm 2mm!important;font-size:8pt!important}
+  #report-template .infra-print-table td:first-child,#report-template .infra-print-table th:first-child{white-space:nowrap;overflow-wrap:normal;text-align:center}
+  .infra-print-count{padding:3mm;font-size:8pt;margin-bottom:3mm}.print-note{font-size:8pt;color:#617080;line-height:1.7;margin:3mm 0}
+  .print-area-summary{display:flex;justify-content:space-between;gap:3mm;font-size:9pt}
+  #print-coverage{font-size:8.5pt;color:#617080;text-align:center;margin-bottom:5mm;line-height:1.6}
+  #print-basic-profile td{padding:2mm 3mm!important;font-size:8.5pt}#print-basic-profile td:first-child{width:48mm;background:#eef5f9;font-weight:700}
+  .followup-list{list-style:none;padding:0;margin:0}.followup-list li{padding:3mm 0;border-bottom:1px solid #dbe7ef;break-inside:avoid}.followup-list b{font-size:9pt;display:block}.followup-list p{font-size:8pt;color:#617080;margin-top:1mm;line-height:1.7}.followup-tag{font-size:7pt;color:#245b9f;background:#edf6fb;padding:.5mm 2mm;display:inline-block;margin-bottom:1mm;border-left:1mm solid #8fbd45}
+  #print-opinion{font-size:9pt!important;line-height:1.8;padding:4mm!important}
+  .report-score-method{margin-top:5mm;padding:4mm;background:#eef5f9;border-left:1.5mm solid #8fbd45;font-size:8pt;line-height:1.75;break-inside:avoid}
+  #report-template .report-cover{page-break-after:always!important}
+}
+
 </style>
 </head>
 <body>
@@ -257,16 +310,17 @@
 
     <div id="step-1" class="step-content active space-y-8 fade-in">
         <div class="text-center space-y-2">
-            <h2 class="text-4xl font-black text-navy" id="main-title">수출기업 역량진단 보고서</h2>
+            <h2 class="text-4xl font-black text-navy" id="main-title">수출 기초 준비도 사전진단</h2>
             <p class="text-gray-400 font-medium italic text-sm">Your Global Business Partner, ESG EXPORT CONSULTING</p>
         </div>
 
         <!-- 고객 자가진단 안내 (client 모드 전용) -->
         <div id="client-intro" class="hidden bg-blue-50 border border-blue-200 rounded-2xl p-6 text-center">
-            <p class="text-navy font-bold text-base">📩 ESG수출경영연구원에서 보내드린 <span class="font-black">수출역량 자가진단</span>입니다.</p>
+            <p class="text-navy font-bold text-base">📩 ESG수출경영연구원에서 보내드린 <span class="font-black">수출 기초 준비도 사전진단</span>입니다.</p>
             <p class="text-sm text-gray-600 mt-2">아래 기업 정보와 연락처를 입력하신 뒤 진단 문항에 응답해 주세요. 응답 결과는 담당 컨설턴트에게 자동으로 전달되며, 맞춤 컨설팅에 활용됩니다.</p>
         </div>
 
+<div class="purpose-card"><strong>대면 상담을 준비하는 첫 단계</strong><p>기업의 현재 준비상태와 상담할 부분을 함께 정리합니다. 제조·농산물·유통·서비스 기업이 공통으로 응답할 수 있으며, 업종별 세부사항은 대면 미팅에서 확인합니다.</p><div class="purpose-steps"><span>01 기업 현황</span><span>02 준비상태 응답</span><span>03 상담 과제 확인</span></div><p class="note-small">총 60문항 · 준비도 44문항 + 상담용 현황 16문항. 현재 상태를 기준으로 답하고, 모르는 항목은 ‘확인 필요’를 선택해 주세요. 제품·국가가 여러 개이면 우선 품목과 목표국을 기준으로 응답합니다.</p></div><div id="config-notice" class="hidden" role="status"></div>
         <!-- 기본정보 -->
         <div class="bg-white p-8 rounded-3xl shadow-xl border-t-4 border-navy">
             <h3 class="text-lg font-black text-navy mb-6 flex items-center gap-2">📋 기업 기본정보</h3>
@@ -286,10 +340,10 @@
                     <select id="company_revenue" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none">
                         <option value="">선택해주세요</option>
                         <option value="5억 미만">5억 미만</option>
-                        <option value="5억~10억">5억 ~ 10억</option>
-                        <option value="10억~50억">10억 ~ 50억</option>
-                        <option value="50억~100억">50억 ~ 100억</option>
-                        <option value="100억~500억">100억 ~ 500억</option>
+                        <option value="5억 이상~10억 미만">5억 이상~10억 미만</option>
+                        <option value="10억 이상~50억 미만">10억 이상~50억 미만</option>
+                        <option value="50억 이상~100억 미만">50억 이상~100억 미만</option>
+                        <option value="100억 이상~500억 미만">100억 이상~500억 미만</option>
                         <option value="500억 이상">500억 이상</option>
                     </select>
                 </div>
@@ -299,9 +353,9 @@
                         <option value="수출 경험 없음(내수기업)">수출경험없음(내수기업)</option>
                         <option value="간접수출">간접수출</option>
                         <option value="간접수출에서 직접수출희망">간접수출에서 직접수출희망</option>
-                        <option value="1~2년 미만">1~2년 미만 (초기 수출기업)</option>
-                        <option value="2~5년">2~5년 (성장기 수출기업)</option>
-                        <option value="5년 이상">5년 이상 (성숙기 수출기업)</option>
+                        <option value="1년 미만">직접수출 1년 미만</option><option value="1년 이상~2년 미만">직접수출 1년 이상~2년 미만</option>
+                        <option value="2년 이상~5년 미만">직접수출 2년 이상~5년 미만</option>
+                        <option value="5년 이상">직접수출 5년 이상</option>
                     </select>
                 </div>
                 <div class="space-y-1"><label class="text-xs font-bold text-gray-500 uppercase">해외 지사/법인 여부</label>
@@ -310,12 +364,13 @@
                         <option value="없음">없음</option>
                         <option value="해외 대리점/에이전트">해외 대리점/에이전트 보유</option>
                         <option value="해외 지사 보유">해외 지사 보유</option>
-                        <option value="해외 법인 보유">해외 법인 보유</option>
+                        <option value="해외 법인 보유">해외 법인 보유</option><option value="합작법인(JV) 운영">합작법인(JV) 운영</option>
                     </select>
                 </div>
             </div>
         </div>
 
+<div class="bg-white p-8 rounded-3xl shadow-xl border"><h3 class="text-lg font-black text-navy mb-6">진단 기준과 상담 참고정보</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="space-y-1"><label for="target_country" class="text-xs font-bold text-gray-500">우선 목표국 (미정이면 비워두세요)</label><input id="target_country" placeholder="예: 일본" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="target_customer" class="text-xs font-bold text-gray-500">목표 고객·판매방식</label><input id="target_customer" placeholder="예: 현지 유통사, 기업 납품, 온라인 소비자" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="business_model" class="text-xs font-bold text-gray-500">주된 사업모델</label><select id="business_model" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>제조</option><option>농산물 생산·가공</option><option>유통·무역</option><option>서비스</option><option>복합·기타</option></select></div></div><details class="reference-fields"><summary>상담 참고정보 입력 (선택)</summary><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="space-y-1"><label for="consulting_history" class="text-xs font-bold text-gray-500">수출컨설팅 이용</label><select id="consulting_history" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>이용 경험 없음</option><option>상담·컨설팅 진행 중</option><option>수출컨설팅 받음</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="voucher_history" class="text-xs font-bold text-gray-500">수출바우처 등 지원사업</label><select id="voucher_history" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>활용 경험 없음</option><option>신청·선정 준비 중</option><option>선정되어 활용 중</option><option>활용 완료</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="export_role" class="text-xs font-bold text-gray-500">수출업무 담당 형태</label><select id="export_role" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>미지정</option><option>직원 겸직</option><option>대표자 전담</option><option>전담인력 1~2명</option><option>전담인력 3명 이상</option><option>전담팀 + 대표자 직접 관여</option></select></div><div class="space-y-1"><label for="quality_role" class="text-xs font-bold text-gray-500">품질관리 담당 형태</label><select id="quality_role" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>전담부서</option><option>직원 겸직</option><option>대표자 직접 수행</option><option>외부 전문기관·공급처 협력</option><option>미지정</option></select></div><div class="space-y-1"><label for="domestic_brand" class="text-xs font-bold text-gray-500">국내 브랜드 인지도</label><select id="domestic_brand" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>국내에서는 인지도 있음</option><option>국내 인지도 낮음</option><option>자사 브랜드 노출이 주된 사업방식이 아님</option><option>확인 필요</option></select></div><div class="space-y-1"><label for="revenue_year" class="text-xs font-bold text-gray-500">매출·수출 비중 기준 연도</label><input id="revenue_year" placeholder="예: 2025" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"></div><div class="space-y-1"><label for="export_scope" class="text-xs font-bold text-gray-500">수출 매출 산정 범위</label><select id="export_scope" class="w-full p-3.5 bg-gray-50 border rounded-xl outline-none"><option value="">선택하지 않음</option><option>직접수출만</option><option>간접수출만</option><option>직접·간접수출 합산</option><option>수출 매출 없음</option><option>확인 필요</option></select></div></div><p class="note-small">컨설팅·지원사업 이용, 인원수와 조직 형태는 상담 참고정보이며 그 자체로 가점하지 않습니다.</p></details></div>
         <!-- 인적자원 현황 -->
         <div class="bg-white p-8 rounded-3xl shadow-xl border-t-4 border-blue-600">
             <h3 class="text-lg font-black text-navy mb-6 flex items-center gap-2">👥 인적자원 현황 (부서별 인원수)</h3>
@@ -338,18 +393,14 @@
                 <h3 class="text-lg font-black text-navy flex items-center gap-2">📋 수출 인프라 현황 체크리스트</h3>
                 <button onclick="addInfraItem()" class="consultant-only text-xs bg-navy text-white px-4 py-2 rounded-lg font-bold hover:bg-black transition">+ 항목 추가</button>
             </div>
-            <p class="text-xs text-gray-400 mb-4">※ 기업별 상황에 맞게 항목을 자유롭게 추가/삭제/수정할 수 있습니다. 항목명을 클릭하면 수정 가능합니다.</p>
+            <p class="text-xs text-gray-400 mb-4">보유 현황을 확인하는 목록입니다. 모든 인증이 필수인 것은 아니며, 필요 여부는 제품·목표국별로 상담에서 확인합니다. 모르면 확인 필요, 적용하지 않는다고 판단하면 해당 없음 검토와 사유를 남겨 주세요.</p>
             <div class="overflow-x-auto">
                 <table class="w-full border-collapse text-sm" id="infra-table">
                     <thead>
                         <tr class="bg-navy text-white">
                             <th class="p-3 text-left rounded-tl-lg w-8">#</th>
                             <th class="p-3 text-left">구분</th>
-                            <th class="p-3 text-center w-20">없음</th>
-                            <th class="p-3 text-center w-20">있음</th>
-                            <th class="p-3 text-center w-20">진행중</th>
-                            <th class="p-3 text-center w-48">비고</th>
-                            <th class="p-3 text-center rounded-tr-lg w-12">삭제</th>
+                            <th class="p-3 text-center">상태</th><th class="p-3 text-left">비고</th><th class="p-3 text-center consultant-only">삭제</th>
                         </tr>
                     </thead>
                     <tbody id="infra-body"></tbody>
@@ -370,7 +421,7 @@
         </div>
 
         <button onclick="startDiag()" class="w-full py-5 bg-navy text-white rounded-2xl font-black text-xl hover:bg-black transition-all shadow-xl">
-            🔍 수출 역량 정밀진단 시작 (7개 영역 · 58문항)
+            수출 기초 준비도 진단 시작 · 7개 영역 · 60문항
         </button>
     </div>
 
@@ -379,15 +430,15 @@
         <div class="bg-white p-5 rounded-2xl shadow-sm border">
             <div class="flex justify-between items-center mb-3">
                 <span class="text-navy font-black text-lg" id="q-category">SECTION</span>
-                <span class="bg-navy text-white px-4 py-1 rounded-full text-sm font-bold" id="q-progress">1 / 58</span>
+                <span class="bg-navy text-white px-4 py-1 rounded-full text-sm font-bold" id="q-progress">1 / 60</span>
             </div>
             <div class="w-full bg-gray-200 rounded-full h-2">
                 <div id="progress-fill" class="bg-navy h-2 rounded-full progress-bar" style="width: 0%"></div>
             </div>
         </div>
         <div class="bg-white p-10 rounded-[32px] shadow-xl border">
-            <p id="q-text" class="text-xl font-bold mb-8 text-gray-800 leading-relaxed"></p>
-            <div class="grid grid-cols-1 gap-3" id="options-container"></div>
+            <span id="q-kind"></span><p id="q-text" class="text-xl font-bold mb-8 text-gray-800 leading-relaxed"></p>
+<p id="q-guide"></p><div class="grid grid-cols-1 gap-3" id="options-container"></div><div class="answer-extras"><div class="answer-statuses"><button type="button" id="answer-unknown" class="status-option" onclick="selectAnswer(-1)">확인 필요</button><button type="button" id="answer-na" class="status-option" onclick="selectAnswer(-2)">해당 없음 검토</button></div><label id="note-label" for="answer-note">메모 · 대면 상담에서 확인할 사항 (선택)</label><textarea id="answer-note" rows="2" oninput="updateAnswerNote(this.value)"></textarea><p class="note-small">확인 필요·해당 없음 검토는 점수에 포함하지 않고 상담 확인사항으로 남깁니다. 해당 없음은 사유를 작성해 주세요.</p></div>
         </div>
         <div class="flex gap-3">
             <button id="prev-q-btn" onclick="prevQuestion()" class="w-1/4 py-4 bg-gray-200 text-gray-600 rounded-2xl font-bold text-lg hover:bg-gray-300">◀ 이전</button>
@@ -397,9 +448,9 @@
 
     <!-- ═══════════ STEP 3: 컨설턴트 의견 ═══════════ -->
     <div id="step-3" class="step-content space-y-6 fade-in">
-        <h3 class="text-3xl font-black text-navy text-center">수출전문가 종합 지도 의견</h3>
+        <h3 class="text-3xl font-black text-navy text-center">사전진단 요약 · 상담 의견</h3>
         <div class="bg-white p-8 rounded-3xl shadow-xl border">
-            <p class="text-sm text-gray-400 mb-4 font-medium">아래 자동 생성된 의견을 수정하거나 직접 작성하실 수 있습니다.</p>
+            <p class="text-sm text-gray-400 mb-4 font-medium">자가응답을 바탕으로 자동 정리한 상담 요약입니다. 대면 확인사항과 상담 의견을 수정·추가할 수 있습니다.</p>
             <textarea id="consultant_opinion" rows="18" class="w-full p-6 bg-gray-50 border rounded-2xl outline-none text-base leading-relaxed text-gray-700 font-medium focus:ring-2 focus:ring-blue-200"></textarea>
         </div>
         <button onclick="finishDiag()" class="w-full py-5 bg-navy text-white rounded-2xl font-black text-xl shadow-2xl hover:bg-black transition">최종 보고서 확인</button>
@@ -412,11 +463,12 @@
             <p class="text-gray-400 text-sm mb-8" id="result-company-name"></p>
 
             <div class="py-8 border-y-2 border-gray-100 my-6">
-                <p class="text-sm font-bold text-gray-400 mb-2 uppercase tracking-wider">종합 수출 역량 점수</p>
+                <p class="text-sm font-bold text-gray-400 mb-2 uppercase tracking-wider">자가응답 준비도 참고지수</p>
                 <div class="text-8xl font-black text-navy leading-none" id="final-score-display">0</div>
                 <div class="mt-3 text-3xl font-black" id="final-grade-display">-</div>
             </div>
 
+<p id="coverage-summary"></p><p class="note-small">응답한 준비도 문항으로 계산한 참고지수입니다. 기업 간 순위·수출 성공 가능성을 뜻하지 않으며, 확인 대기 항목은 대면 상담에서 확인합니다.</p>
             <!-- 요약 통계 타일 -->
             <div id="stat-tiles" class="grid grid-cols-2 md:grid-cols-4 gap-3 my-8"></div>
 
@@ -428,7 +480,8 @@
             <!-- 영역별 점수 바 -->
             <div id="section-bars" class="text-left space-y-3 my-8"></div>
 
-            <!-- 맞춤 정부지원사업 추천 -->
+<div id="followup-summary"></div>
+            <!-- 상담 연계 -->
             <div id="gov-reco" class="text-left my-8"></div>
 
             <!-- 수입규제 경보 (KOTRA 연동) -->
@@ -482,7 +535,7 @@
 
 <!-- ═══════════ 인쇄용 보고서 ═══════════ -->
 <div id="report-template" class="print-only">
-<div class="print-page report-cover"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><div><p class="report-cover-kicker">EXPORT READINESS DIAGNOSIS</p><h1>2026<br>수출기업<br>역량진단 보고서</h1><p class="report-cover-en">Your Global Business Partner, ESG EXPORT CONSULTING</p><div class="report-cover-rule"></div><div class="report-cover-meta"><p>진단기업</p><p class="cover-company print-company"></p><p>업종: <span class="print-industry"></span></p><p>주요제품: <span class="print-product"></span></p><p>매출규모: <span class="print-revenue"></span> | 수출경험: <span class="print-export-exp"></span></p><p>진단일자: <span class="print-date"></span></p></div></div><div class="report-cover-issuer"><p>진단위원: <b class="print-consultant-name"></b> <span class="print-consultant-position"></span></p><p class="print-consultant-organization"></p><p>www.esgexport.kr</p></div></div>
+<div class="print-page report-cover"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><div><p class="report-cover-kicker">EXPORT READINESS DIAGNOSIS</p><h1><span class="print-year"></span><br>수출 기초 준비도<br>사전진단 보고서</h1><p class="report-cover-en">Your Global Business Partner, ESG EXPORT CONSULTING</p><div class="report-cover-rule"></div><div class="report-cover-meta"><p>진단기업</p><p class="cover-company print-company"></p><p>업종: <span class="print-industry"></span></p><p>주요제품: <span class="print-product"></span></p><p>매출규모: <span class="print-revenue"></span> | 수출경험: <span class="print-export-exp"></span></p><p>우선 목표국: <span class="print-target"></span></p><p>진단일자: <span class="print-date"></span></p></div></div><div class="report-cover-issuer"><p>진단위원: <b class="print-consultant-name"></b> <span class="print-consultant-position"></span></p><p class="print-consultant-organization"></p><p>www.esgexport.kr</p></div></div>
 
     <!-- PAGE 2: 기업개요 + 인적자원 -->
     <div class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div>
@@ -510,6 +563,7 @@
         </table>
     </div>
 
+<section class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><h2>1.1 진단 기준과 상담 참고정보</h2><div id="print-basic-profile"></div><p class="print-note">담당 형태와 서비스 이용 이력은 상담 참고용이며 점수에 포함하지 않습니다.</p></section>
     <!-- PAGE 2.5: 수출 인프라 체크리스트 -->
     <div class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div>
         <h2 class="text-2xl font-black border-b-4 border-navy pb-3 mb-8">2. 수출 인프라 현황 체크리스트</h2>
@@ -526,32 +580,30 @@
                 <p class="text-2xl font-black mt-2" id="report-grade">-</p>
             </div>
         </div>
-        <h3 class="text-lg font-black text-navy mb-4">영역별 진단 결과 요약</h3>
+        <p id="print-coverage"></p><h3 class="text-lg font-black text-navy mb-4">영역별 기초 준비도</h3>
         <div id="print-section-summary" class="space-y-2"></div>
-        <div class="mt-8 p-6 bg-navy text-white rounded-2xl">
-            <h4 class="font-black mb-2">등급 기준</h4>
-            <p class="text-sm opacity-90">S등급(90~100): 글로벌 수출 선도기업 | A등급(80~89): 수출 우수기업 | B등급(65~79): 수출 성장기업 | C등급(50~64): 수출 준비기업 | D등급(50 미만): 수출 역량 강화 필요</p>
-        </div>
+        <div class="report-score-method"><b>자가응답 준비도 참고지수 안내</b><p>준비도 문항만 0·25·50·75·100으로 환산합니다. 현황 문항과 확인 필요·해당 없음 검토·미응답은 점수에서 제외하며, 응답한 영역에 기존 가중치를 적용합니다. 제외·확인 대기 항목은 상단에 함께 표시합니다.</p><p>참고 구간: 90 이상 준비·관리 항목 다수 확인 / 80~89 실행 준비 항목 다수 확인 / 65~79 구체적 준비 진행 / 50~64 기본 준비 보완 필요 / 50 미만 기초 항목부터 확인 필요. 구간과 가중치는 상담용 운영 기준이며 검증된 기업 등급이 아닙니다.</p><p>자금·필수요건·납기·대금 회수의 부족 또는 미확인 사항은 총점과 별도로 상담에서 확인합니다.</p></div>
     </div>
 
     <div id="print-details"></div>
 
-    <!-- PAGE: 정부지원사업 추천 -->
+<section class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div><h2>4.8 대면 상담 확인사항</h2><p class="print-note">자금·필수요건·납기·대금 회수, 확인 필요 및 해당 없음 검토를 우선 확인합니다. 상담 후 담당자·완료예정일·후속 확인일을 정합니다.</p><div id="print-followups"></div></section>
+    <!-- PAGE: 상담 연계 -->
     <div class="print-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div>
-        <h2 class="text-2xl font-black border-b-4 border-navy pb-3 mb-8">5. 맞춤 정부 수출지원사업 추천</h2>
-        <p class="text-sm text-gray-500 mb-6">진단 결과 취약 영역과 수출 경험을 반영한 우선 활용 권장 사업입니다. (실제 공고·조건은 매년 변동되므로 신청 전 확인이 필요합니다.)</p>
+        <h2 class="text-2xl font-black border-b-4 border-navy pb-3 mb-8">5. 상담·지원 연계 분야</h2>
+        <p class="text-sm text-gray-500 mb-6">응답 결과를 바탕으로 상담할 분야를 정리했습니다. 구체적인 지원사업과 신청 가능 여부는 대면 상담에서 확인합니다.</p>
         <div id="print-gov-reco" class="space-y-3"></div>
     </div>
 
     <!-- PAGE: 컨설턴트 의견 -->
     <div class="print-page report-opinion-page"><div class="report-brand-head"><div><div class="report-brand-wordmark">ESG EXPORT</div><div class="report-brand-sub">ESG EXPORT CONSULTING, INC.</div></div><div class="report-brand-bars"></div></div>
         <div>
-            <h2 class="text-2xl font-black border-b-4 border-navy pb-3 mb-8">6. 수출전문가 종합 지도 의견</h2>
+            <h2 class="text-2xl font-black border-b-4 border-navy pb-3 mb-8">6. 사전진단 요약 · 상담 의견</h2>
             <div id="print-opinion" class="text-base leading-relaxed text-gray-700 whitespace-pre-wrap p-8 bg-gray-50 rounded-2xl border"></div>
         </div>
         <div class="report-signature">
             <div>
-                <p class="signature-kicker">Export Consultant Certification</p>
+                <p class="signature-kicker">Issued by ESG EXPORT</p>
                 <p class="text-xl font-black text-navy mt-1">국제통상학 박사 / 경영지도사</p>
                 <p class="signature-name"><span class="print-consultant-name"></span> <span class="print-consultant-position"></span></p>
             </div>
@@ -573,76 +625,858 @@ const REPORT_CONSULTANT = {
 
 const REPORT_BRAND_HEADER = "<div class=\"report-brand-head\"><div><div class=\"report-brand-wordmark\">ESG EXPORT</div><div class=\"report-brand-sub\">ESG EXPORT CONSULTING, INC.</div></div><div class=\"report-brand-bars\"></div></div>";
 function escapeReportText(value) { return String(value ?? "").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
-// ═══════════ 7대 영역 58문항 데이터 ═══════════
+// ═══════════ 7대 영역 60문항 · 기초 준비도와 상담용 현황 ═══════════
 const CATEGORIES = [
-    { name: "경영진 리더십", color: "#00234a", weight: 14 },
-    { name: "내부직원 역량", color: "#7c3aed", weight: 14 },
-    { name: "제품 경쟁력", color: "#1d4ed8", weight: 16 },
-    { name: "기술 경쟁력", color: "#059669", weight: 14 },
-    { name: "수출 인프라", color: "#dc2626", weight: 14 },
-    { name: "마케팅 역량", color: "#d97706", weight: 14 },
-    { name: "해외시장개척 역량", color: "#0891b2", weight: 14 }
+    { name: "경영진 리더십", color: "#17324f", weight: 14 },
+    { name: "내부직원 역량", color: "#245b9f", weight: 14 },
+    { name: "제품 경쟁력", color: "#338fbd", weight: 16 },
+    { name: "기술 경쟁력", color: "#5bb3de", weight: 14 },
+    { name: "수출 인프라", color: "#8fbd45", weight: 14 },
+    { name: "마케팅 역량", color: "#387b8e", weight: 14 },
+    { name: "해외시장개척 역량", color: "#6d9440", weight: 14 }
 ];
 
 const DEFAULT_QUESTIONS = [
-    { cat: 0, q: "대표자(CEO)가 수출 분야에 종사한 경력은?", opt: ["없음","1년 미만","1~3년","3~5년","5년 이상"] },
-    { cat: 0, q: "CEO의 수출에 대한 의지 및 주도적 참여 수준은?", opt: ["내수 중심으로 수출계획 없음","관심은 있으나 실행의지 낮음","수출을 핵심 성장전략으로 추진","CEO가 직접 진두지휘·자원배분"] },
-    { cat: 0, q: "주력제품에 대한 수출계획의 구체성 수준은?", opt: ["구체적인 수출계획 없음","대상국·목표 수출액만 설정","목표 달성 위한 세부 판매전략 수립","이미 수출 중이며 거점확대 추진"] },
-    { cat: 0, q: "수출 전담 예산(마케팅·인증·출장 등) 편성 수준은?", opt: ["별도 수출예산 없음","필요 시 비정기 편성","매출의 일정비율 연간 편성","목표시장별 공격적 투자예산 운용"] },
-    { cat: 0, q: "중장기(3~5년) 수출 목표시장·품목 로드맵 수립 수준은?", opt: ["수출 목표·전략 미수립","매출목표만 있고 시장전략 없음","3년 내외 목표시장·품목 로드맵 수립","연차별 KPI·목표시장 우선순위 관리"] },
-    { cat: 0, q: "수출 관련 의사결정 체계(회의체·보고체계)의 체계성은?", opt: ["의사결정 체계 없음(대표 단독)","사안 발생 시 비공식 논의","정기 수출회의체 운영","전사 수출전략위원회·성과리뷰 운영"] },
-    { cat: 0, q: "글로벌 경영환경(환율·통상정책·ESG) 모니터링 수준은?", opt: ["모니터링하지 않음","뉴스로 간헐적 확인","환율·통상정책 정기 점검","리스크 시나리오·대응계획 수립"] },
-    { cat: 0, q: "정부 수출지원사업(수출바우처·KOTRA 등) 활용 적극성은?", opt: ["활용 경험 없음","1~2회 단발 참여","매년 정기적 활용","다수 사업 전략적 조합·활용"] },
-    { cat: 1, q: "수출업무 경력이 있는 임직원 수는?", opt: ["없음","1명","2명","3명","4명 이상"] },
-    { cat: 1, q: "외국어로 제품상담·미팅이 가능한 임직원 수는?", opt: ["없음","1명","2명","3명","4명 이상"] },
-    { cat: 1, q: "수출 전담 조직(팀/부서) 구성 및 분업 수준은?", opt: ["전담 인력 없음","타 업무 겸직 1~2명","수출 전담팀(3명 이상) 구성","기능별 분업된 전문 수출조직 운영"] },
-    { cat: 1, q: "수출 담당 인력의 무역실무(통관·계약·결제) 역량은?", opt: ["무역실무 경험자 없음","기초 지식(대행 의존)","자체 무역실무 수행 가능","복합 계약·결제까지 독자 처리"] },
-    { cat: 1, q: "R&D 인력의 해외 시장 트렌드·규격 대응 역량은?", opt: ["R&D 인력 부재/내수 전용","국내 기준 중심 개발","해외 트렌드·규격 반영 개발","타겟시장 맞춤·현지 공동개발"] },
-    { cat: 1, q: "생산·품질 부서의 글로벌 품질기준(GMP·HACCP·ISO) 대응 역량은?", opt: ["글로벌 기준 대응 불가","국내 기준만 충족","주요 수출국 기준 충족","국제 품질경영시스템 인증 보유"] },
-    { cat: 1, q: "수출 역량 강화 교육·훈련 프로그램 운영 수준은?", opt: ["관련 교육 미실시","외부 교육 비정기 참여","연간 정기 교육 운영","체계적 사내 글로벌 역량개발 프로그램"] },
-    { cat: 1, q: "최근 2년간 수출·무역 관련 교육/세미나 참여 횟수는?", opt: ["전혀 없음","1회","2회","3회","4회 이상"] },
-    { cat: 2, q: "제품의 글로벌 품질수준 및 수출국 인증 확보 현황은?", opt: ["수출용 품질·인증 미확보","국내 기초 인증만 보유","주요 수출국 핵심 인증 확보","다국가 필수인증 전방위 확보"] },
-    { cat: 2, q: "국내 경쟁사 대비 제품의 가격 경쟁력은?", opt: ["매우 낮음","낮음","높음","매우 높음"] },
-    { cat: 2, q: "국내 경쟁사 대비 제품의 품질 경쟁력은?", opt: ["매우 낮음","낮음","높음","매우 높음"] },
-    { cat: 2, q: "국내 경쟁사 대비 제품의 디자인 경쟁력은?", opt: ["매우 낮음","낮음","높음","매우 높음"] },
-    { cat: 2, q: "해외 시장에서의 브랜드 인지도 수준은?", opt: ["해외 인지도 전무","일부 바이어만 인지","목표시장 내 인지도 형성","차별적 포지셔닝으로 브랜드 구축"] },
-    { cat: 2, q: "타겟 시장 트렌드에 맞춘 디자인·패키징의 현지 적합성은?", opt: ["국내용 그대로(현지 고려 없음)","번역 수준의 최소 대응","주요 시장 트렌드 반영 현지화","시장별 최적화 디자인·패키징 운영"] },
-    { cat: 2, q: "해외시장별 제품 현지화(라벨·성분·규격) 대응 역량은?", opt: ["현지 규격 대응 불가","기본 라벨 번역 수준","주요국 규격·성분 기준 충족","다국가 맞춤 현지화 체계 보유"] },
-    { cat: 2, q: "안정적 대량생산 및 해외 주문 납기 대응 능력(Capa)은?", opt: ["해외 주문 대응 Capa 부족","소량·단발 주문만 가능","중규모 정기 주문 대응","대량·긴급 주문까지 안정적 납기"] },
-    { cat: 2, q: "품질관리 체계(QC/QA) 및 해외 클레임 대응 프로세스는?", opt: ["품질관리 체계 미흡","기본 출하검사 수준","체계적 QC/QA·클레임 프로세스","글로벌 수준 품질경영·재발방지 체계"] },
-    { cat: 3, q: "제품의 핵심 기술 차별성 또는 독자기술 보유 수준은?", opt: ["경쟁사 대비 차별성 없음","부분적 개선 수준","핵심 기술 차별화 확보","독자·원천기술로 진입장벽 형성"] },
-    { cat: 3, q: "국내 지식재산권(특허·실용신안·상표) 출원·등록 건수는?", opt: ["없음","1~2건","3~5건","6~10건","10건 이상"] },
-    { cat: 3, q: "해외 지식재산권(특허·상표) 출원·등록 현황은?", opt: ["미출원","국내 출원만 보유","주요 수출국 출원·등록 진행","글로벌 IP 포트폴리오 전략 운영"] },
-    { cat: 3, q: "최근 2년간 매출액 대비 R&D(기술개발) 투자 비율은?", opt: ["1% 미만","5% 미만","10% 미만","10% 이상"] },
-    { cat: 3, q: "신기술 트렌드(AI·IoT·친환경 등) 대응·도입 수준은?", opt: ["신기술 대응 없음","동향 조사 수준","일부 제품에 신기술 적용","신기술 선도로 제품혁신 주도"] },
-    { cat: 3, q: "해외 기술규격(CE·UL·KS 등)·기술장벽(TBT) 대응 역량은?", opt: ["기술규격 대응 불가","규격 존재만 인지","주요 규격 시험·충족","규격·기술장벽 선제 대응 체계"] },
-    { cat: 3, q: "산학연 협력·기술이전·공동연구 등 외부 기술협력 수준은?", opt: ["외부 협력 없음","단발성 협력 경험","정기 산학연 협력","글로벌 R&D 파트너십 구축"] },
-    { cat: 4, q: "수출 대상국별 필수 인증·인허가 취득 현황은? (업종별 인증은 인프라 체크리스트 참조)", opt: ["필수 인증 미취득","일부 국가 기초 인증","주력시장 핵심 인증 취득","다국가 인증 취득·갱신 관리"] },
-    { cat: 4, q: "영문/현지어 홈페이지·카탈로그 등 기본 수출 인프라 구비 수준은?", opt: ["거의 없음(국문 위주)","일부만 구비","대체로 구비","시장별 맞춤 완비"] },
-    { cat: 4, q: "국제 물류(포워딩·운송·통관) 파트너십 및 관리 역량은?", opt: ["물류·통관 경험 없음","건별 단순 위탁","안정적 포워더·관세사 확보","글로벌 물류 네트워크 운영"] },
-    { cat: 4, q: "FTA(자유무역협정) 원산지 관리 및 활용 역량은?", opt: ["FTA 이해 부족","개념 수준 이해","원산지증명서 자체 발급","원산지인증수출자·FTA 전략 활용"] },
-    { cat: 4, q: "수출 통관 및 무역서류(B/L·INV·P/L·C/O) 작성 역량은?", opt: ["서류 작성 불가","전적으로 대행 의존","자체 작성 가능","관세사 협업으로 정확·신속 처리"] },
-    { cat: 4, q: "해외거래 결제(T/T·L/C 등) 및 수출보험·환리스크 관리 수준은?", opt: ["국제결제 경험 없음","T/T 송금만 가능","다양한 결제+수출보험 가입","무역금융·환헤지까지 관리"] },
-    { cat: 4, q: "비관세장벽(검역·기술규제·라벨링) 모니터링·대응 역량은?", opt: ["규제 대응 불가","규제 존재만 인지","주요 규제 대응 가능","모니터링·선제 대응 체계"] },
-    { cat: 4, q: "수출 물류비·관세 등 원가 파악 및 견적(FOB/CIF) 산출 역량은?", opt: ["원가·견적 산출 불가","대략적 견적만 가능","FOB/CIF 자체 산출 가능","조건별 최적 견적·수익성 관리"] },
-    { cat: 5, q: "온라인 마켓플레이스(EC21·알리바바·아마존 등) 활용 수준은?", opt: ["이용 경험 없음","1~3회 이용","4~6회 이용","7회 이상·상시 운영"] },
-    { cat: 5, q: "확보한 해외 바이어 연락처(이메일·전화 등) 수는?", opt: ["없음","10개 미만","30개 미만","50개 미만","50개 이상"] },
-    { cat: 5, q: "글로벌 홈페이지(영문/다국어) 및 디지털 마케팅 인프라 수준은?", opt: ["홈페이지 없음/국문만","기본 영문 페이지","전문 글로벌 사이트 운영","다국어+SEO+SNS 통합 운영"] },
-    { cat: 5, q: "해외 전시회·박람회·상담회 참가 및 바이어 발굴 활용은?", opt: ["참가 경험 없음","1~2회 참가","정기 참가·바이어 발굴","주요 전시회 전략 참가·후속관리"] },
-    { cat: 5, q: "SNS·디지털 채널(LinkedIn·YouTube 등) 해외 홍보 수준은?", opt: ["미활용","비정기 게시","정기 콘텐츠 운영","타겟 광고·콘텐츠 전략 실행"] },
-    { cat: 5, q: "영문 카탈로그·브로슈어·회사소개서 등 마케팅 자료 구비 수준은?", opt: ["자료 미비","기본 자료만 보유","전문 디자인 자료 구비","시장별 맞춤 자료 완비"] },
-    { cat: 5, q: "해외 바이어 DB 구축 및 CRM(고객관계관리) 운영 수준은?", opt: ["바이어 DB 없음","엑셀 수준 관리","CRM 도입·운영","CRM 자동화·리드관리 체계"] },
-    { cat: 5, q: "수출대상국 시장정보(시장규모·유통구조 등) 조사·확보 수준은?", opt: ["시장조사 미실시","산업 동향만 파악","시장규모·확장성까지 조사","유통구조·주요고객까지 조사 완료"] },
-    { cat: 6, q: "해외마케팅 업무의 전담 관리체계 수준은?", opt: ["타 업무 겸직 담당","전담직원 1명","전담팀 운영","전담조직+대표 직접 관여"] },
-    { cat: 6, q: "수출대상국 시장동향을 주기적으로 모니터링하는 수준은?", opt: ["실행하지 않음","연 3회 미만","연 3회 이상","연 5회 이상 상시"] },
-    { cat: 6, q: "수출을 위한 해외 네트워크(현지 파트너·지사 등) 구축 수준은?", opt: ["네트워크 없음","현지 연락처 일부 보유","현지 파트너 보유","현지 지사/법인 등 거점 보유"] },
-    { cat: 6, q: "해외 바이어/거래처 확보 현황 및 거래국 다변화 수준은?", opt: ["해외 거래처 없음","1~2개 거래처","3~5개국 다변화","10개국 이상 안정 거래"] },
-    { cat: 6, q: "해외 현지 에이전트/디스트리뷰터 발굴·관리 역량은?", opt: ["채널 파트너 없음","1개 에이전트 보유","다수 에이전트 관리","체계적 채널·성과 관리"] },
-    { cat: 6, q: "해외 바이어 상담(오퍼·가격협상·계약) 수행 역량은?", opt: ["상담 경험 없음","이메일 교신 수준","오퍼·가격협상 가능","독자 계약체결·클로징 역량"] },
-    { cat: 6, q: "수출 매출 비중(전체 매출 대비) 및 성장 추이는?", opt: ["수출 매출 없음","전체의 10% 미만","10~30%","30% 이상·지속 성장"] },
-    { cat: 6, q: "최근 2년간 수출상담 목적의 해외 출장 횟수는?", opt: ["없음","1~3회","4~6회","7~9회","10회 이상"] },
-    { cat: 6, q: "KOTRA·무역협회·중진공 등 유관기관과의 협력 네트워크 수준은?", opt: ["협력 경험 없음","비정기 활용","정기 협력관계","전략적 파트너십 구축"] },
-    { cat: 6, q: "해외 경쟁사 동향·시장정보(MI) 수집·분석 역량은?", opt: ["정보 수집 안 함","뉴스로 간헐 확인","정기 시장조사 수행","MI 체계로 상시 분석·의사결정"] }
+  {
+    "id": "01",
+    "cat": 0,
+    "q": "대표자(CEO)가 수출 분야에 종사한 경력은?",
+    "opt": [
+      "수출 분야 경력 없음",
+      "1년 미만(수출 분야 경력 있음)",
+      "1년 이상~3년 미만",
+      "3년 이상~5년 미만",
+      "5년 이상"
+    ],
+    "type": "현황",
+    "note": "대표자의 경험을 파악하기 위한 문항입니다. 경력 연수만으로 현재 준비도를 판단하지 않습니다."
+  },
+  {
+    "id": "02",
+    "cat": 0,
+    "q": "CEO의 수출에 대한 의지 및 주도적 참여 수준은?",
+    "opt": [
+      "수출 추진 여부를 아직 결정하지 않음",
+      "수출에 관심은 있으나 추진할 업무와 담당자를 정하지 않음",
+      "수출을 추진하기로 하고 대표자와 담당자의 역할을 정함",
+      "대표자가 필요한 시간·인력·예산을 배정하고 진행상황을 확인함",
+      "대표자 주도로 담당자 또는 TFT가 실행하며, 진행상황을 확인하고 필요한 지원을 조정함"
+    ],
+    "type": "준비도",
+    "note": "대표자가 직접 담당하는 소규모 기업도 실제 운영 수준에 따라 응답합니다. 별도 TFT 구성은 필수조건이 아닙니다."
+  },
+  {
+    "id": "03",
+    "cat": 0,
+    "q": "주력제품에 대한 수출계획의 구체성 수준은?",
+    "opt": [
+      "구체적인 수출계획이 없음",
+      "수출하려는 제품·서비스와 후보 국가를 정함",
+      "목표시장·고객과 판매방법을 정리함",
+      "담당자·일정·예산을 포함한 실행계획을 마련함",
+      "실행계획에 따라 준비를 진행하고, 확인된 사항을 계획에 반영함"
+    ],
+    "type": "준비도",
+    "note": "수출컨설팅 이용 여부는 별도 현황란에 기록합니다. 외부 도움으로 수립한 계획도 실제 자사가 이해하고 활용할 수 있으면 동일하게 응답합니다."
+  },
+  {
+    "id": "04",
+    "cat": 0,
+    "q": "수출 전담 예산(마케팅·인증·출장 등) 편성 수준은?",
+    "opt": [
+      "수출 준비에 필요한 비용을 아직 파악하지 않음",
+      "마케팅·인증·출장 등 주요 비용을 대략 파악함",
+      "수출 준비에 필요한 항목별 예산과 조달방법을 정리함",
+      "실행할 업무에 필요한 예산을 확보하고 사용계획을 정함",
+      "예산을 확보하여 집행하며, 진행상황에 따라 지출과 잔여예산을 확인·조정함"
+    ],
+    "type": "준비도",
+    "note": "자기자금·확정된 지원금 등 실제 사용할 수 있는 자금을 기준으로 응답합니다. 미선정 지원사업 신청금액은 확보 예산과 구분합니다. 수출바우처 활용 여부는 현황란에 기록합니다."
+  },
+  {
+    "id": "추가-03",
+    "cat": 0,
+    "q": "수출대금 수령 전 필요한 생산·조달·운영·물류 비용의 자금 준비 수준은?",
+    "opt": [
+      "대금 수령 전 필요한 비용과 자금 규모를 파악하지 않음",
+      "필요한 비용은 대략 알지만 조달방법이 정해져 있지 않음",
+      "비용과 지급시기를 정리하고 자금 조달방법을 검토 중임",
+      "예상 비용과 지급시기에 맞춰 사용할 자금을 확보함",
+      "대금 수령이 늦어질 경우의 추가 비용과 조달방법까지 확인함"
+    ],
+    "type": "준비도",
+    "note": "자기자금·확정된 금융지원·거래상대의 선금 등 실제 사용할 수 있는 조달방식을 포함합니다. 신청·협의 단계와 사용 확정 단계를 구분합니다. 구체적인 자금증빙·현금흐름과 금융조건은 대면 상담에서 확인합니다."
+  },
+  {
+    "id": "05",
+    "cat": 0,
+    "q": "수출 목표와 단계별 추진계획의 수립 수준은?",
+    "opt": [
+      "수출 목표와 추진계획이 없음",
+      "매출목표는 있으나 시장 진출 전략은 정하지 않음",
+      "매출목표와 시장 진출 전략을 수립함",
+      "목표에 맞춰 단계별 할 일과 추진일정을 정함",
+      "단계별 목표와 일정을 확인하고 상황에 따라 계획을 보완함"
+    ],
+    "type": "준비도",
+    "note": "3번은 개별 실행계획의 구체성, 5번은 목표와 단계별 일정의 연결을 확인합니다."
+  },
+  {
+    "id": "06",
+    "cat": 0,
+    "q": "수출 관련 의사결정 체계(회의체·보고체계)의 체계성은?",
+    "opt": [
+      "수출 관련 사항을 누가 결정하는지 명확하지 않음",
+      "결정권자는 있으나 보고·협의하는 방법이 정해져 있지 않음",
+      "결정권자와 보고·협의 방법이 정해져 있음",
+      "담당자 또는 해외영업·마케팅 팀장이 대표자·임원에게 진행상황을 정기 보고함",
+      "보고 후 결정사항과 후속 조치를 기록하고 완료 여부를 확인함"
+    ],
+    "type": "준비도",
+    "note": "대표자가 직접 담당하는 경우에도 결정사항·후속 조치의 관리 수준을 기준으로 응답합니다. 위원회나 별도 임원 조직은 필수가 아닙니다."
+  },
+  {
+    "id": "07",
+    "cat": 0,
+    "q": "글로벌 경영환경(환율·통상정책·ESG) 모니터링 수준은?",
+    "opt": [
+      "글로벌 경영환경을 모니터링하지 않음",
+      "뉴스·기관 자료를 통해 비정기적으로 확인",
+      "환율·통상정책·ESG 동향을 정기적으로 점검",
+      "주요 환경 변화에 대한 위험을 분석하고 대응계획 수립",
+      "점검 결과를 예산·시장전략에 반영하고 대응 성과를 정기적으로 점검"
+    ],
+    "type": "준비도",
+    "note": ""
+  },
+  {
+    "id": "08",
+    "cat": 0,
+    "q": "정부 수출지원사업(수출바우처·KOTRA·aT 등) 활용 현황은?",
+    "opt": [
+      "수출지원사업 활용 경험 없음",
+      "지원사업 정보를 탐색하고 상담·신청을 준비하는 단계",
+      "1~2회 단발성으로 참여",
+      "수출계획에 따라 매년 정기적으로 활용",
+      "여러 지원사업을 연계하여 활용하고 성과를 점검·관리"
+    ],
+    "type": "현황",
+    "note": "사업을 이용하지 않아도 자체적으로 준비할 수 있으므로 이용 횟수·사업 수를 준비도 점수로 환산하지 않습니다."
+  },
+  {
+    "id": "09",
+    "cat": 1,
+    "q": "수출업무 경력이 있는 임직원 수는?",
+    "opt": [
+      "없음",
+      "1명",
+      "2명",
+      "3명",
+      "4명 이상"
+    ],
+    "type": "현황",
+    "note": "대표자를 포함한 현재 임직원 수입니다. 직원 수가 많다는 이유만으로 높은 준비도 점수를 부여하지 않습니다."
+  },
+  {
+    "id": "10",
+    "cat": 1,
+    "q": "외국어로 제품상담·미팅이 가능한 임직원 수는?",
+    "opt": [
+      "없음",
+      "1명",
+      "2명",
+      "3명",
+      "4명 이상"
+    ],
+    "type": "현황",
+    "note": "통역·번역 지원 없이 직접 상담 가능한 현재 임직원 수입니다. 통역·외부 지원을 활용하는 실제 상담 가능 수준은 54번에서 확인합니다."
+  },
+  {
+    "id": "11",
+    "cat": 1,
+    "q": "수출업무 담당자 지정 및 업무 분담 수준은?",
+    "opt": [
+      "수출업무 담당자가 정해져 있지 않음",
+      "담당자는 있으나 맡을 업무가 명확하지 않음",
+      "대표자 또는 직원에게 수출업무와 책임을 명확히 지정함",
+      "견적·서류·고객응대 등 주요 업무의 역할과 외부 협력 범위를 정함",
+      "담당자 부재 시 연락·인수인계할 방법까지 정해 업무를 이어갈 수 있음"
+    ],
+    "type": "준비도",
+    "note": "대표자 전담, 겸직, 전담인력 1~2명, 전담팀 3명 이상 등 조직 형태는 별도 현황란에 기록합니다."
+  },
+  {
+    "id": "12",
+    "cat": 1,
+    "q": "수출 담당 인력의 무역실무(통관·계약·결제) 역량은?",
+    "opt": [
+      "계약·통관·결제 등 필요한 업무와 도움받을 곳을 파악하지 못함",
+      "필요한 업무는 알지만 실제 처리방법과 협력업체가 정해져 있지 않음",
+      "대표자·담당자 또는 외부 전문가를 통해 주요 업무를 처리할 준비가 되어 있음",
+      "견적·계약·통관·결제의 주요 조건과 진행상황을 확인하며 처리할 수 있음",
+      "일반적인 오류나 일정 변경이 생겨도 협력업체와 조정하고 처리 결과를 확인할 수 있음"
+    ],
+    "type": "준비도",
+    "note": "자체 수행과 외부 대행을 동일한 기준으로 봅니다. 수출 경험이 없더라도 실제 준비한 절차·협력체계를 기준으로 응답할 수 있습니다."
+  },
+  {
+    "id": "13",
+    "cat": 1,
+    "q": "제품·서비스 기획·개선 담당자의 해외시장 요구 대응 수준은?",
+    "opt": [
+      "해외시장 요구를 파악하거나 제품·서비스에 반영하는 활동이 없음",
+      "해외시장 동향과 요구를 파악하지만 제품·서비스에 반영하지 못함",
+      "파악한 요구를 제품·서비스 개선 또는 공급제품 선정에 일부 반영",
+      "주력 해외시장의 요구와 적용 규격에 맞춰 제품·서비스를 정기적으로 개선하거나 공급처와 협력",
+      "시장별 요구를 반영하고 고객·바이어 피드백과 개선 성과를 지속적으로 점검·관리"
+    ],
+    "type": "준비도",
+    "note": "대표자, 상품기획·유통·서비스 담당자, 공급처 협력 담당자를 포함합니다."
+  },
+  {
+    "id": "14",
+    "cat": 1,
+    "q": "담당자의 수출 제품·서비스 품질관리 준비 수준은?",
+    "opt": [
+      "적용할 품질·안전 기준과 관리 담당자를 정하지 않음",
+      "필요한 기준과 담당자는 정했으나 확인방법을 준비하지 못함",
+      "담당자가 기준에 따라 제품·서비스를 확인할 방법을 마련함",
+      "검사·점검 결과를 기록하고 문제 발생 시 수정할 절차를 마련함",
+      "기준에 따른 점검과 기록을 수행하며, 문제가 있으면 조치 결과까지 확인함"
+    ],
+    "type": "준비도",
+    "note": "담당 형태는 별도 현황란에서 전담부서·겸직·대표자 직접·외부 협력·미지정으로 확인합니다. 인증·인허가 확보 여부는 통합 33번에서 확인합니다."
+  },
+  {
+    "id": "15",
+    "cat": 1,
+    "q": "수출 역량 강화 교육·훈련 프로그램 운영 수준은?",
+    "opt": [
+      "필요한 수출교육을 확인하거나 수강한 적이 없음",
+      "필요할 때 외부 교육에 비정기적으로 참여함",
+      "연간 일정 금액의 예산 또는 교육시간을 확보하여 온·오프라인 수출교육을 수강할 수 있음",
+      "담당업무에 필요한 교육을 정해 계획에 따라 수강함",
+      "수강한 내용을 업무에 적용하고 추가로 필요한 교육을 확인함"
+    ],
+    "type": "준비도",
+    "note": ""
+  },
+  {
+    "id": "16",
+    "cat": 1,
+    "q": "최근 2년간 수출·무역 관련 교육/세미나 참여 횟수는?",
+    "opt": [
+      "전혀 없음",
+      "1회",
+      "2회",
+      "3회",
+      "4회 이상"
+    ],
+    "type": "현황",
+    "note": "최근 2년간 대표자·임직원이 참여한 수출·무역 관련 교육 횟수입니다. 같은 교육에 여러 명이 참석해도 1회로 계산합니다. 교육 참여 자체와 실제 준비 수준을 구분합니다."
+  },
+  {
+    "id": "18",
+    "cat": 2,
+    "q": "국내 경쟁사 대비 제품의 가격 경쟁력은?",
+    "opt": [
+      "매우 낮음",
+      "낮음",
+      "보통",
+      "높음",
+      "매우 높음"
+    ],
+    "type": "준비도",
+    "note": "같은 용도·사양·판매조건의 국내 비교제품을 기준으로 가격 대비 제공가치를 판단합니다. 낮은 판매가격만을 높은 경쟁력으로 보지 않습니다. 비교 근거가 없으면 확인 필요로 표시합니다."
+  },
+  {
+    "id": "19",
+    "cat": 2,
+    "q": "국내 경쟁사 대비 제품의 품질 경쟁력은?",
+    "opt": [
+      "매우 낮음",
+      "낮음",
+      "보통",
+      "높음",
+      "매우 높음"
+    ],
+    "type": "준비도",
+    "note": "같은 용도·사양의 국내 비교제품을 기준으로 판단합니다. 비교 근거가 없으면 확인 필요로 표시합니다."
+  },
+  {
+    "id": "20",
+    "cat": 2,
+    "q": "국내 경쟁사 대비 제품의 디자인 경쟁력은?",
+    "opt": [
+      "매우 낮음",
+      "낮음",
+      "보통",
+      "높음",
+      "매우 높음"
+    ],
+    "type": "준비도",
+    "note": "동일 고객·용도의 국내 비교제품과 외관·사용 편의·포장 표현 등을 비교합니다. 22번의 맞춤 제작 가능 여부와 구분합니다. 비교 근거가 없으면 확인 필요로 표시합니다."
+  },
+  {
+    "id": "21",
+    "cat": 2,
+    "q": "해외 시장에서의 브랜드 인지도 수준은?",
+    "opt": [
+      "국내 중심으로 판매·홍보하고 있으며 해외에 소개한 경험이 없음",
+      "해외에 소개한 적은 있으나 알아보는 바이어·고객을 아직 확인하지 못함",
+      "일부 해외 바이어·고객이 자사 브랜드를 알고 있음",
+      "목표시장에서 여러 바이어·고객이 자사 브랜드를 알고 문의함",
+      "목표 고객층에서 브랜드를 알고 먼저 문의하거나 추천하는 사례가 반복됨"
+    ],
+    "type": "현황",
+    "note": "국내 인지도 유무는 별도 현황란에 기록합니다. 신규 수출 준비기업의 브랜드 노출 이력으로만 활용합니다. OEM·유통·서비스 등 사업모델에 따라 브랜드 노출 필요성이 다르므로 준비도 합산점수에서 제외합니다."
+  },
+  {
+    "id": "22",
+    "cat": 2,
+    "q": "수출국·고객 요구에 따른 디자인·패키징 맞춤 제작·수정 가능 수준은?",
+    "opt": [
+      "국내용 디자인만 보유하고 수출용 수정은 어려움",
+      "외국어 표기 등 기본적인 수정만 가능",
+      "색상·이미지·배치 등 일부 요소를 요청에 맞게 수정 가능",
+      "수출국의 언어·문화·포장 요구에 맞춘 디자인·패키징 제작 가능",
+      "고객 요청사항에 따라 맞춤형으로 조정하고, 필요한 비용·기간·제작조건을 안내 가능"
+    ],
+    "type": "준비도",
+    "note": "자체 제작과 외부 디자이너·제작업체 활용을 동일하게 봅니다. 서비스업은 소개자료·고객 접점 디자인 등 적용 가능한 대상을 기준으로 응답합니다."
+  },
+  {
+    "id": "23",
+    "cat": 2,
+    "q": "해외시장별 제품 현지화(라벨·성분·규격) 대응 역량은?",
+    "opt": [
+      "수출국의 라벨·성분·규격 요건을 파악하지 못해 현지화 대응이 어려움",
+      "기본 라벨 번역은 가능하지만 성분·규격 등 세부 요건 검토는 미흡함",
+      "자체 인력 또는 외부 전문가·용역업체를 통해 현지 요건을 검토하고 필요한 수정을 진행 중임",
+      "목표 수출국의 라벨·성분·규격 요건에 맞춘 현지화를 완료함",
+      "수출국의 요건 변경을 정기적으로 확인하고 제품·라벨을 지속적으로 보완·관리함"
+    ],
+    "type": "준비도",
+    "note": ""
+  },
+  {
+    "id": "24",
+    "cat": 2,
+    "q": "해외 주문에 대응할 생산·조달·서비스 제공 및 납기 준비 수준은?",
+    "opt": [
+      "해외 주문에 대응할 수 있는 수량·제공 범위와 기간을 파악하지 못함",
+      "대응 가능한 수량·범위는 알지만 공급·제공 일정이 정해져 있지 않음",
+      "예상 주문에 필요한 생산·조달·서비스 제공 일정과 담당자를 정함",
+      "생산 여력·공급처·창고 재고·서비스 인력 등 자사 방식에 맞는 자원을 확보함",
+      "주문 수량·요청일에 맞춰 납기를 안내하고, 지연·추가 주문 시 조정할 방법을 마련함"
+    ],
+    "type": "준비도",
+    "note": "재고 적재, 주문생산, 공급처 조달, 농산물 출하계획, 서비스 인력 확보 중 자사 방식으로 판단합니다. 대량·긴급 주문 대응을 모든 기업에 요구하지 않습니다."
+  },
+  {
+    "id": "25",
+    "cat": 2,
+    "q": "품질관리 체계(QC/QA) 및 해외 클레임 대응 프로세스는?",
+    "opt": [
+      "품질검사와 클레임 대응 기준·절차가 마련되어 있지 않음",
+      "기본 출하검사를 실시하며 클레임은 사안별로 개별 대응",
+      "품질검사 기준과 클레임 접수·사실확인·처리 절차를 수립하여 운영",
+      "클레임 제기 시기·입증방법·처리방식을 계약서에 명문화하고 해당 기준에 따라 대응",
+      "명문화된 계약 기준에 따라 대응하며 증빙·처리 이력을 관리하고 원인분석·재발방지까지 수행"
+    ],
+    "type": "준비도",
+    "note": ""
+  },
+  {
+    "id": "26",
+    "cat": 3,
+    "q": "제품·서비스의 핵심 기술·노하우 차별성은?",
+    "opt": [
+      "경쟁사와 다른 기술·노하우의 특징을 설명하기 어려움",
+      "일부 개선한 점은 있으나 고객에게 주는 차이를 정리하지 못함",
+      "자체 개발 또는 산학협력·기술이전·공급처 협력 등을 통해 확보한 차별요소를 설명 가능",
+      "차별요소가 품질·성능·편의·비용 등에 주는 이점을 자료로 설명 가능",
+      "경쟁 대안과 비교하여 고객에게 주는 이점을 구체적 자료·사례로 제시 가능"
+    ],
+    "type": "준비도",
+    "note": "농산물·유통·서비스 기업은 생산·선별·공급·운영 노하우 등 자사 고객가치를 만드는 요소를 기준으로 응답합니다."
+  },
+  {
+    "id": "추가-01",
+    "cat": 3,
+    "q": "핵심 업무·기술·노하우를 문서로 정리하고 공유한 수준은?",
+    "opt": [
+      "특정인의 경험에 의존하며 관련 문서가 없음",
+      "일부 자료는 정리되어 있으나 공통 작업 기준과 공유 체계는 미흡",
+      "핵심 절차·작업 기준을 문서화하여 담당자들이 공유",
+      "표준문서를 활용한 교육·인수인계로 담당자가 바뀌어도 일정한 수준으로 업무 수행 가능",
+      "업무 수행 결과를 점검하고 변경사항을 표준문서에 반영하여 품질·재현성을 지속적으로 관리"
+    ],
+    "type": "준비도",
+    "note": ""
+  },
+  {
+    "id": "27",
+    "cat": 3,
+    "q": "국내 지식재산권(특허·실용신안·상표) 출원·등록 건수는?",
+    "opt": [
+      "없음(0건)",
+      "1~2건",
+      "3~5건",
+      "6~9건",
+      "10건 이상"
+    ],
+    "type": "현황",
+    "note": "현재 유효한 출원·등록 건수를 기재합니다. 동일 권리가 출원 후 등록된 경우 중복 계산하지 않습니다. 권리 유형·권리자·사업상 필요성은 대면 상담에서 확인합니다."
+  },
+  {
+    "id": "28",
+    "cat": 3,
+    "q": "수출과 관련한 지식재산권 보호 준비 수준은?",
+    "opt": [
+      "자사 브랜드·기술·콘텐츠 등의 보호 필요성을 검토하지 않음",
+      "보호할 대상은 알지만 대상국의 확인사항과 대응방법은 정하지 않음",
+      "전문가 등을 통해 대상국의 권리 확인과 보호 필요성을 검토함",
+      "필요한 출원·등록·사용허락·계약상 보호조치 등을 준비하거나 진행함",
+      "필요한 보호조치를 마련하고 권리·계약의 유효성과 사용 범위를 확인함"
+    ],
+    "type": "준비도",
+    "note": "모든 기업에 해외 특허·상표 등록을 일률적으로 요구하지 않습니다. 대상국·사업모델별 필요성은 대면 상담에서 확인합니다."
+  },
+  {
+    "id": "29",
+    "cat": 3,
+    "q": "최근 2년간 매출액 대비 R&D(기술개발) 투자 비율은?",
+    "opt": [
+      "1% 미만",
+      "1% 이상~3% 미만",
+      "3% 이상~5% 미만",
+      "5% 이상~10% 미만",
+      "10% 이상"
+    ],
+    "type": "현황",
+    "note": "최근 2개 완료 회계연도의 기술개발 투자액 합계 ÷ 같은 기간 매출액 합계 × 100으로 계산합니다. 매출액이 0이거나 계산자료가 없으면 확인 필요로 표시하며, 1번으로 대체하지 않습니다. 투자 비율 자체로 준비도를 채점하지 않습니다."
+  },
+  {
+    "id": "30",
+    "cat": 3,
+    "q": "사업에 필요한 기술·도구(AI·IoT·친환경 기술 등)의 검토·활용 수준은?",
+    "opt": [
+      "업무·제품 개선에 필요한 기술·도구를 검토하지 않음",
+      "현재 어려움과 활용 가능한 기술·도구를 조사함",
+      "필요한 기술·도구를 선정하여 적용방법과 비용을 검토함",
+      "선정한 기술·도구를 시험하거나 실제 업무·제품에 적용함",
+      "사용 결과를 확인하고 자사에 맞게 활용방법을 보완함"
+    ],
+    "type": "준비도",
+    "note": "예시 기술을 모두 도입할 필요는 없습니다. 이미 적절한 도구를 활용 중이면 그 수준으로 응답합니다. 추가 도입 필요가 없다는 판단은 대면 상담에서 확인합니다."
+  },
+  {
+    "id": "추가-02",
+    "cat": 3,
+    "q": "제품·서비스의 성능·효과를 설명할 자료의 준비 수준은?",
+    "opt": [
+      "성능·효과를 설명할 자료가 없음",
+      "설명자료는 있으나 확인할 수 있는 수치·사례는 미흡함",
+      "자체 측정·시험·고객 적용 등의 자료를 일부 확보함",
+      "측정·확인 방법과 조건을 포함하여 자료를 정리하고 제시 가능",
+      "자료의 최신 여부를 확인하고 바이어 질문에 근거를 들어 설명 가능"
+    ],
+    "type": "준비도",
+    "note": "업종에 맞는 품질검사, 시연, 납품·운영사례, 고객 사용사례 등을 포함합니다. 모든 기업에 공인시험이나 정량적 고객성과를 일률적으로 요구하지 않습니다."
+  },
+  {
+    "id": "31",
+    "cat": 3,
+    "q": "수출 대상국의 기술규정·표준 및 시험·평가 요건 대응 준비 수준은?",
+    "opt": [
+      "수출 대상국에 적용되는 기술규정·표준과 시험·평가 요건을 파악하지 못함",
+      "필요한 요건은 파악했으나 구체적인 대응계획은 마련하지 못함",
+      "자체 인력 또는 외부 전문기관을 통해 기술 검토와 시험·평가 대응을 진행 중",
+      "요구사항에 맞춘 제품 설계·사양 보완, 시험·평가 및 기술문서 작성을 체계적으로 수행",
+      "해외 기술요건의 변경을 정기적으로 점검하고 제품 개발·개선에 선제적으로 반영"
+    ],
+    "type": "준비도",
+    "note": "해당 요건의 필요성과 적용 여부는 제품·시장별로 확인합니다. 외부 전문기관 활용도 동일하게 인정합니다."
+  },
+  {
+    "id": "32",
+    "cat": 3,
+    "q": "외부 기관·기업(대학·연구기관·대기업 등)과의 기술·제품개선 협력 현황은?",
+    "opt": [
+      "외부 기관·기업과의 기술협력 경험 없음",
+      "외부 전문가의 자문이나 단발성 기술지원을 받은 경험 있음",
+      "대학·연구기관·기업(대기업 등)과 개별 기술협력·공동개발·기술검증 과제를 수행",
+      "외부 기관·기업과 지속적인 기술협력 체계를 구축하고 기술이전·공동개발 등을 정기적으로 추진",
+      "중장기 전략적 파트너십을 기반으로 공동개발 성과의 제품화·사업화까지 협력"
+    ],
+    "type": "현황",
+    "note": "외부 협력의 부재가 곧 준비 부족은 아닙니다. 협력 필요성·성과는 대면 상담에서 확인합니다."
+  },
+  {
+    "id": "33",
+    "cat": 4,
+    "q": "주력 수출 대상국의 필수 품질·안전 기준 및 인증·인허가 준비 수준은?",
+    "opt": [
+      "적용되는 품질·안전 기준과 필수 인증·인허가 요건을 파악하지 못함",
+      "필요한 요건을 파악했으나 기준 충족과 인증·인허가 확보는 준비 단계임",
+      "일부 요건을 충족하고 나머지 시험·심사 또는 보완을 진행 중임",
+      "주력 수출시장에 적용되는 품질·안전 기준을 충족하고 필요한 인증·인허가를 모두 확보함",
+      "기준 충족과 인증·인허가의 유효성을 지속 확인하며 갱신·기준 변경 후에도 제품·서비스의 적합성을 유지함"
+    ],
+    "type": "준비도",
+    "note": "목표국·제품에 실제 적용되는 요건을 기준으로 답합니다. 업종별 체크리스트의 인증을 모두 필수로 간주하지 않습니다. 필수 적용 여부를 모르면 확인 필요, 적용할 필수요건이 없다고 판단하면 해당 없음·사유 확인 대상으로 표시합니다."
+  },
+  {
+    "id": "34",
+    "cat": 4,
+    "q": "영문/현지어 홈페이지·카탈로그 등 기본 수출 인프라 구비 수준은?",
+    "opt": [
+      "국문 자료 위주이며 영문·현지어 수출자료는 없음",
+      "영문·현지어 자료를 일부 보유하나 주요 자료는 미비",
+      "영문 홈페이지·회사소개서·제품 카다로그 등 기본 수출자료를 구비",
+      "목표시장의 언어와 바이어 요구를 반영한 맞춤형 수출자료를 구비",
+      "시장별 맞춤형 수출자료를 관리하고 제품정보·인증·연락처 등의 변경사항을 정기적으로 갱신"
+    ],
+    "type": "준비도",
+    "note": ""
+  },
+  {
+    "id": "35",
+    "cat": 4,
+    "q": "국제 물류(포워딩·운송·통관) 파트너십 및 관리 역량은?",
+    "opt": [
+      "물류·통관 협력업체와 처리 체계가 마련되어 있지 않음",
+      "수출 건별로 업체를 선정하여 운송·통관을 위탁",
+      "정기적으로 협력하는 포워더·운송사·관세사 등 안정적인 파트너 확보",
+      "협력업체와 운송 일정·통관 진행·배송 상태를 체계적으로 관리",
+      "운송 지연·통관 문제에 대한 대응계획을 갖추고 물류 운영 성과를 지속적으로 개선"
+    ],
+    "type": "준비도",
+    "note": "실제 거래 이력이 없어도 협력업체·예상 일정·연락체계를 구체적으로 준비한 수준으로 응답합니다. 서비스 제공방식상 물류가 없으면 해당 없음 검토 대상으로 표시합니다."
+  },
+  {
+    "id": "36",
+    "cat": 4,
+    "q": "FTA(자유무역협정) 원산지 관리 및 활용 역량은?",
+    "opt": [
+      "FTA 원산지 기준과 활용방법을 파악하지 못함",
+      "적용 가능한 FTA와 원산지 기준을 확인했으나 실무 대응은 준비 단계",
+      "자체 인력 또는 전문기관의 지원으로 원산지 검토와 증빙자료 준비를 진행",
+      "원산지 판정·증빙 관리 및 원산지증명서 발급절차를 수행",
+      "원산지 관리체계를 운영하며 관련 자료를 정기 점검하고 기준 변경·검증에 대응하며 FTA 활용 성과를 관리"
+    ],
+    "type": "준비도",
+    "note": "적용 가능한 FTA와 이용 필요성을 먼저 확인합니다. 적용 대상이 아니거나 활용할 필요가 없다는 판단은 사유와 함께 대면 상담에서 확인합니다. 원산지증명서의 자가발급을 필수조건으로 삼지 않습니다."
+  },
+  {
+    "id": "37",
+    "cat": 4,
+    "q": "수출 통관 및 무역서류(B/L·INV·P/L·C/O) 작성·확인 역량은?",
+    "opt": [
+      "필요한 통관·무역서류의 종류와 작성요건을 파악하지 못함",
+      "대행업체가 준비한 서류를 사용하지만 자사의 내용 검토는 미흡",
+      "상업송장(INV)·포장명세서(P/L) 등 주요 서류를 작성하고 기본 내용을 확인 가능",
+      "관세사·포워더 등과 협력하여 서류 간 내용 일치와 발급·제출 진행을 확인·관리",
+      "거래조건·수출국별 요구사항에 맞춰 서류를 표준화하고 오류 예방·보완 및 제출기한을 체계적으로 관리"
+    ],
+    "type": "준비도",
+    "note": "거래에 필요한 서류만 기준으로 답합니다. 실제 거래 전에는 준비한 견적·서류 예시와 협력체계를 기준으로 답할 수 있습니다."
+  },
+  {
+    "id": "38",
+    "cat": 4,
+    "q": "해외거래 결제(T/T·L/C 등) 및 수출보험·환리스크 관리 수준은?",
+    "opt": [
+      "결제조건과 대금 미회수·환율 변동 위험을 파악하지 못함",
+      "T/T 등 기본 결제 처리는 가능하나 대금 미회수·환율 위험 관리 기준은 미흡",
+      "거래처 신용과 결제조건을 확인하고 수출보험·환율 위험 대응의 필요성을 검토",
+      "거래 특성에 맞는 결제조건과 필요한 보험·환율 위험 관리수단을 선택하여 운영",
+      "대금 회수 일정·미수금·환율 영향을 정기적으로 점검하고 위험에 사전 대응"
+    ],
+    "type": "준비도",
+    "note": "특정 결제방식·보험·환헤지 상품을 모두 이용해야 높은 준비도로 보지 않습니다. 자사 거래조건에 필요한 위험 확인과 대응방법을 기준으로 답합니다."
+  },
+  {
+    "id": "39",
+    "cat": 4,
+    "q": "비관세장벽(검역·기술규제·라벨링) 모니터링·대응 역량은?",
+    "opt": [
+      "수출국 규제정보를 확인하는 체계가 없음",
+      "바이어 문의나 수출 직전에 관련 규제를 비정기적으로 확인",
+      "공식기관·전문가의 정보를 활용하여 주력 수출시장의 규제를 정기적으로 확인",
+      "규제 변경이 자사 수출에 미치는 영향을 분석하고 담당자·대응일정을 정하여 조치",
+      "규제 변경을 선제적으로 점검하여 수출계획·제품·서류에 반영하고 대응 이력을 지속 관리"
+    ],
+    "type": "준비도",
+    "note": "용어 안내: 비관세장벽은 관세 외의 수입 요건·규제이며, 예시는 검역·표시·제품기준입니다. 구체적인 적용 규정과 적법성 확인은 대면 상담 과제로 남깁니다."
+  },
+  {
+    "id": "40",
+    "cat": 4,
+    "q": "수출 물류비·관세 등 원가 파악 및 견적(FOB/CIF) 산출 역량은?",
+    "opt": [
+      "수출원가 항목을 파악하지 못해 견적 산출이 어려움",
+      "제품원가 중심의 대략적인 견적은 가능하나 물류비·부대비용 반영은 미흡",
+      "제품원가·물류비·부대비용 자료를 확보하여 기본 수출견적 산출 가능",
+      "거래조건별 비용 부담과 환율·물류비 변동을 반영하여 견적과 예상 수익 산출",
+      "견적과 실제 발생 비용·수익을 비교하여 원가자료를 갱신하고 거래조건별 수익성을 지속 관리"
+    ],
+    "type": "준비도",
+    "note": "자체 계산 또는 관세사·물류업체 등 외부 도움으로 거래조건별 비용·수익을 이해하고 설명 가능한 수준을 기준으로 답합니다. 서비스업은 적용 가능한 제공비용·세금·거래조건을 기준으로 답합니다."
+  },
+  {
+    "id": "41",
+    "cat": 5,
+    "q": "온라인 마켓플레이스(EC21·알리바바·아마존·K-Food Trade 등) 활용 수준은?",
+    "opt": [
+      "온라인 마켓플레이스 이용 경험 없음",
+      "가입·입점 또는 기업·제품 등록은 했으나 활용은 비정기적",
+      "제품정보를 정기적으로 갱신하고 홍보·바이어 매칭 등의 서비스를 지속 활용",
+      "플랫폼을 통한 문의·상담에 대응하고 견적 제시·후속 연락을 체계적으로 진행",
+      "플랫폼별 상담·주문·거래 성과를 측정하고 운영방식을 지속적으로 개선"
+    ],
+    "type": "준비도",
+    "note": "모든 플랫폼에 입점할 필요는 없습니다. 자사 판매방식에 활용하지 않는 경우 해당 없음 검토 대상으로 표시하고, 대면 상담에서 대체 채널을 확인합니다."
+  },
+  {
+    "id": "42",
+    "cat": 5,
+    "q": "확보한 해외 바이어 연락처(이메일·전화 등) 수는?",
+    "opt": [
+      "없음(0개)",
+      "1~9개",
+      "10~29개",
+      "30~49개",
+      "50개 이상"
+    ],
+    "type": "현황",
+    "note": "최소한 기업명·취급품목·연락수단을 확인한 중복 없는 해외 바이어 수를 기재합니다. 연락처 수 자체로 거래 가능성이나 준비도를 판단하지 않습니다."
+  },
+  {
+    "id": "43",
+    "cat": 5,
+    "q": "글로벌 홈페이지(영문/다국어) 및 디지털 마케팅 인프라 수준은?",
+    "opt": [
+      "해외 고객이 볼 수 있는 기업·제품 소개 페이지가 없음",
+      "외국어로 기업 또는 제품을 소개하는 기본 페이지가 있음",
+      "기업·제품 정보와 연락·문의 방법을 확인할 수 있음",
+      "목표 고객이 이해할 언어와 정보로 구성하고 문의 수신 여부를 확인함",
+      "정보를 최신 상태로 유지하고 문의 누락·오류를 확인하여 보완함"
+    ],
+    "type": "준비도",
+    "note": "자사 홈페이지 외에 자사가 관리하는 플랫폼 기업 페이지 등 동등한 소개·문의 채널도 포함합니다. 자료 자체의 보유는 34번, 소개자료의 설득 내용은 46번에서 확인합니다."
+  },
+  {
+    "id": "44",
+    "cat": 5,
+    "q": "해외 전시회·박람회·상담회 참가 및 바이어 발굴 활용은?",
+    "opt": [
+      "활용할 전시회·상담회나 바이어 발굴 방법을 정하지 않음",
+      "참가·활용할 행사와 대상 바이어를 조사함",
+      "자체 수행 또는 수출대행업체를 통한 참가·상담 준비를 진행함",
+      "자료·가격·상담 담당자 등 상담 준비를 갖추어 참가·상담할 수 있음",
+      "상담 후 견적·자료 제공·후속 연락을 이어갈 담당자와 방법까지 마련함"
+    ],
+    "type": "준비도",
+    "note": "직접 영업 등 다른 채널이 적합하여 행사를 활용하지 않는 경우 사유를 확인합니다. 실제 참가 횟수와 준비 수준은 구분합니다."
+  },
+  {
+    "id": "45",
+    "cat": 5,
+    "q": "SNS·디지털 채널(LinkedIn·YouTube 등) 해외 홍보 수준은?",
+    "opt": [
+      "해외 홍보에 SNS·디지털 채널을 활용하지 않음",
+      "제품·기업 소식을 비정기적으로 게시",
+      "해외 고객을 대상으로 콘텐츠를 정기적으로 제작·게시",
+      "목표시장·고객군에 맞춘 채널별 콘텐츠·홍보 전략을 실행",
+      "노출·반응·문의 성과를 분석하고 콘텐츠와 홍보방식을 지속적으로 개선"
+    ],
+    "type": "준비도",
+    "note": "SNS가 자사 고객의 구매경로에 적합하지 않으면 해당 없음 검토 대상으로 표시합니다. 활용하는 채널 수를 늘리는 것 자체를 높은 준비도로 보지 않습니다."
+  },
+  {
+    "id": "46",
+    "cat": 5,
+    "q": "영문 카탈로그·브로슈어·회사소개서 등 마케팅 자료 구비 수준은?",
+    "opt": [
+      "해외 마케팅에 사용할 자료가 없거나 미비",
+      "번역된 기업·제품 소개 등 기본 자료만 보유",
+      "제품의 강점·차별성·활용사례를 전문적으로 구성한 자료 보유",
+      "시장·바이어 유형별 구매 관심사항을 반영한 맞춤형 자료 보유",
+      "자료에 대한 상담 반응·거래 성과를 분석하여 설득 내용과 표현을 지속적으로 개선"
+    ],
+    "type": "준비도",
+    "note": "전문업체 제작 여부보다 실제 바이어에게 강점·사양·조건 등을 설명할 수 있는지를 기준으로 답합니다."
+  },
+  {
+    "id": "47",
+    "cat": 5,
+    "q": "해외 바이어 DB 구축 및 CRM(고객관계관리) 운영 수준은?",
+    "opt": [
+      "정리된 해외 바이어 정보가 없음",
+      "바이어 명칭·연락처를 개인별 목록으로 관리",
+      "기업정보·관심품목·상담이력을 모아 공유·관리",
+      "바이어별 담당자·상담 단계·다음 연락일을 정하여 관리",
+      "후속 연락의 실행 여부와 상담 결과를 확인하여 누락된 업무를 보완"
+    ],
+    "type": "준비도",
+    "note": "엑셀·공유문서·CRM 등 도구의 종류보다 정보 공유와 후속업무 수행 수준으로 판단합니다."
+  },
+  {
+    "id": "48",
+    "cat": 5,
+    "q": "수출대상국 시장정보(시장규모·유통구조 등) 조사·확보 수준은?",
+    "opt": [
+      "수출대상국 시장조사를 실시하지 않음",
+      "인터넷·뉴스 등을 통해 산업 동향을 비정기적으로 확인",
+      "자체 조사 또는 수출전문가·수출전문기관을 통해 시장자료를 정기적으로 조사·확보",
+      "정기 조사로 목표시장의 규모·경쟁현황·유통구조·주요고객 정보를 구체적으로 확보",
+      "시장자료를 지속적으로 갱신하고 진출시장 선정·가격·유통·바이어 발굴 전략에 반영"
+    ],
+    "type": "준비도",
+    "note": ""
+  },
+  {
+    "id": "49",
+    "cat": 6,
+    "q": "해외마케팅 업무의 진행·후속관리 수준은?",
+    "opt": [
+      "진행 중인 해외마케팅 업무를 관리하는 사람이 없음",
+      "대표자 또는 담당자가 사안별로 처리하나 진행상황 기록은 미흡함",
+      "업무별 담당자·일정과 바이어에게 할 다음 연락을 정해 관리함",
+      "문의·상담·견적 등의 진행상황을 정기적으로 확인하고 지연된 일을 조정함",
+      "진행 결과를 대표자·담당자가 확인하고 다음 영업활동과 필요한 지원에 반영함"
+    ],
+    "type": "준비도",
+    "note": "대표자 직접 관리, 전담인력 1~2명, 3명 이상, 전담팀과 대표자의 공동 관여는 현황란에서 확인합니다. 11번은 책임·분담, 49번은 진행·후속관리로 구분합니다."
+  },
+  {
+    "id": "50",
+    "cat": 6,
+    "q": "수출대상국 시장동향을 주기적으로 모니터링하는 수준은?",
+    "opt": [
+      "모니터링하지 않음",
+      "연 1~2회",
+      "연 3~5회",
+      "연 6~11회",
+      "연 12회 이상"
+    ],
+    "type": "현황",
+    "note": "최근 1년간 확인·기록한 시장동향 점검 횟수입니다. 같은 자료의 단순 재열람은 제외합니다. 빈도 자체로 정보 활용 수준을 채점하지 않습니다."
+  },
+  {
+    "id": "51",
+    "cat": 6,
+    "q": "수출을 위한 해외 네트워크의 주된 운영 형태는?",
+    "opt": [
+      "해외 네트워크 없음",
+      "현지 연락처 일부 보유",
+      "현지 파트너 보유",
+      "현지 지사·단독법인 등 자체 거점 보유",
+      "현지 기업과 합작법인(JV)을 설립하여 운영"
+    ],
+    "type": "현황",
+    "note": "현지 연락처·파트너·지사·법인·JV는 사업에 맞춘 운영 형태입니다. 여러 형태를 병행하면 주된 형태 1개를 선택하고 나머지는 메모합니다. JV가 모든 기업의 최종 단계라는 의미가 아닙니다."
+  },
+  {
+    "id": "52",
+    "cat": 6,
+    "q": "최근 1년간 실제 수출거래가 발생한 국가 수는?",
+    "opt": [
+      "없음(0개국)",
+      "1~2개국",
+      "3~5개국",
+      "6~9개국",
+      "10개국 이상"
+    ],
+    "type": "현황",
+    "note": "0개국, 1~2개국, 3~5개국, 6~9개국, 10개국 이상으로 구분합니다. 연락처만 확보한 국가는 제외합니다. 간접수출의 최종 도착국이 확인되지 않으면 확인 필요로 표시합니다."
+  },
+  {
+    "id": "53",
+    "cat": 6,
+    "q": "해외 현지 에이전트/디스트리뷰터 발굴·관리 역량은?",
+    "opt": [
+      "현지 파트너의 필요 여부와 발굴방법을 검토하지 않음",
+      "해외 전시회·구매상담회 참가 등으로 파트너 후보를 조사함",
+      "후보의 취급품목·판매지역·거래조건을 확인하고 협의를 진행함",
+      "협력할 파트너와 역할·거래조건·연락방법을 정함",
+      "파트너와 약속한 업무·상담·거래 진행상황을 정기적으로 확인함"
+    ],
+    "type": "준비도",
+    "note": "정기적인 해외전시회·구매상담회 참가는 현황·메모로 남길 수 있습니다. 파트너가 1개사여도 관리 수준이 충분할 수 있으며, 직접판매 방식이면 해당 없음 검토 대상으로 표시합니다."
+  },
+  {
+    "id": "54",
+    "cat": 6,
+    "q": "해외 바이어 상담(오퍼·가격협상·계약) 수행 역량은?",
+    "opt": [
+      "바이어 문의를 이해하고 답변할 담당자·지원방법이 마련되어 있지 않음",
+      "통역·번역 등의 지원방법은 확보했으나 제품·거래조건 답변자료가 부족함",
+      "필요시 통역·번역 지원을 받아 제품 설명과 기본 견적 제시 가능",
+      "필요시 통역·번역 지원을 받아 가격·수량·결제·납기 등 주요 조건 협상 가능",
+      "합의 내용을 확인·기록하고 계약체결 및 후속 업무를 조율 가능"
+    ],
+    "type": "준비도",
+    "note": "통역·번역 지원은 2~5번 모두 사용할 수 있습니다. 외국어 유창함보다 거래 내용 이해와 조율 가능 수준을 확인합니다."
+  },
+  {
+    "id": "55",
+    "cat": 6,
+    "q": "최근 완료 회계연도의 전체 매출 대비 수출 매출 비중은?",
+    "opt": [
+      "수출 매출 없음(0%)",
+      "0% 초과~10% 미만",
+      "10% 이상~30% 미만",
+      "30% 이상~50% 미만",
+      "50% 이상"
+    ],
+    "type": "현황",
+    "note": "기준 연도와 직접·간접수출 포함 범위를 함께 기록합니다. 전체 매출이 0이거나 구분 자료가 없으면 확인 필요로 표시합니다. 간접수출에서 직접수출을 희망하는 기업은 두 실적을 구분하여 대면 상담에서 확인합니다."
+  },
+  {
+    "id": "56",
+    "cat": 6,
+    "q": "최근 2년간 수출상담 목적의 해외 출장 횟수는?",
+    "opt": [
+      "없음(0회)",
+      "1~3회",
+      "4~6회",
+      "7~9회",
+      "10회 이상"
+    ],
+    "type": "현황",
+    "note": "대면 활동 이력을 파악하는 문항입니다. 국내 구매상담회·온라인 상담을 통해 준비한 기업에 출장 횟수만으로 불이익을 주지 않습니다."
+  },
+  {
+    "id": "57",
+    "cat": 6,
+    "q": "KOTRA·무역협회·중진공·aT 등 수출유관기관 활용 현황은?",
+    "opt": [
+      "수출유관기관과의 협력·지원서비스 활용 경험 없음",
+      "기관의 정보를 탐색하거나 일회성 문의·상담을 받은 경험 있음",
+      "필요한 수출지원사업·서비스에 참여하여 기관의 지원을 활용",
+      "기관 담당자와 정기적으로 소통하며 수출과제 해결과 지원사업 연계를 추진",
+      "중장기 수출계획에 맞춰 기관별 전문기능을 연계하고 협력 성과를 정기적으로 점검·개선"
+    ],
+    "type": "현황",
+    "note": "기관과의 협력 이력은 필요한 지원 연결에 활용하며, 이용하지 않았다는 이유로 준비 부족으로 단정하지 않습니다."
+  },
+  {
+    "id": "58",
+    "cat": 6,
+    "q": "해외 경쟁사 동향·시장정보(MI) 수집·분석 역량은?",
+    "opt": [
+      "해외 경쟁사 동향·시장정보를 수집하지 않음",
+      "뉴스·인터넷 등을 통해 관련 정보를 비정기적으로 확인",
+      "해외 경쟁사·시장정보를 정기적으로 수집·정리",
+      "경쟁사의 제품·가격·유통전략 등을 비교·분석하여 자사 수출전략에 반영",
+      "시장정보를 조직적으로 축적·공유하고 분석 결과와 실행 성과를 연계하여 전략을 지속적으로 개선"
+    ],
+    "type": "준비도",
+    "note": "48번은 확보한 시장정보의 범위, 50번은 점검 빈도, 58번은 경쟁 대안 비교와 실제 활용을 구분합니다. 전문 시스템 도입은 필수가 아닙니다."
+  }
 ];
 
 // ═══════════ 수출 인프라 체크리스트 기본 데이터 ═══════════
@@ -797,9 +1631,10 @@ function applyIndustryPreset(key, silent) {
 let infraItems = [];
 
 function loadInfraItems() {
-    const saved = localStorage.getItem('esg_infra_items_v4');
+    let saved=null;
+    try {const parsed=JSON.parse(localStorage.getItem('esg_infra_items_v4')||'null'); if(Array.isArray(parsed)&&parsed.every(x=>x&&typeof x.name==='string'))saved=parsed;}catch(e){console.warn('기존 체크리스트를 읽지 못했습니다.',e);}
     if (saved) {
-        infraItems = JSON.parse(saved);
+        infraItems = saved.map(x=>({name:x.name,status:typeof x.status==='string'?x.status:'',note:typeof x.note==='string'?x.note:''}));
 
         // 기존 저장 데이터에도 새 영문 홍보자료 항목을 자동 반영
         const homeIndex = infraItems.findIndex(it => it.name === '영문 홈페이지');
@@ -821,40 +1656,19 @@ function loadInfraItems() {
 }
 
 function saveInfraItems() {
-    localStorage.setItem('esg_infra_items_v4', JSON.stringify(infraItems));
+    try {localStorage.setItem('esg_infra_items_v4',JSON.stringify(infraItems));}
+    catch(e){console.warn('이 브라우저에 체크리스트를 저장할 수 없습니다.',e);}
 }
 
 function renderInfraTable() {
-    const tbody = document.getElementById('infra-body');
-    if (!tbody) return;
-    tbody.innerHTML = infraItems.map((item, i) => `
-        <tr class="border-b hover:bg-gray-50 transition ${['영문회사소개서','영문 카다로그(제품소개)'].includes(item.name) ? 'brand-material' : ''} ${i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}">
-            <td class="p-2 text-center text-xs text-gray-400 font-bold">${i + 1}</td>
-            <td class="p-2">
-                <input type="text" value="${item.name}" onchange="updateInfra(${i},'name',this.value)"
-                    class="w-full p-1.5 bg-transparent border-b border-transparent hover:border-gray-300 focus:border-navy outline-none font-medium text-sm">
-            </td>
-            <td class="p-2 text-center">
-                <input type="radio" name="infra_${i}" value="없음" ${item.status === '없음' ? 'checked' : ''}
-                    onchange="updateInfra(${i},'status','없음')" class="w-4 h-4 accent-red-500 cursor-pointer">
-            </td>
-            <td class="p-2 text-center">
-                <input type="radio" name="infra_${i}" value="있음" ${item.status === '있음' ? 'checked' : ''}
-                    onchange="updateInfra(${i},'status','있음')" class="w-4 h-4 accent-green-600 cursor-pointer">
-            </td>
-            <td class="p-2 text-center">
-                <input type="radio" name="infra_${i}" value="진행중" ${item.status === '진행중' ? 'checked' : ''}
-                    onchange="updateInfra(${i},'status','진행중')" class="w-4 h-4 accent-yellow-500 cursor-pointer">
-            </td>
-            <td class="p-2">
-                <input type="text" value="${item.note}" onchange="updateInfra(${i},'note',this.value)" placeholder="메모"
-                    class="w-full p-1.5 bg-transparent border-b border-transparent hover:border-gray-300 focus:border-navy outline-none text-xs text-gray-500">
-            </td>
-            <td class="p-2 text-center consultant-only">
-                <button onclick="removeInfra(${i})" class="text-red-400 hover:text-red-600 text-lg font-bold leading-none" title="삭제">×</button>
-            </td>
-        </tr>
-    `).join('');
+    const statuses=['','없음','있음','진행중','확인 필요','해당 없음 검토'];
+    document.getElementById('infra-body').innerHTML=infraItems.map((item,i)=>`<tr class="border-b ${['영문회사소개서','영문 카다로그(제품소개)'].includes(item.name)?'brand-material':''}">
+        <td class="p-2 text-center text-xs text-gray-500">${i+1}</td>
+        <td class="p-2"><input aria-label="${i+1}번 인프라 항목" value="${escapeAttr(item.name)}" ${IS_CLIENT_MODE?'readonly':''} onchange="updateInfra(${i},'name',this.value)" class="w-full p-2 bg-transparent border rounded text-sm"></td>
+        <td class="p-2"><select aria-label="${escapeAttr(item.name)} 상태" onchange="updateInfra(${i},'status',this.value)" class="w-full p-2 border rounded text-xs">${statuses.map(s=>`<option value="${s}" ${s===item.status?'selected':''}>${s||'미입력'}</option>`).join('')}</select></td>
+        <td class="p-2"><input aria-label="${escapeAttr(item.name)} 비고" value="${escapeAttr(item.note)}" onchange="updateInfra(${i},'note',this.value)" placeholder="해당 없음 사유·진행상황 등" class="w-full p-2 border rounded text-xs"></td>
+        <td class="p-2 text-center consultant-only"><button type="button" onclick="removeInfra(${i})" aria-label="${escapeAttr(item.name)} 삭제" class="text-red-500">×</button></td>
+    </tr>`).join('');
 }
 
 function updateInfra(i, field, value) {
@@ -882,6 +1696,8 @@ function removeInfra(i) {
 // ═══════════ 상태 변수 ═══════════
 let currentQ = 0;
 let scores = [];
+let answerNotes = [];
+let submitInFlight = false;
 let questions = [];
 
 // ═══════════ 모드 감지 (컨설턴트 / 고객 응답) ═══════════
@@ -904,22 +1720,21 @@ function loadSharedConfig() {
 
 // localStorage에서 문항 로드 또는 기본값 사용
 function loadQuestions() {
-    const saved = localStorage.getItem('esg_export_questions_v6');
-    if (saved) {
-        questions = JSON.parse(saved);
-    } else {
-        questions = JSON.parse(JSON.stringify(DEFAULT_QUESTIONS));
-    }
+    questions = JSON.parse(JSON.stringify(DEFAULT_QUESTIONS));
+    try {
+        const saved = JSON.parse(localStorage.getItem('esg_export_questions_v7') || 'null');
+        if (saved?.version === 7 && validQuestionBank(saved.q)) questions = saved.q;
+    } catch (e) { console.warn('문항 설정을 읽지 못해 기본 문항을 사용합니다.', e); }
 }
 
 // 초기 데이터 로드: 공유 설정이 있으면 우선 적용
 const SHARED_CFG = loadSharedConfig();
-if (SHARED_CFG && Array.isArray(SHARED_CFG.q) && SHARED_CFG.q.length) {
+if (SHARED_CFG?.v === 7 && validQuestionBank(SHARED_CFG.q)) {
     questions = JSON.parse(JSON.stringify(SHARED_CFG.q));
 } else {
     loadQuestions();
 }
-if (SHARED_CFG && Array.isArray(SHARED_CFG.infra) && SHARED_CFG.infra.length) {
+if (SHARED_CFG && Array.isArray(SHARED_CFG.infra) && SHARED_CFG.infra.length && SHARED_CFG.infra.every(x=>x&&typeof x.name==='string'&&typeof x.status==='string'&&typeof x.note==='string')) {
     infraItems = JSON.parse(JSON.stringify(SHARED_CFG.infra));
     renderInfraTable();
 } else {
@@ -954,7 +1769,7 @@ function applyClientMode() {
     const intro = document.getElementById('client-intro');
     if (intro) intro.classList.remove('hidden');
     // 문구 고객 친화적으로 변경
-    const t = document.getElementById('main-title'); if (t) t.innerText = '수출역량 자가진단';
+    const t = document.getElementById('main-title'); if (t) t.innerText = '수출 기초 준비도 사전진단';
     const mt = document.getElementById('manager-section-title'); if (mt) mt.innerText = '📇 응답자(고객) 정보 — 진단 결과 안내를 위해 정확히 입력해 주세요';
     const ln = document.getElementById('lbl-manager-name'); if (ln) ln.innerHTML = '응답자 성함 <span class="text-red-500">*</span>';
     // 연락처 필수 표시
@@ -964,14 +1779,8 @@ applyClientMode();
 
 // ═══════════ 진단 링크 생성/공유 ═══════════
 function buildShareLink() {
-    const cfg = { v: 4, q: questions, infra: infraItems, meta: {
-        product: document.getElementById('company_product').value || '',
-        hs: document.getElementById('company_hscode').value || '',
-        category: document.getElementById('company_category').value || ''
-    } };
-    const packed = LZString.compressToEncodedURIComponent(JSON.stringify(cfg));
-    const base = location.origin + location.pathname;
-    return `${base}?mode=client#cfg=${packed}`;
+    const cfg = {v:7, q:questions, infra:infraItems, meta:{product:fieldValue('company_product'),hs:fieldValue('company_hscode'),category:fieldValue('company_category')}};
+    return `${location.origin}${location.pathname}?mode=client#cfg=${LZString.compressToEncodedURIComponent(JSON.stringify(cfg))}`;
 }
 
 function openShareModal() {
@@ -1012,16 +1821,12 @@ function toggleAdmin() {
 }
 
 function renderAdminList() {
-    const list = document.getElementById('admin-list');
-    list.innerHTML = questions.map((q, i) => `
+    document.getElementById('admin-list').innerHTML = questions.map((q, i) => `
         <div class="p-4 border rounded-xl bg-gray-50">
-            <p class="font-bold text-sm mb-2" style="color:${CATEGORIES[q.cat].color}">Q${i + 1}. [${CATEGORIES[q.cat].name}]</p>
-            <input type="text" value="${q.q}" onchange="updateQ(${i},'q',this.value)" class="w-full p-2 border rounded mb-2 text-sm font-medium">
-            <div class="grid grid-cols-4 gap-2">
-                ${q.opt.map((o, oi) => `<input type="text" value="${o}" onchange="updateQ(${i},'opt',this.value,${oi})" class="text-xs p-1.5 border rounded">`).join('')}
-            </div>
-        </div>
-    `).join('');
+            <p class="font-bold text-sm mb-2 text-navy">${i+1}. ${escapeReportText(CATEGORIES[q.cat].name)} · ${escapeReportText(q.type)} · 기존 ${escapeReportText(q.id)}번</p>
+            <label class="text-xs">질문<input type="text" value="${escapeAttr(q.q)}" onchange="updateQ(${i},'q',this.value)" class="w-full p-2 border rounded mb-2 text-sm"></label>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-2">${q.opt.map((o,oi) => `<label class="text-xs">${oi+1}번<input value="${escapeAttr(o)}" onchange="updateQ(${i},'opt',this.value,${oi})" class="w-full p-2 border rounded"></label>`).join('')}</div>
+        </div>`).join('');
 }
 
 function updateQ(i, field, val, oi) {
@@ -1030,8 +1835,9 @@ function updateQ(i, field, val, oi) {
 }
 
 function saveAdminQuestions() {
-    localStorage.setItem('esg_export_questions_v6', JSON.stringify(questions));
-    alert('✅ 문항 설정이 저장되었습니다. (새로고침해도 유지됩니다)');
+    if (!validQuestionBank(questions)) { alert('질문과 5개 답변을 모두 입력해 주세요.'); return; }
+    try { localStorage.setItem('esg_export_questions_v7', JSON.stringify({version:7,q:questions})); }
+    catch(e) { alert('이 브라우저에 저장할 수 없습니다. 문항 내보내기를 이용해 주세요.'); return; }
     toggleAdmin();
 }
 
@@ -1043,20 +1849,15 @@ function exportQuestions() {
 
 // ═══════════ 진단 시작 ═══════════
 function startDiag() {
-    const company = document.getElementById('company_name').value;
-    if (!company) { alert('기업명을 입력해주세요.'); return; }
+    if (!fieldValue('company_name')) { alert('기업명을 입력해 주세요.'); document.getElementById('company_name').focus(); return; }
     if (IS_CLIENT_MODE) {
-        const name = document.getElementById('manager_name').value.trim();
-        const email = document.getElementById('manager_email').value.trim();
-        const phone = document.getElementById('manager_phone').value.trim();
-        if (!name) { alert('응답자 성함을 입력해주세요.'); return; }
-        if (!email && !phone) { alert('결과 안내를 위해 이메일 또는 연락처 중 하나는 반드시 입력해주세요.'); return; }
+        if (!fieldValue('manager_name')) { alert('응답자 성함을 입력해 주세요.'); return; }
+        if (!fieldValue('manager_email') && !fieldValue('manager_phone')) { alert('이메일 또는 연락처를 입력해 주세요.'); return; }
+        const email = document.getElementById('manager_email');
+        if (email.value && !email.checkValidity()) { email.reportValidity(); return; }
     }
-    if (!document.getElementById('diag_date').value) {
-        document.getElementById('diag_date').value = new Date().toISOString().split('T')[0];
-    }
-    currentQ = 0;
-    scores = new Array(questions.length).fill(0);
+    if (!fieldValue('diag_date')) document.getElementById('diag_date').value = localDate();
+    currentQ=0; scores=new Array(questions.length).fill(0); answerNotes=new Array(questions.length).fill(''); autoSubmitted=false;
     nextStep(2);
 }
 
@@ -1075,51 +1876,42 @@ function nextStep(step) {
 
 // ═══════════ 문항 표시 ═══════════
 function showQuestion() {
-    const q = questions[currentQ];
-    document.getElementById('q-category').innerHTML = `<span style="color:${CATEGORIES[q.cat].color}">●</span> ${CATEGORIES[q.cat].name}`;
-    document.getElementById('q-text').innerText = q.q;
-    document.getElementById('q-progress').innerText = `${currentQ + 1} / ${questions.length}`;
-    document.getElementById('progress-fill').style.width = `${((currentQ + 1) / questions.length) * 100}%`;
-
-    const container = document.getElementById('options-container');
-    container.innerHTML = '';
-    q.opt.forEach((t, i) => {
-        const btn = document.createElement('div');
-        btn.className = `option-btn p-4 border-2 rounded-2xl cursor-pointer bg-gray-50 hover:bg-white font-bold text-base flex items-center gap-3`;
-        const scoreLabel = (i + 1) + '점';
-        btn.innerHTML = `<span class="w-8 h-8 rounded-full border-2 flex items-center justify-center text-sm font-black flex-shrink-0" style="border-color:${CATEGORIES[q.cat].color}; color:${CATEGORIES[q.cat].color}">${i + 1}</span><span>${t}</span><span class="ml-auto text-xs text-gray-400">(${scoreLabel})</span>`;
-
-        if (scores[currentQ] === i + 1) {
-            btn.classList.add('selected');
-            btn.style.borderColor = CATEGORIES[q.cat].color;
-        }
-
-        btn.onclick = () => {
-            document.querySelectorAll('#options-container .option-btn').forEach(d => { d.classList.remove('selected'); d.style.borderColor = ''; });
-            btn.classList.add('selected');
-            btn.style.borderColor = CATEGORIES[q.cat].color;
-            scores[currentQ] = i + 1;
-            enableNextBtn();
-        };
-        container.appendChild(btn);
+    const q=questions[currentQ];
+    document.getElementById('q-category').textContent=CATEGORIES[q.cat].name;
+    document.getElementById('q-text').textContent=q.q;
+    document.getElementById('q-progress').textContent=`${currentQ+1} / ${questions.length}`;
+    document.getElementById('progress-fill').style.width=`${(currentQ+1)/questions.length*100}%`;
+    document.getElementById('q-kind').textContent=isContext(q)?'상담 참고용 현황 · 점수에 미포함':'기초 준비도 확인';
+    document.getElementById('q-guide').textContent=q.note || '진단일 현재 상태를 기준으로, 해당하는 가장 높은 단계를 선택해 주세요.';
+    const container=document.getElementById('options-container'); container.innerHTML='';
+    q.opt.forEach((text, i) => {
+        const button=document.createElement('button'); button.type='button';
+        button.className='option-btn p-4 border-2 rounded-2xl font-bold text-base flex items-center gap-3 text-left';
+        if(scores[currentQ]===i+1) button.classList.add('selected');
+        button.setAttribute('aria-pressed',String(scores[currentQ]===i+1));
+        button.innerHTML=`<span class="choice-number">${i+1}</span><span>${escapeReportText(text)}</span>`;
+        button.onclick=()=>selectAnswer(i+1); container.appendChild(button);
     });
-
-    document.getElementById('prev-q-btn').style.visibility = currentQ > 0 ? 'visible' : 'hidden';
-    if (scores[currentQ] > 0) enableNextBtn(); else disableNextBtn();
+    for (const [id,value] of [['answer-unknown',-1],['answer-na',-2]]) {
+        const button=document.getElementById(id); button.classList.toggle('selected',scores[currentQ]===value);
+        button.setAttribute('aria-pressed',String(scores[currentQ]===value));
+    }
+    document.getElementById('answer-note').value=answerNotes[currentQ]||'';
+    document.getElementById('note-label').textContent=scores[currentQ]===-2?'해당하지 않는다고 판단한 이유 (필수)':'메모 · 대면 상담에서 확인할 사항 (선택)';
+    document.getElementById('prev-q-btn').style.visibility=currentQ>0?'visible':'hidden';
+    updateAnswerNavigation();
 }
 
 function enableNextBtn() {
-    const btn = document.getElementById('next-q-btn');
-    btn.disabled = false;
-    btn.classList.replace('bg-gray-300', 'bg-navy');
-    btn.innerText = currentQ < questions.length - 1 ? '다음 문항 ▶' : (IS_CLIENT_MODE ? '✅ 진단 완료 → 결과 제출' : '✅ 진단 완료 → 전문가 의견 작성');
+    const button=document.getElementById('next-q-btn'); button.disabled=false;
+    button.classList.replace('bg-gray-300','bg-navy');
+    button.textContent=currentQ<questions.length-1?'다음 문항 →':IS_CLIENT_MODE?'진단 완료 · 결과 제출':'진단 완료 · 상담 요약 확인';
 }
 
 function disableNextBtn() {
-    const btn = document.getElementById('next-q-btn');
-    btn.disabled = true;
-    btn.classList.replace('bg-navy', 'bg-gray-300');
-    btn.innerText = '답변을 선택해주세요';
+    const button=document.getElementById('next-q-btn'); button.disabled=true;
+    button.classList.replace('bg-navy','bg-gray-300');
+    button.textContent=scores[currentQ]===-2?'해당 없음 사유를 입력해 주세요':'답변 또는 확인 상태를 선택해 주세요';
 }
 
 function prevQuestion() {
@@ -1134,155 +1926,64 @@ document.getElementById('next-q-btn').onclick = () => {
 
 // ═══════════ 점수 계산 ═══════════
 function calculateScore() {
-    let weightedTotal = 0;
-    let weightSum = 0;
-    CATEGORIES.forEach((cat, ci) => {
-        if (questions.some(q => q.cat === ci)) {
-            weightedTotal += getCategoryScore(ci) * cat.weight;
-            weightSum += cat.weight;
-        }
-    });
-    return weightSum > 0 ? Math.round(weightedTotal / weightSum) : 0;
+    let weighted=0, weights=0;
+    CATEGORIES.forEach((category,i) => { const value=getCategoryScore(i); if(value!==null){weighted+=value*category.weight;weights+=category.weight;} });
+    return weights ? Math.round(weighted/weights) : null;
 }
 
 // 영역 점수: 선택지 개수가 문항마다 달라도 정상 계산 (문항별 만점 = 선택지 수)
 function getCategoryScore(catIndex) {
-    let sum = 0, max = 0;
-    questions.forEach((q, qi) => {
-        if (q.cat === catIndex) { sum += (scores[qi] || 0); max += q.opt.length; }
-    });
-    return max > 0 ? Math.round(sum / max * 100) : 0;
+    const values=questions.map((q,i) => q.cat===catIndex?getItemPoints(i):null).filter(value=>value!==null);
+    return values.length ? Math.round(values.reduce((sum,value)=>sum+value,0)/values.length) : null;
 }
 
 function getGrade(score) {
-    if (score >= 90) return { grade: 'S', label: 'S등급 (글로벌 수출 선도기업)', cls: 'grade-S' };
-    if (score >= 80) return { grade: 'A', label: 'A등급 (수출 우수기업)', cls: 'grade-A' };
-    if (score >= 65) return { grade: 'B', label: 'B등급 (수출 성장기업)', cls: 'grade-B' };
-    if (score >= 50) return { grade: 'C', label: 'C등급 (수출 준비기업)', cls: 'grade-C' };
-    return { grade: 'D', label: 'D등급 (수출 역량 강화 필요)', cls: 'grade-D' };
+    if(score===null) return {grade:'—',label:'준비도 확인 대기',cls:'grade-D'};
+    if(score>=90) return {grade:'5',label:'준비·관리 항목 다수 확인',cls:'grade-S'};
+    if(score>=80) return {grade:'4',label:'실행 준비 항목 다수 확인',cls:'grade-A'};
+    if(score>=65) return {grade:'3',label:'구체적 준비 진행',cls:'grade-B'};
+    if(score>=50) return {grade:'2',label:'기본 준비 보완 필요',cls:'grade-C'};
+    return {grade:'1',label:'기초 항목부터 확인 필요',cls:'grade-D'};
 }
 
 // ═══════════ 정부 수출지원사업 데이터 & 추천 로직 ═══════════
 // ※ 사업명·주관기관은 대표적인 상시 사업 기준이며, 매년 공고/조건이 바뀌므로 실제 신청 전 확인 필요.
-const GOV_PROGRAMS = {
-    consulting:   { name: '수출역량강화 컨설팅', org: '중소벤처기업진흥공단', desc: '수출전략·시장조사·바이어 발굴 등 전문가 밀착 컨설팅' },
-    fund:         { name: '수출기업 정책자금(융자)', org: '중소벤처기업진흥공단', desc: '수출기업 운전·시설자금 저리 융자 지원' },
-    academy:      { name: '무역 실무교육 (무역아카데미)', org: '한국무역협회', desc: '무역실무·계약·통관·외국어 등 수출 담당인력 역량강화 교육' },
-    voucher:      { name: '수출바우처 사업', org: '중소벤처기업부·KOTRA', desc: '통번역·해외인증·디자인·홍보 등 수출지원 서비스를 바우처로 지원' },
-    design:       { name: '수출용 디자인·브랜드 개발지원', org: '한국디자인진흥원(KIDP)', desc: '패키지·브랜드·카탈로그 등 해외시장 맞춤 디자인 개발' },
-    brandk:       { name: '브랜드K 선정 지원', org: '중소벤처기업부', desc: '정부 공동브랜드 브랜드K 선정 및 해외 홍보·마케팅 지원' },
-    rnd:          { name: '수출지향형 기술개발(R&D)', org: '중소벤처기업부', desc: '수출 확대를 위한 제품·기술 R&D 자금 지원' },
-    ip:           { name: '해외 지식재산권 출원 지원', org: '특허청·한국발명진흥회', desc: '해외 특허·상표 출원 및 IP 전략 컨설팅' },
-    cert:         { name: '해외규격인증 획득지원', org: '중소벤처기업부·KTR 등', desc: 'CE·FDA·HALAL 등 해외인증 취득 비용(시험·심사료) 지원' },
-    fta:          { name: 'FTA 활용 지원', org: '관세청·무역협회·지자체', desc: '원산지증명·FTA 활용 컨설팅 및 실무 지원' },
-    exhibition:   { name: '해외전시회 개별참가 지원', org: 'KOTRA·중진공·지자체', desc: '해외 전시회 부스·항공·물류비 등 참가비용 지원' },
-    ecommerce:    { name: '전자상거래(온라인) 수출 지원', org: '중소벤처기업부·KOTRA', desc: '아마존 등 글로벌 온라인몰 입점·운영·광고 지원' },
-    branch:       { name: 'KOTRA 해외지사화 사업', org: 'KOTRA', desc: '해외무역관이 현지 지사 역할로 바이어 발굴·마케팅·통관 지원' },
-    mission:      { name: '무역사절단·수출상담회', org: 'KOTRA·지자체·무역협회', desc: '해외 바이어와 1:1 수출상담 기회 제공' },
-    firststep:    { name: '수출 첫걸음 / 초보기업 패키지', org: 'KOTRA·지자체', desc: '수출 무경험·초보기업 대상 기초 수출역량 구축 지원' },
-    global1000:   { name: '글로벌 강소기업 1000+', org: '중소벤처기업부', desc: '성장 유망 수출기업 선정 및 수출 패키지 집중 지원' }
-};
-
-// 영역(카테고리) 인덱스별 추천 사업 키
-const CAT_PROGRAM_MAP = {
-    0: ['consulting', 'fund'],          // 경영진 리더십
-    1: ['academy', 'voucher'],          // 내부직원 역량
-    2: ['design', 'brandk'],            // 제품 경쟁력
-    3: ['rnd', 'ip', 'cert'],           // 기술 경쟁력
-    4: ['cert', 'fta', 'voucher'],      // 수출 인프라
-    5: ['exhibition', 'ecommerce', 'brandk'], // 마케팅 역량
-    6: ['branch', 'mission', 'consulting']    // 해외시장개척
-};
-
 // 진단 결과로 맞춤 정부지원사업 추천 (취약영역 + 수출경험 기반)
 function recommendGovPrograms() {
-    const catScores = CATEGORIES.map((c, i) => ({ i, name: c.name, score: getCategoryScore(i) }));
-    catScores.sort((a, b) => a.score - b.score);
-    const weakest = catScores.slice(0, 3); // 취약 3개 영역
-
-    const keys = [];
-    weakest.forEach(w => (CAT_PROGRAM_MAP[w.i] || []).forEach(k => keys.push({ k, reason: w.name })));
-
-    // 수출경험 기반 보정
-    const exp = document.getElementById('company_export_exp').value || '';
-    if (exp.includes('경험 없음')) { keys.unshift({ k: 'firststep', reason: '내수기업' }); keys.push({ k: 'voucher', reason: '내수기업' }); }
-    if (exp.includes('5년 이상')) { keys.push({ k: 'global1000', reason: '성숙기 수출기업' }); }
-
-    // 중복 제거 + 최대 6개
-    const seen = new Set();
-    const result = [];
-    for (const item of keys) {
-        if (seen.has(item.k)) continue;
-        seen.add(item.k);
-        const p = GOV_PROGRAMS[item.k];
-        if (p) result.push({ ...p, reason: item.reason });
-        if (result.length >= 6) break;
-    }
-    return result;
+    const areas=[
+        ['수출계획·예산 상담','목표시장, 추진일정, 준비비용과 대금 수령 전 자금을 정리합니다.'],
+        ['무역실무·담당자 교육','담당자의 역할과 필요한 교육·외부 협력업무를 확인합니다.'],
+        ['제품·서비스 준비 상담','비교제품, 디자인·현지화, 공급·납기와 클레임 대응을 확인합니다.'],
+        ['기술·노하우·권리 보호 상담','고객가치를 설명할 근거, 기술자료와 필요한 보호조치를 확인합니다.'],
+        ['인증·물류·결제 상담','대상국의 실제 적용 요건과 물류·서류·결제 준비를 확인합니다.'],
+        ['홍보자료·바이어 발굴 상담','자사에 맞는 판매채널, 소개자료와 문의 대응을 정리합니다.'],
+        ['해외영업 후속관리 상담','시장정보 활용, 바이어 연락과 파트너 관리방법을 확인합니다.']
+    ];
+    const ranked=CATEGORIES.map((c,i)=>({i,score:getCategoryScore(i),pending:getCoverage(i).unknown+getCoverage(i).pendingNA}));
+    ranked.sort((a,b)=>b.pending-a.pending || (a.score??-1)-(b.score??-1));
+    return ranked.slice(0,3).map(x=>({name:areas[x.i][0],org:'이에스지수출경영연구원 · 필요 시 수출유관기관 연계',desc:areas[x.i][1],reason:CATEGORIES[x.i].name}));
 }
 
 // ═══════════ 동적 컨설턴트 의견 생성 ═══════════
 function generateDynamicComment() {
-    const score = calculateScore();
-    const gradeInfo = getGrade(score);
-    const companyName = document.getElementById('company_name').value;
-
-    const catScores = CATEGORIES.map((c, i) => ({ name: c.name, score: getCategoryScore(i) }));
-    catScores.sort((a, b) => a.score - b.score);
-
-    const weakest = catScores.slice(0, 2);
-    const strongest = catScores.slice(-2).reverse();
-
-    let opinion = `[수출전문가 종합 지도 의견]\n\n`;
-    opinion += `■ 진단 대상: ${companyName}\n`;
-    opinion += `■ 종합 점수: ${score}점 (${gradeInfo.label})\n\n`;
-
-    opinion += `1. 종합 평가\n`;
-    opinion += `  귀사의 수출 역량 종합 진단 결과, ${score}점으로 ${gradeInfo.label}에 해당합니다. `;
-
-    if (score >= 80) {
-        opinion += `전반적으로 수출 역량이 우수한 수준이며, 일부 영역의 보완을 통해 글로벌 시장에서의 경쟁력을 더욱 강화할 수 있을 것으로 판단됩니다.\n\n`;
-    } else if (score >= 65) {
-        opinion += `수출 기반은 갖추어져 있으나, 주요 취약 영역에 대한 전략적 보강이 필요한 단계입니다.\n\n`;
-    } else if (score >= 50) {
-        opinion += `수출 준비 단계로, 핵심 역량 구축을 위한 체계적인 준비가 요구됩니다.\n\n`;
-    } else {
-        opinion += `수출 역량 전반에 걸쳐 기초부터 체계적인 역량 강화가 시급한 상황입니다.\n\n`;
-    }
-
-    opinion += `2. 강점 영역\n`;
-    strongest.forEach(s => {
-        opinion += `  - ${s.name}: ${s.score}점\n`;
-    });
-
-    opinion += `\n3. 취약 영역 (우선 개선 필요)\n`;
-    weakest.forEach(w => {
-        opinion += `  - ${w.name}: ${w.score}점\n`;
-    });
-
-    opinion += `\n4. 핵심 권고사항\n`;
-    weakest.forEach((w, i) => {
-        opinion += `  ${i + 1}) ${w.name} 강화: `;
-        if (w.name.includes('경영진')) opinion += `CEO의 수출 의지 강화 및 중장기 수출 로드맵 수립, 수출 전담 예산 확보를 최우선 과제로 권고합니다.\n`;
-        else if (w.name.includes('내부직원')) opinion += `수출 전담인력 확충, 무역실무 역량 교육 및 외국어 커뮤니케이션 역량 강화 프로그램 도입을 권고합니다.\n`;
-        else if (w.name.includes('제품')) opinion += `글로벌 품질인증 확보, 현지화 전략 수립 및 생산 Capa 확대, 브랜드 포지셔닝 강화를 권고합니다.\n`;
-        else if (w.name.includes('기술')) opinion += `핵심기술 차별화, IP(지식재산권) 해외 출원 확대, R&D 투자 확충 및 기술규격 대응 역량을 강화할 것을 권고합니다.\n`;
-        else if (w.name.includes('인프라')) opinion += `수출대상국 필수 인증 취득 로드맵 수립, FTA 활용 전략 구체화 및 물류·결제 역량 고도화를 권고합니다.\n`;
-        else if (w.name.includes('마케팅')) opinion += `디지털 마케팅 채널(LinkedIn, B2B 플랫폼) 활용 강화, 영문 마케팅 자료 고도화 및 CRM 시스템 도입을 권고합니다.\n`;
-        else if (w.name.includes('시장개척')) opinion += `해외 바이어 다변화, 에이전트 네트워크 확대 및 시장정보(MI) 수집 체계를 구축할 것을 권고합니다.\n`;
-        else opinion += `해당 영역의 기초 역량부터 단계적으로 구축할 것을 권고합니다.\n`;
-    });
-
-    opinion += `\n5. 추천 정부 수출지원사업\n`;
-    recommendGovPrograms().forEach((p, i) => {
-        opinion += `  ${i + 1}) ${p.name} (${p.org}) — ${p.reason} 영역 보완\n`;
-    });
-
-    opinion += `\n6. 종합 의견\n`;
-    opinion += `  귀사의 지속적인 수출 성장을 위해, 상기 취약 영역을 중심으로 한 단기(6개월) 및 중기(1~2년) 실행 계획을 수립하고, 위 정부 수출지원사업을 적극 활용할 것을 권고드립니다.\n\n`;
-    opinion += `[본 보고서는 이에스지수출경영연구원(주)의 수출전문가 진단 알고리즘에 의해 작성되었습니다.]`;
-
-    document.getElementById('consultant_opinion').value = opinion;
+    const coverage=getCoverage(); const value=calculateScore(); const follow=getFollowUps();
+    const lines=[
+        '[수출 기초 준비도 사전진단 · 대면 상담용 응답 요약]',
+        `기업: ${fieldValue('company_name')}`,
+        `기준: ${fieldValue('company_product')||'제품·서비스 미기재'} / ${fieldValue('target_country')||'목표국 미정'}`,
+        `자가응답 준비도 참고지수: ${scoreText(value)} / 100`,
+        `준비도 ${coverage.total}문항 중 점수 응답 ${coverage.answered}, 확인 필요 ${coverage.unknown}, 해당 없음 검토 ${coverage.pendingNA}, 미응답 ${coverage.missing}`,
+        '', '1. 상담에서 우선 확인할 사항'
+    ];
+    if(!follow.length) lines.push('자가응답에서 낮은 단계·확인 대기 항목은 없습니다. 대면 미팅에서 주요 응답의 근거를 확인합니다.');
+    follow.slice(0,10).forEach(x=>lines.push(`- ${x.q.q}\n  현재 응답: ${x.answer}${x.note?' / 메모: '+x.note:''}`));
+    if(follow.length>10) lines.push(`그 외 ${follow.length-10}개 항목은 보고서의 전체 응답 내역을 확인합니다.`);
+    lines.push('', '2. 대면 미팅에서 확인할 내용',
+        '제품·서비스와 우선 목표국을 기준으로 적용 요건, 주문 이행·납기, 대금 수령 전 자금과 회수조건을 확인합니다.',
+        '확인 필요·해당 없음의 사유와 높은 단계로 응답한 항목의 근거를 확인합니다.',
+        '', '3. 상담 후 실행과제', '보완할 업무별 담당자·완료예정일·후속 확인일을 정합니다.',
+        '', '※ 자가응답을 바탕으로 자동 정리한 사전진단 요약입니다. 업종별 세부 적합성과 실무 검증은 대면 상담에서 확인합니다.');
+    document.getElementById('consultant_opinion').value=lines.join('\n');
 }
 
 // ═══════════ 수입규제 경보 (KOTRA API) ═══════════
@@ -1336,75 +2037,28 @@ function renderImportReg() {
 
 // ═══════════ 결과 표시 ═══════════
 function showResults() {
-    const score = calculateScore();
-    const gradeInfo = getGrade(score);
-
-    document.getElementById('final-score-display').innerText = score;
-    document.getElementById('final-grade-display').innerHTML = `<span class="${gradeInfo.cls}">${gradeInfo.label}</span>`;
-    document.getElementById('result-company-name').innerText = document.getElementById('company_name').value;
-
-    // 영역별 바 차트
-    const barsHtml = CATEGORIES.map((cat, i) => {
-        const catScore = getCategoryScore(i);
-        const catGrade = getGrade(catScore);
-        return `<div class="flex items-center gap-3">
-            <span class="w-44 text-sm font-bold text-gray-600 flex-shrink-0">${cat.name}</span>
-            <div class="flex-1 bg-gray-200 rounded-full h-6 relative">
-                <div class="h-6 rounded-full flex items-center justify-end pr-2" style="width:${catScore}%; background-color:${cat.color}; min-width:30px;">
-                    <span class="text-white text-xs font-bold">${catScore}점</span>
-                </div>
-            </div>
-            <span class="text-xs font-bold w-8 ${catGrade.cls}">${catGrade.grade}</span>
-        </div>`;
+    const value=calculateScore(), grade=getGrade(value), coverage=getCoverage();
+    document.getElementById('final-score-display').textContent=scoreText(value);
+    document.getElementById('final-grade-display').textContent=coverage.answered===coverage.total?grade.label:'확인 대기 포함 · 잠정 참고지수';
+    document.getElementById('result-company-name').textContent=fieldValue('company_name');
+    document.getElementById('coverage-summary').textContent=`준비도 ${coverage.total}문항 중 점수 응답 ${coverage.answered} · 확인 필요 ${coverage.unknown} · 해당 없음 검토 ${coverage.pendingNA} · 미응답 ${coverage.missing}`;
+    document.getElementById('section-bars').innerHTML=CATEGORIES.map((category,i)=>{
+        const score=getCategoryScore(i), c=getCoverage(i);
+        return `<div class="result-area"><div><b>${escapeReportText(category.name)}</b><small>점수 응답 ${c.answered}/${c.total}${c.unknown+c.pendingNA?' · 확인 대기 '+(c.unknown+c.pendingNA):''}</small></div><div class="result-track"><div style="width:${score??0}%;background:${category.color}"></div></div><strong>${scoreText(score)}</strong></div>`;
     }).join('');
-    document.getElementById('section-bars').innerHTML = barsHtml;
-
-    // 요약 통계 타일 (종합점수 / 등급 / 강점 / 취약)
-    const catRank = CATEGORIES.map((c, i) => ({ name: c.name, score: getCategoryScore(i) })).sort((a, b) => b.score - a.score);
-    const best = catRank[0], worst = catRank[catRank.length - 1];
-    document.getElementById('stat-tiles').innerHTML = [
-        { l: '종합 점수', v: score + '점', c: '#00234a' },
-        { l: '종합 등급', v: gradeInfo.grade + '등급', c: '#1d4ed8' },
-        { l: '최고 강점', v: best.name, s: best.score + '점', c: '#059669' },
-        { l: '우선 보완', v: worst.name, s: worst.score + '점', c: '#dc2626' }
-    ].map(t => `<div class="p-4 rounded-2xl border bg-gray-50 text-center">
-            <p class="text-xs font-bold text-gray-400 mb-1">${t.l}</p>
-            <p class="font-black leading-tight" style="color:${t.c}; font-size:${t.v.length > 6 ? '0.95rem' : '1.4rem'}">${t.v}</p>
-            ${t.s ? `<p class="text-xs font-bold text-gray-500 mt-1">${t.s}</p>` : ''}
-        </div>`).join('');
-
-    // 맞춤 정부지원사업 추천
-    const programs = recommendGovPrograms();
-    const recoCards = programs.map(p => `<div class="p-4 rounded-2xl border-l-4 border-navy bg-blue-50">
-            <div class="flex justify-between items-start gap-2">
-                <p class="font-black text-navy text-sm">${p.name}</p>
-                <span class="text-[10px] bg-white text-navy border border-navy px-2 py-0.5 rounded-full font-bold whitespace-nowrap">${p.reason} 보완</span>
-            </div>
-            <p class="text-xs text-gray-500 font-bold mt-1">🏛 ${p.org}</p>
-            <p class="text-xs text-gray-600 mt-1 leading-relaxed">${p.desc}</p>
-        </div>`).join('');
-    document.getElementById('gov-reco').innerHTML = `
-        <h3 class="text-xl font-black text-navy mb-1 flex items-center gap-2">🏛 맞춤 정부 수출지원사업 추천</h3>
-        <p class="text-xs text-gray-400 mb-4">진단 결과 취약 영역과 수출 경험을 반영해 우선 활용을 권장하는 사업입니다. (실제 공고·조건은 매년 변동되므로 신청 전 확인 필요)</p>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">${recoCards}</div>`;
-
-    // 수입규제 경보 (KOTRA API 연동)
-    renderImportReg();
-
-    // 레이더 차트
-    drawRadarChart();
-
-    // 인쇄 준비
-    preparePrint(score, gradeInfo);
-
-    // 고객 모드: 결과를 컨설턴트(Google Sheet)에 자동 제출
-    if (IS_CLIENT_MODE && !autoSubmitted) {
-        autoSubmitted = true;
-        submitToConsultant();
-    }
+    const follow=getFollowUps();
+    document.getElementById('stat-tiles').innerHTML=[['준비도 문항',coverage.total],['점수 응답',coverage.answered],['확인·적용 검토',coverage.unknown+coverage.pendingNA],['상담 확인 항목',follow.length]]
+        .map(([label,count])=>`<div class="summary-tile"><small>${label}</small><strong>${count}<span>개</span></strong></div>`).join('');
+    renderFollowUps();
+    document.getElementById('gov-reco').innerHTML=`<h3 class="text-xl font-black text-navy mb-3">상담·지원 연계 분야</h3><div class="support-grid">${recommendGovPrograms().map(p=>`<div class="support-card"><b>${escapeReportText(p.name)}</b><p>${escapeReportText(p.desc)}</p></div>`).join('')}</div><p class="text-xs text-gray-500 mt-3">구체적인 지원사업과 신청 가능 여부는 대면 상담에서 확인합니다.</p>`;
+    // Country/product-specific regulations are verified during the meeting.
+    document.getElementById('import-reg').innerHTML='';
+    drawRadarChart(); preparePrint(value,grade);
+    if(IS_CLIENT_MODE && !autoSubmitted){autoSubmitted=true;submitToConsultant();}
 }
 
 function drawRadarChart() {
+    if (typeof Chart === 'undefined') return;
     const ctx = document.getElementById('radarChart').getContext('2d');
     if (window.myRadar) window.myRadar.destroy();
     window.myRadar = new Chart(ctx, {
@@ -1412,7 +2066,7 @@ function drawRadarChart() {
         data: {
             labels: CATEGORIES.map(c => c.name.replace('(', '\n(').substring(0, 12)),
             datasets: [{
-                label: '역량 점수',
+                label: '자가응답 준비도 참고지수',
                 data: CATEGORIES.map((c, i) => getCategoryScore(i)),
                 backgroundColor: 'rgba(0, 35, 74, 0.15)',
                 borderColor: '#00234a',
@@ -1438,134 +2092,39 @@ function drawRadarChart() {
 
 // ═══════════ 인쇄 준비 ═══════════
 function preparePrint(score, gradeInfo) {
-    const setAll = (cls, val) => document.querySelectorAll(cls).forEach(e => e.innerText = val);
-    setAll('.print-company', document.getElementById('company_name').value);
-    setAll('.print-industry', document.getElementById('company_industry').value || '-');
-    setAll('.print-product', document.getElementById('company_product').value || '-');
-    setAll('.print-category', (INDUSTRY_PRESETS[document.getElementById('company_category').value] || {}).name || '-');
-    setAll('.print-hscode', document.getElementById('company_hscode').value ? '(HS ' + document.getElementById('company_hscode').value + ')' : '');
-    setAll('.print-revenue', document.getElementById('company_revenue').value || '-');
-    setAll('.print-export-exp', document.getElementById('company_export_exp').value || '-');
-    setAll('.print-overseas', document.getElementById('company_overseas').value || '-');
-    setAll('.print-consultant-name', REPORT_CONSULTANT.name);
-    setAll('.print-consultant-position', REPORT_CONSULTANT.position);
-    setAll('.print-consultant-organization', REPORT_CONSULTANT.organization);
-    setAll('.print-date', document.getElementById('diag_date').value || '-');
-    setAll('.print-hr-total', (document.getElementById('hr_total').value || '-') + '명');
-    setAll('.print-hr-export', (document.getElementById('hr_export').value || '-') + '명');
-    setAll('.print-hr-rd', (document.getElementById('hr_rd').value || '-') + '명');
-    setAll('.print-hr-sales', (document.getElementById('hr_sales').value || '-') + '명');
-    setAll('.print-hr-marketing', (document.getElementById('hr_marketing').value || '-') + '명');
-    setAll('.print-hr-production', (document.getElementById('hr_production').value || '-') + '명');
-    setAll('.print-hr-purchase', (document.getElementById('hr_purchase').value || '-') + '명');
-
-    document.getElementById('report-score').innerText = score;
-    document.getElementById('report-grade').innerHTML = `<span class="${gradeInfo.cls}">${gradeInfo.label}</span>`;
-    document.getElementById('print-opinion').innerText = document.getElementById('consultant_opinion').value;
-
-    // 영역별 요약
-    let summaryHtml = CATEGORIES.map((cat, i) => {
-        const catScore = getCategoryScore(i);
-        const g = getGrade(catScore);
-        return `<div class="flex justify-between items-center p-3 border rounded-lg">
-            <span class="font-bold text-sm">${cat.name}</span>
-            <span class="font-black text-sm ${g.cls}">${catScore}점 (${g.grade}등급) — 가중치 ${cat.weight}%</span>
-        </div>`;
+    const setAll=(selector,value)=>document.querySelectorAll(selector).forEach(e=>e.textContent=value);
+    const map={company:'company_name',industry:'company_industry',product:'company_product',revenue:'company_revenue','export-exp':'company_export_exp',overseas:'company_overseas',date:'diag_date'};
+    Object.entries(map).forEach(([name,id])=>setAll('.print-'+name,fieldValue(id)||'—'));
+    setAll('.print-category',INDUSTRY_PRESETS[fieldValue('company_category')]?.name||'—');
+    setAll('.print-hscode',fieldValue('company_hscode')?'(HS '+fieldValue('company_hscode')+')':'');
+    ['total','export','rd','sales','marketing','production','purchase'].forEach(name=>setAll('.print-hr-'+name,fieldValue('hr_'+name)?fieldValue('hr_'+name)+'명':'—'));
+    setAll('.print-consultant-name',REPORT_CONSULTANT.name);setAll('.print-consultant-position',REPORT_CONSULTANT.position);setAll('.print-consultant-organization',REPORT_CONSULTANT.organization);
+    setAll('.print-target',fieldValue('target_country')||'미정');setAll('.print-year',(fieldValue('diag_date')||localDate()).slice(0,4));
+    document.getElementById('report-score').textContent=scoreText(score);
+    const coverage=getCoverage();
+    document.getElementById('report-grade').textContent=coverage.answered===coverage.total?gradeInfo.label:'확인 대기 포함 · 잠정 참고지수';
+    document.getElementById('print-coverage').textContent=`준비도 ${coverage.total}문항 · 점수 응답 ${coverage.answered} · 확인 필요 ${coverage.unknown} · 해당 없음 검토 ${coverage.pendingNA} · 미응답 ${coverage.missing}`;
+    document.getElementById('print-opinion').textContent=fieldValue('consultant_opinion');
+    document.getElementById('print-section-summary').innerHTML=CATEGORIES.map((cat,i)=>{
+        const c=getCoverage(i);return `<div class="print-area-summary"><b>${escapeReportText(cat.name)}</b><span>${scoreText(getCategoryScore(i))}점 · 응답 ${c.answered}/${c.total}</span></div>`;
     }).join('');
-    document.getElementById('print-section-summary').innerHTML = summaryHtml;
-
-    // 상세 내역: 7개 영역을 각각 별도 인쇄 페이지로 구성
-    let detailHtml = '';
-    CATEGORIES.forEach((cat, ci) => {
-        const rows = questions.map((q, qi) => {
-            if (q.cat !== ci) return '';
-            const score = scores[qi] || 0;
-            const answer = score > 0 ? q.opt[score - 1] : '미응답';
-            return '<tr><td class="question-number">' + (qi + 1) + '</td><td>' + escapeReportText(q.q) + '</td><td class="question-answer">' + escapeReportText(answer) + '</td><td class="question-score">' + score + '점</td></tr>';
-        }).join('');
-        detailHtml += '<section class="print-page report-detail-page">' + REPORT_BRAND_HEADER + '<h2>4.' + (ci + 1) + ' ' + escapeReportText(cat.name) + '</h2><div class="report-score-card"><div><b>영역별 정밀 분석</b><br><small>가중치 ' + cat.weight + '% · 문항별 응답 및 점수</small></div><strong>' + getCategoryScore(ci) + '<small> / 100점</small></strong></div><table class="report-question-table"><thead><tr><th>No.</th><th>진단 문항</th><th>선택 응답</th><th>점수</th></tr></thead><tbody>' + rows + '</tbody></table></section>';
-    });
-    document.getElementById('print-details').innerHTML = detailHtml;
-
-    // 수출 인프라 체크리스트 렌더링
-    const statusLabel = { '있음': '✅ 있음', '없음': '❌ 없음', '진행중': '🔄 진행중', '': '—' };
-    const statusColor = { '있음': 'color:#059669;font-weight:700', '없음': 'color:#dc2626;font-weight:700', '진행중': 'color:#d97706;font-weight:700', '': 'color:#9ca3af' };
-    const hasCount = infraItems.filter(it => it.status === '있음').length;
-    const noCount = infraItems.filter(it => it.status === '없음').length;
-    const progressCount = infraItems.filter(it => it.status === '진행중').length;
-    const emptyCount = infraItems.filter(it => !it.status).length;
-    let infraHtml = `<div class="mb-4 p-3 rounded-lg" style="background:#f0f7ff; border:1px solid #bfdbfe;">
-        <span class="font-bold text-sm">총 ${infraItems.length}개 항목 &nbsp;|&nbsp; ✅ 있음 ${hasCount} &nbsp;|&nbsp; ❌ 없음 ${noCount} &nbsp;|&nbsp; 🔄 진행중 ${progressCount}${emptyCount > 0 ? ` &nbsp;|&nbsp; 미입력 ${emptyCount}` : ''}</span>
-    </div>`;
-    infraHtml += `<table style="width:100%; border-collapse:collapse; font-size:12px;">
-        <thead><tr style="background:#00234a; color:white;">
-            <th style="padding:8px; text-align:center; width:40px;">No.</th>
-            <th style="padding:8px; text-align:left;">구분</th>
-            <th style="padding:8px; text-align:center; width:80px;">상태</th>
-            <th style="padding:8px; text-align:left;">비고</th>
-        </tr></thead><tbody>`;
-    infraItems.forEach((item, idx) => {
-        const bg = idx % 2 === 0 ? '#ffffff' : '#f9fafb';
-        infraHtml += `<tr style="background:${bg}; border-bottom:1px solid #e5e7eb;">
-            <td style="padding:6px 8px; text-align:center;">${idx + 1}</td>
-            <td style="padding:6px 8px;">${item.name}</td>
-            <td style="padding:6px 8px; text-align:center; ${statusColor[item.status] || ''}">${statusLabel[item.status] || '—'}</td>
-            <td style="padding:6px 8px; color:#6b7280;">${item.note || ''}</td>
-        </tr>`;
-    });
-    infraHtml += `</tbody></table>`;
-    document.getElementById('print-infra-checklist').innerHTML = infraHtml;
-
-    // 정부지원사업 추천 (인쇄용)
-    const govHtml = recommendGovPrograms().map((p, i) => `
-        <div style="border:1px solid #e5e7eb; border-left:4px solid #00234a; border-radius:8px; padding:12px 14px; background:#f8fafc;">
-            <div style="display:flex; justify-content:space-between; align-items:baseline;">
-                <span style="font-weight:800; color:#00234a; font-size:14px;">${i + 1}. ${p.name}</span>
-                <span style="font-size:11px; color:#00234a; font-weight:700;">[${p.reason} 보완]</span>
-            </div>
-            <p style="font-size:12px; color:#6b7280; font-weight:700; margin-top:4px;">🏛 ${p.org}</p>
-            <p style="font-size:12px; color:#374151; margin-top:2px;">${p.desc}</p>
-        </div>`).join('');
-    document.getElementById('print-gov-reco').innerHTML = govHtml;
+    const profile=basicProfile();
+    const profileRows=[['우선 목표국',profile.targetCountry||'미정'],['목표 고객·판매방식',profile.targetCustomer],['사업모델',profile.businessModel],['수출업무 담당 형태',profile.exportRole],['품질관리 담당 형태',profile.qualityRole],['컨설팅 이용',profile.consulting],['바우처 활용',profile.voucher],['국내 브랜드 인지도',profile.domesticBrand],['매출 기준 연도 / 수출 범위',[profile.revenueYear,profile.exportScope].filter(Boolean).join(' / ')]];
+    document.getElementById('print-basic-profile').innerHTML='<table><tbody>'+profileRows.map(([label,value])=>`<tr><td>${escapeReportText(label)}</td><td>${escapeReportText(value||'미기재')}</td></tr>`).join('')+'</tbody></table>';
+    document.getElementById('print-details').innerHTML=CATEGORIES.map((cat,ci)=>{
+        const c=getCoverage(ci); const rows=questions.map((q,i)=>q.cat!==ci?'':`<tr><td class="question-number">${i+1}</td><td><small class="question-kind">${isContext(q)?'현황 확인':'기초 준비도'}</small>${escapeReportText(q.q)}</td><td class="question-answer">${escapeReportText(getAnswer(i))}${answerNotes[i]?'<small class="answer-memo">메모: '+escapeReportText(answerNotes[i])+'</small>':''}</td><td class="question-score">${isContext(q)?'현황':getItemPoints(i)===null?'검토':getItemPoints(i)+'점'}</td></tr>`).join('');
+        return `<section class="print-page report-detail-page">${REPORT_BRAND_HEADER}<h2>4.${ci+1} ${escapeReportText(cat.name)}</h2><div class="report-score-card"><div><b>기초 준비도 · 응답 내역</b><br><small>점수 응답 ${c.answered}/${c.total} · 확인 대기 ${c.unknown+c.pendingNA} · 영역 가중치 ${cat.weight}%</small></div><strong>${scoreText(getCategoryScore(ci))}<small> / 100</small></strong></div><table class="report-question-table"><colgroup><col style="width:12mm"><col><col style="width:51mm"><col style="width:17mm"></colgroup><thead><tr><th>번호</th><th>질문</th><th>응답</th><th>구분</th></tr></thead><tbody>${rows}</tbody></table></section>`;
+    }).join('');
+    const counts=['있음','없음','진행중','확인 필요','해당 없음 검토'].map(status=>`${status} ${infraItems.filter(x=>x.status===status).length}`).join(' · ');
+    document.getElementById('print-infra-checklist').innerHTML=`<div class="infra-print-count">총 ${infraItems.length}개 · ${counts}</div><p class="print-note">인증 목록은 현황 확인용입니다. 실제 필요 여부는 제품·목표국·판매방식에 따라 대면 상담에서 확인합니다.</p><table class="infra-print-table"><colgroup><col style="width:11mm"><col><col style="width:27mm"><col style="width:57mm"></colgroup><thead><tr><th>번호</th><th>항목</th><th>상태</th><th>비고</th></tr></thead><tbody>${infraItems.map((item,i)=>`<tr><td>${i+1}</td><td>${escapeReportText(item.name)}</td><td>${escapeReportText(item.status||'미입력')}</td><td>${escapeReportText(item.note||'')}</td></tr>`).join('')}</tbody></table>`;
+    document.getElementById('print-followups').innerHTML=followUpHTML();
+    document.getElementById('print-gov-reco').innerHTML=recommendGovPrograms().map(p=>`<div><b>${escapeReportText(p.name)}</b><p>${escapeReportText(p.desc)}</p></div>`).join('');
 }
 
 // ═══════════ 데이터 저장/초기화 ═══════════
 function downloadJSON() {
-    const data = {
-        version: "v4.0",
-        date: document.getElementById('diag_date').value,
-        company: {
-            name: document.getElementById('company_name').value,
-            industry: document.getElementById('company_industry').value,
-            product: document.getElementById('company_product').value,
-            hsCode: document.getElementById('company_hscode').value,
-            productCategory: (INDUSTRY_PRESETS[document.getElementById('company_category').value] || {}).name || '',
-            revenue: document.getElementById('company_revenue').value,
-            exportExperience: document.getElementById('company_export_exp').value,
-            overseas: document.getElementById('company_overseas').value,
-            hr: {
-                total: document.getElementById('hr_total').value,
-                export: document.getElementById('hr_export').value,
-                rd: document.getElementById('hr_rd').value,
-                sales: document.getElementById('hr_sales').value,
-                marketing: document.getElementById('hr_marketing').value,
-                production: document.getElementById('hr_production').value,
-                purchase: document.getElementById('hr_purchase').value
-            }
-        },
-        manager: { name: document.getElementById('manager_name').value, position: document.getElementById('manager_pos').value, email: document.getElementById('manager_email').value, phone: document.getElementById('manager_phone').value },
-        source: IS_CLIENT_MODE ? '고객 자가진단' : '컨설턴트 진단',
-        totalScore: calculateScore(),
-        grade: getGrade(calculateScore()).label,
-        categoryScores: CATEGORIES.map((c, i) => ({ name: c.name, score: getCategoryScore(i), grade: getGrade(getCategoryScore(i)).grade })),
-        responses: questions.map((q, i) => ({ category: CATEGORIES[q.cat].name, question: q.q, score: scores[i], answer: scores[i] > 0 ? q.opt[scores[i] - 1] : '미응답' })),
-        consultantOpinion: document.getElementById('consultant_opinion')?.value || '',
-        infraChecklist: infraItems.map(it => ({ name: it.name, status: it.status || '미입력', note: it.note || '' })),
-        govPrograms: recommendGovPrograms().map(p => ({ name: p.name, org: p.org, reason: p.reason }))
-    };
-    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a'); a.href = url; a.download = `수출역량진단_${data.company.name}_${data.date}.json`; a.click();
+    const data=buildExportData(),url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+    const link=document.createElement('a');link.href=url;link.download=`수출기초준비도_${data.company.name}_${data.date}.json`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 
 function resetAll() {
@@ -1594,93 +2153,149 @@ function finishDiag() {
 const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx8ZYebg58H9HKKfboVDVMtfiky-JpfEf9jRriYfckdG93GrolN2LesOuCKFePvNG35/exec';
 
 function submitToConsultant() {
-    const companyName = document.getElementById('company_name').value;
-    if (!companyName) { alert('기업명이 입력되지 않았습니다.'); return; }
-
-    const btn = document.getElementById('btn-submit');
-    const statusEl = document.getElementById('submit-status');
-
-    if (!GOOGLE_SCRIPT_URL || GOOGLE_SCRIPT_URL.includes('YOUR_GOOGLE')) {
-        alert('⚠️ Google Apps Script URL이 설정되지 않았습니다.\n관리자에게 문의하세요.');
-        return;
-    }
-
-    btn.disabled = true;
-    btn.innerText = '⏳ 전송 중...';
-    btn.classList.remove('animate-pulse');
-    statusEl.classList.add('hidden');
-
-    const totalScore = calculateScore();
-    const gradeInfo = getGrade(totalScore);
-
-    // 전송 데이터 구성
-    const payload = {
-        timestamp: new Date().toISOString(),
-        date: document.getElementById('diag_date').value,
-        companyName: companyName,
-        industry: document.getElementById('company_industry').value || '',
-        product: document.getElementById('company_product').value || '',
-        hsCode: document.getElementById('company_hscode').value || '',
-        productCategory: (INDUSTRY_PRESETS[document.getElementById('company_category').value] || {}).name || '',
-        revenue: document.getElementById('company_revenue').value || '',
-        exportExp: document.getElementById('company_export_exp').value || '',
-        overseas: document.getElementById('company_overseas').value || '',
-        hrTotal: document.getElementById('hr_total').value || '',
-        hrExport: document.getElementById('hr_export').value || '',
-        hrRd: document.getElementById('hr_rd').value || '',
-        hrSales: document.getElementById('hr_sales').value || '',
-        hrMarketing: document.getElementById('hr_marketing').value || '',
-        hrProduction: document.getElementById('hr_production').value || '',
-        hrPurchase: document.getElementById('hr_purchase').value || '',
-        managerName: document.getElementById('manager_name').value || '',
-        managerPos: document.getElementById('manager_pos').value || '',
-        managerEmail: document.getElementById('manager_email').value || '',
-        managerPhone: document.getElementById('manager_phone').value || '',
-        source: IS_CLIENT_MODE ? '고객 자가진단' : '컨설턴트 진단',
-        totalScore: totalScore,
-        grade: gradeInfo.grade,
-        gradeLabel: gradeInfo.label,
-        cat0: getCategoryScore(0), cat1: getCategoryScore(1), cat2: getCategoryScore(2),
-        cat3: getCategoryScore(3), cat4: getCategoryScore(4), cat5: getCategoryScore(5), cat6: getCategoryScore(6),
-        catScores: CATEGORIES.map((c, i) => `${c.name}:${getCategoryScore(i)}`).join(' | '),
-        infraSummary: `있음:${infraItems.filter(x=>x.status==='있음').length} 없음:${infraItems.filter(x=>x.status==='없음').length} 진행중:${infraItems.filter(x=>x.status==='진행중').length}`,
-        govPrograms: recommendGovPrograms().map(p => `${p.name}(${p.org})`).join(' | '),
-        consultantOpinion: document.getElementById('consultant_opinion')?.value || '',
-        // 전체 상세 데이터 (JSON 문자열)
-        fullData: JSON.stringify({
-            categoryScores: CATEGORIES.map((c, i) => ({ name: c.name, score: getCategoryScore(i), grade: getGrade(getCategoryScore(i)).grade })),
-            responses: questions.map((q, i) => ({ cat: CATEGORIES[q.cat].name, q: q.q, score: scores[i], answer: scores[i] > 0 ? q.opt[scores[i]-1] : '미응답' })),
-            infraChecklist: infraItems
-        })
+    if(submitInFlight) return;
+    if(!fieldValue('company_name')){alert('기업명을 입력해 주세요.');return;}
+    const data=buildExportData(), grade=getGrade(data.totalScore), button=document.getElementById('btn-submit'), status=document.getElementById('submit-status');
+    const payload={
+        timestamp:new Date().toISOString(),date:data.date,companyName:data.company.name,industry:data.company.industry,product:data.company.product,hsCode:data.company.hsCode,productCategory:data.company.productCategory,
+        revenue:data.company.revenue,exportExp:data.company.exportExperience,overseas:data.company.overseas,
+        hrTotal:data.company.hr.total,hrExport:data.company.hr.export,hrRd:data.company.hr.rd,hrSales:data.company.hr.sales,hrMarketing:data.company.hr.marketing,hrProduction:data.company.hr.production,hrPurchase:data.company.hr.purchase,
+        managerName:data.manager.name,managerPos:data.manager.position,managerEmail:data.manager.email,managerPhone:data.manager.phone,source:data.source,
+        totalScore:data.totalScore,grade:grade.grade,gradeLabel:grade.label,
+        cat0:getCategoryScore(0),cat1:getCategoryScore(1),cat2:getCategoryScore(2),cat3:getCategoryScore(3),cat4:getCategoryScore(4),cat5:getCategoryScore(5),cat6:getCategoryScore(6),
+        catScores:CATEGORIES.map((cat,i)=>`${cat.name}:${scoreText(getCategoryScore(i))}`).join(' | '),
+        infraSummary:['있음','없음','진행중','확인 필요','해당 없음 검토'].map(s=>`${s}:${infraItems.filter(x=>x.status===s).length}`).join(' '),
+        govPrograms:data.supportAreas.map(p=>p.name).join(' | '),consultantOpinion:data.consultantOpinion,
+        fullData:JSON.stringify({...data,responses:data.responses.map(r=>({...r,cat:r.category,q:r.question}))})
     };
-
-    fetch(GOOGLE_SCRIPT_URL, {
-        method: 'POST',
-        mode: 'no-cors',
-        headers: { 'Content-Type': 'text/plain' },
-        body: JSON.stringify(payload)
-    })
-    .then(() => {
-        btn.innerText = '✅ 제출 완료!';
-        btn.classList.add('bg-green-500');
-        btn.classList.remove('from-orange-500', 'to-red-500');
-        statusEl.innerText = '✅ 진단 결과가 ESG수출경영연구원에 성공적으로 전송되었습니다.';
-        statusEl.classList.remove('hidden', 'text-red-500');
-        statusEl.classList.add('text-green-600');
-        setTimeout(() => { btn.disabled = false; btn.innerText = '📤 재전송'; }, 5000);
-    })
-    .catch(err => {
-        btn.disabled = false;
-        btn.innerText = '📤 컨설턴트에게 제출';
-        btn.classList.add('animate-pulse');
-        statusEl.innerText = '❌ 전송 실패. 인터넷 연결을 확인 후 다시 시도해 주세요.';
-        statusEl.classList.remove('hidden', 'text-green-600');
-        statusEl.classList.add('text-red-500');
-    });
+    submitInFlight=true;button.disabled=true;button.textContent='전송 중…';button.classList.remove('animate-pulse');status.textContent='연구원으로 전송을 요청하고 있습니다.';status.classList.remove('hidden');
+    fetch(GOOGLE_SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(payload)})
+      .then(()=>{status.textContent='전송 요청을 완료했습니다. 접수 여부는 연구원에서 확인합니다. PDF를 저장해 두세요.';button.textContent='필요 시 재전송';})
+      .catch(()=>{autoSubmitted=false;status.textContent='전송 요청을 완료하지 못했습니다. PDF를 저장한 뒤 다시 전송해 주세요.';button.textContent='다시 전송';button.classList.remove('hidden','consultant-only');})
+      .finally(()=>{submitInFlight=false;button.disabled=false;});
 }
 
+
+function escapeAttr(value) {
+    return escapeReportText(value).replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function fieldValue(id) {
+    return (document.getElementById(id)?.value || '').trim();
+}
+
+function scoreText(value) {
+    return value === null ? '—' : String(value);
+}
+
+function isContext(q) {
+    return q.type === '현황';
+}
+
+function getAnswer(i) {
+    if (scores[i] === -1) return '확인 필요';
+    if (scores[i] === -2) return '해당 없음 검토';
+    return scores[i] > 0 ? questions[i].opt[scores[i] - 1] : '미응답';
+}
+
+function getItemPoints(i) {
+    if (isContext(questions[i]) || !(scores[i] > 0)) return null;
+    return Math.round((scores[i] - 1) / (questions[i].opt.length - 1) * 100);
+}
+
+function getCoverage(catIndex) {
+    const ids = questions.map((q, i) => ({q, i})).filter(x => !isContext(x.q) && (catIndex === undefined || x.q.cat === catIndex));
+    const answered = ids.filter(x => scores[x.i] > 0).length;
+    const unknown = ids.filter(x => scores[x.i] === -1).length;
+    const pendingNA = ids.filter(x => scores[x.i] === -2).length;
+    return {total:ids.length, answered, unknown, pendingNA, missing:ids.length-answered-unknown-pendingNA};
+}
+
+function basicProfile() {
+    return {
+        targetCountry:fieldValue('target_country'), targetCustomer:fieldValue('target_customer'),
+        businessModel:fieldValue('business_model'), consulting:fieldValue('consulting_history'),
+        voucher:fieldValue('voucher_history'), exportRole:fieldValue('export_role'),
+        qualityRole:fieldValue('quality_role'), domesticBrand:fieldValue('domestic_brand'),
+        revenueYear:fieldValue('revenue_year'), exportScope:fieldValue('export_scope')
+    };
+}
+
+function collectResponses() {
+    return questions.map((q, i) => ({
+        id:q.id, originalNumber:q.id, category:CATEGORIES[q.cat].name,
+        question:q.q, kind:q.type, choice:scores[i] > 0 ? scores[i] : null,
+        status:scores[i] === -1 ? '확인 필요' : scores[i] === -2 ? '해당 없음 검토' : scores[i] > 0 ? '응답' : '미응답',
+        score:getItemPoints(i), answer:getAnswer(i), note:answerNotes[i] || ''
+    }));
+}
+
+function validQuestionBank(bank) {
+    return Array.isArray(bank) && bank.length > 0 && new Set(bank.map(q => q.id)).size === bank.length && bank.every(q =>
+        typeof q.id === 'string' && Number.isInteger(q.cat) && q.cat >= 0 && q.cat < CATEGORIES.length &&
+        ['준비도','현황'].includes(q.type) && typeof q.q === 'string' && q.q.trim() &&
+        Array.isArray(q.opt) && q.opt.length === 5 && q.opt.every(o => typeof o === 'string' && o.trim()));
+}
+
+function selectAnswer(value) {
+    scores[currentQ]=value; showQuestion();
+    if(value===-2) document.getElementById('answer-note').focus();
+}
+
+function updateAnswerNote(value) {
+    answerNotes[currentQ]=value; updateAnswerNavigation();
+}
+
+function updateAnswerNavigation() {
+    if(scores[currentQ] && (scores[currentQ]!==-2 || (answerNotes[currentQ]||'').trim())) enableNextBtn();
+    else disableNextBtn();
+}
+
+function getFollowUps() {
+    const critical=new Set(['추가-03','24','33','38']);
+    return questions.map((q,i)=>({q,i,answer:getAnswer(i),note:answerNotes[i]||'',priority:critical.has(q.id)?0:scores[i]<0?1:2}))
+        .filter(x=>scores[x.i]<0 || (!isContext(x.q) && scores[x.i]<=2))
+        .sort((a,b)=>a.priority-b.priority || a.i-b.i);
+}
+
+function followUpHTML(limit) {
+    const follow=getFollowUps();
+    if(!follow.length) return '<p>자가응답의 주요 근거와 실제 적용 요건을 대면 미팅에서 확인합니다.</p>';
+    return `<ol class="followup-list">${follow.slice(0,limit||follow.length).map(x=>`<li><span class="followup-tag">${x.priority===0?'우선 확인':scores[x.i]===-2?'적용 여부 검토':scores[x.i]===-1?'확인 필요':'준비 보완'}</span><b>${escapeReportText(x.q.q)}</b><p>${escapeReportText(x.answer)}${x.note?' · '+escapeReportText(x.note):''}</p></li>`).join('')}</ol>`;
+}
+
+function renderFollowUps() {
+    const follow=getFollowUps();
+    document.getElementById('followup-summary').innerHTML=`<h3 class="text-xl font-black text-navy mb-2">대면 상담에서 확인할 사항</h3><p class="text-sm text-gray-500 mb-4">자금·필수요건·납기·대금 회수와 확인 대기 응답부터 살펴봅니다. 총 ${follow.length}개 항목</p>${followUpHTML(6)}${follow.length>6?'<p class="text-xs mt-3">전체 항목은 PDF 보고서에 수록됩니다.</p>':''}`;
+}
+
+function buildExportData() {
+    return {
+        version:'7.0-basic',date:fieldValue('diag_date'),
+        company:{name:fieldValue('company_name'),industry:fieldValue('company_industry'),product:fieldValue('company_product'),hsCode:fieldValue('company_hscode'),productCategory:INDUSTRY_PRESETS[fieldValue('company_category')]?.name||'',revenue:fieldValue('company_revenue'),exportExperience:fieldValue('company_export_exp'),overseas:fieldValue('company_overseas'),profile:basicProfile(),hr:Object.fromEntries(['total','export','rd','sales','marketing','production','purchase'].map(k=>[k,fieldValue('hr_'+k)]))},
+        manager:{name:fieldValue('manager_name'),position:fieldValue('manager_pos'),email:fieldValue('manager_email'),phone:fieldValue('manager_phone')},
+        consultant:REPORT_CONSULTANT,source:IS_CLIENT_MODE?'고객 자가진단':'컨설턴트 진단',
+        totalScore:calculateScore(),grade:getGrade(calculateScore()).label,coverage:getCoverage(),
+        scoreMethod:'준비도 문항만 0·25·50·75·100 환산, 응답한 문항과 영역에 기존 영역 가중치 적용. 미확인·해당 없음 검토·현황 문항 제외. 자가응답 참고지수.',
+        categoryScores:CATEGORIES.map((cat,i)=>({name:cat.name,score:getCategoryScore(i),weight:cat.weight,coverage:getCoverage(i)})),
+        responses:collectResponses(),consultantOpinion:fieldValue('consultant_opinion'),infraChecklist:infraItems,
+        followUps:getFollowUps().map(x=>({id:x.q.id,question:x.q.q,answer:x.answer,note:x.note,priority:x.priority})),supportAreas:recommendGovPrograms()
+    };
+}
+
+function localDate() {
+    const now=new Date(); return `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+}
+
+// Update counts for custom versioned question banks and explain legacy links without overwriting them.
+document.querySelector('button[onclick="startDiag()"]').textContent = '수출 기초 준비도 진단 시작 · 7개 영역 · '+questions.length+'문항';
+if (SHARED_CFG && SHARED_CFG.v !== 7) {
+ const notice=document.getElementById('config-notice'); notice.textContent='문항이 개정되어 최신 기초 준비도 문항을 적용했습니다. 링크의 제품·체크리스트 정보는 유지합니다.'; notice.classList.remove('hidden');
+}
+// Associate existing form labels with their controls.
+document.querySelectorAll('#step-1 input[id],#step-1 select[id]').forEach(input=>{const label=input.parentElement.querySelector('label');if(label&&!label.htmlFor)label.htmlFor=input.id;});
 // 초기 날짜 세팅
-document.getElementById('diag_date').value = new Date().toISOString().split('T')[0];
+document.getElementById('diag_date').value = localDate();
 </script>
 
 </body>
