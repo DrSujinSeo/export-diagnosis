@@ -1677,9 +1677,10 @@ let infraItems=[];
 let infraDrafts=new Map();
 let commonInfraDraft=[];
 let activeInfraCategory='';
+let infraViewSignature='';
 function blankInfra(item) {return {...item,status:'',note:''};}
 function loadInfraItems() {
-    infraDrafts=new Map();commonInfraDraft=COMMON_INFRA.map(name=>blankInfra({name}));
+    infraDrafts=new Map();commonInfraDraft=COMMON_INFRA.map(name=>blankInfra({name}));infraViewSignature='';
     activeInfraCategory='';applyIndustryPreset('');
 }
 function saveInfraItems() { /* 진단 간 고객 답변 혼입 방지: 전역 localStorage에 저장하지 않음 */ }
@@ -1708,6 +1709,10 @@ function applyIndustryPreset(key) {
     }
     const markets=selectedMarkets();
     const country=fieldValue('target_country');
+    const signature=JSON.stringify([key,markets,country]);
+    // input/change/blur가 이어져도 같은 표를 다시 만들어 현재 입력 포커스를 없애지 않습니다.
+    if(signature===infraViewSignature){renderIndustryInfo(key,markets,country);return;}
+    infraViewSignature=signature;
     infraItems=infraDrafts.get(key).filter(x=>!x.markets?.length||(!country)||x.markets.some(m=>markets.includes(m)));
     renderInfraTable();renderIndustryInfo(key,markets,country);
 }
@@ -1740,7 +1745,7 @@ function renderInfraTable() {
 function updateInfra(i,field,value) {infraItems[i][field]=value;saveInfraItems();}
 function addInfraItem() {
     const name=prompt('추가할 항목명을 입력하세요:');
-    if(name&&name.trim()){infraDrafts.get(activeInfraCategory).push(blankInfra({name:name.trim()}));refreshInfraMarket();}
+    if(name&&name.trim()){infraDrafts.get(activeInfraCategory).push(blankInfra({name:name.trim()}));infraViewSignature='';refreshInfraMarket();}
 }
 function removeInfra(i) {
     const item=infraItems[i];
@@ -1749,7 +1754,7 @@ function removeInfra(i) {
             commonInfraDraft=commonInfraDraft.filter(x=>x!==item);
             for(const [key,list] of infraDrafts)infraDrafts.set(key,list.filter(x=>x!==item));
         } else infraDrafts.set(activeInfraCategory,infraDrafts.get(activeInfraCategory).filter(x=>x!==item));
-        refreshInfraMarket();
+        infraViewSignature='';refreshInfraMarket();
     }
 }
 function restoreInfraConfig(cfg) {
@@ -1774,7 +1779,7 @@ function restoreInfraConfig(cfg) {
             if(existing) {if(!IS_CLIENT_MODE){existing.status=item.status||'';existing.note=item.note||'';}}
             else if(!known.has(item.name)) all.push({name:item.name,status:IS_CLIENT_MODE?'':item.status||'',note:IS_CLIENT_MODE?'':item.note||''});
         }
-        refreshInfraMarket();
+        infraViewSignature='';refreshInfraMarket();
     }
 }
 
