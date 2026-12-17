@@ -293,10 +293,10 @@
             <p class="text-lg">진단기업: <span class="font-bold print-company"></span></p>
             <p class="text-sm">업종: <span class="print-industry"></span> | 주요제품: <span class="print-product"></span></p>
             <p class="text-sm">매출규모: <span class="print-revenue"></span> | 수출경험: <span class="print-export-exp"></span></p>
-            <p class="text-lg mt-3">진단위원: <span class="font-bold print-manager"></span> <span class="print-pos"></span></p>
+            <p class="text-lg mt-3">진단위원: <span class="font-bold print-consultant-name"></span> <span class="print-consultant-position"></span></p>
             <p class="text-sm">진단일자: <span class="font-bold print-date"></span></p>
             <div class="border-t border-white border-opacity-30 pt-3 mt-3">
-                <p class="text-xs opacity-60">발행기관: 이에스지수출경영연구원(주) | www.esgexport.kr</p>
+                <p class="text-xs opacity-60">발행기관: <span class="print-consultant-organization"></span> | www.esgexport.kr</p>
             </div>
         </div>
     </div>
@@ -374,10 +374,10 @@
             <div>
                 <p class="text-xs text-gray-400 uppercase font-bold tracking-wider">Export Consultant Certification</p>
                 <p class="text-xl font-black text-navy mt-1">국제통상학 박사 / 경영지도사</p>
-                <p class="text-lg font-bold text-navy print-manager"></p>
+                <p class="text-lg font-bold text-navy"><span class="print-consultant-name"></span> <span class="print-consultant-position"></span></p>
             </div>
             <div class="text-right">
-                <p class="text-xl font-black text-navy">이에스지수출경영연구원(주)</p>
+                <p class="text-xl font-black text-navy print-consultant-organization"></p>
                 <p class="text-sm text-gray-400">www.esgexport.kr</p>
             </div>
         </div>
@@ -385,6 +385,13 @@
 </div>
 
 <script>
+// 보고서 발행자 정보: 고객 응답자 정보와 분리
+const REPORT_CONSULTANT = {
+    name: "서수진",
+    position: "대표이사",
+    organization: "ESG수출경영연구원(주)"
+};
+
 // ═══════════ 7대 영역 58문항 데이터 ═══════════
 const CATEGORIES = [
     { name: "경영진 리더십", color: "#00234a", weight: 14 },
@@ -501,7 +508,7 @@ const INDUSTRY_PRESETS = {
     food: {
         name: '식품·건강기능식품',
         hs: ['02','03','04','07','08','09','10','11','12','15','16','17','18','19','20','21','22'],
-        certs: ['FDA 식품시설등록(FFR)·FSVP (미국)', 'FSSC22000 / ISO22000', 'HACCP', 'HALAL 인증', '검역증(식물·동물검역)', 'GACC 해외제조업체 등록 (중국)', '유기농 인증(USDA/EU Organic)', 'Non-GMO / Gluten-Free / Vegan', '현지 영양성분·라벨 규정 대응', 'K-Food Trade·온라인몰 등록'],
+        certs: ['FDA 식품시설등록(FFR)·FSVP (미국)', 'FSSC22000 / ISO22000', 'HACCP', 'GLOBALG.A.P. (우수농산물관리 인증)', '저탄소 농축산물 인증', 'HALAL 인증', '검역증(식물·동물검역)', 'GACC 해외제조업체 등록 (중국)', '유기농 인증(USDA/EU Organic)', 'Non-GMO / Gluten-Free / Vegan', '현지 영양성분·라벨 규정 대응', 'K-Food Trade·온라인몰 등록'],
         links: [['식품수출정보(aT 수출종합지원)', 'https://www.at.or.kr'], ['KOTRA 해외인증정보시스템', 'https://www.kotra.or.kr/subList/20000008178/policyInfo/certification/certificationList.do']]
     },
     electronics: {
@@ -1244,8 +1251,9 @@ function preparePrint(score, gradeInfo) {
     setAll('.print-revenue', document.getElementById('company_revenue').value || '-');
     setAll('.print-export-exp', document.getElementById('company_export_exp').value || '-');
     setAll('.print-overseas', document.getElementById('company_overseas').value || '-');
-    setAll('.print-manager', document.getElementById('manager_name').value || '-');
-    setAll('.print-pos', document.getElementById('manager_pos').value || '-');
+    setAll('.print-consultant-name', REPORT_CONSULTANT.name);
+    setAll('.print-consultant-position', REPORT_CONSULTANT.position);
+    setAll('.print-consultant-organization', REPORT_CONSULTANT.organization);
     setAll('.print-date', document.getElementById('diag_date').value || '-');
     setAll('.print-hr-total', (document.getElementById('hr_total').value || '-') + '명');
     setAll('.print-hr-export', (document.getElementById('hr_export').value || '-') + '명');
